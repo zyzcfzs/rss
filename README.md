@@ -1,6 +1,6 @@
 # Relay · 双语新闻聚合站
 
-Relay 把中英文 RSS 和 Atom 订阅源汇总为静态网站。GitHub Actions 每半小时生成一份新闻快照，提交到 `main` 后直接发布 `site/`。浏览器只读取同站点的 JSON，无需后端服务、数据库、API 密钥或前端构建工具。
+Relay 把中英文 RSS 和 Atom 订阅源汇总为静态网站。GitHub Actions 每小时生成一份新闻快照，提交到 `main` 后直接发布 `site/`。浏览器只读取同站点的 JSON，无需后端服务、数据库、API 密钥或前端构建工具。
 
 项目附带一份已抓取的快照。完成本地预览只需要 Python 3.11 或更高版本。发布到 GitHub Pages 需要一个可以管理 Actions 和 Pages 的仓库。
 
@@ -120,7 +120,7 @@ git push -u origin main
 | 手动运行 `workflow_dispatch` | 是 | 用本次工作的同一份文件发布 |
 | 定时 `schedule` | 是 | 与手动运行相同 |
 
-Cron 为 `7,37 * * * *`，按 UTC 每小时第 7、37 分钟运行，间隔 30 分钟。例如北京时间 08:07、08:37、09:07。高负载可能推迟或跳过运行。计划任务读取默认分支，公开仓库连续 60 天无活动时可能暂停计划工作流。详见 [GitHub 定时事件](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)。
+Cron 为 `17 * * * *`，按 UTC 每小时第 17分钟运行，间隔 60 分钟。例如北京时间 08:07、08:37、09:07。高负载可能推迟或跳过运行。计划任务读取默认分支，公开仓库连续 60 天无活动时可能暂停计划工作流。详见 [GitHub 定时事件](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)。
 
 每次运行使用同一并发组，避免两个任务同时写入。工作流先测试再抓取，校验生成的快照，然后只暂存 JSON。有变更时用内置 `GITHUB_TOKEN` 正常推送，不强制覆盖远端。随后打包当前工作目录中的 `site/` 并在依赖作业中部署。自动提交通常不会触发另一次 `push` 工作流，因此抓取和发布在同一次运行内完成。[GitHub 工作流触发说明](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/trigger-a-workflow)
 
