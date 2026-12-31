@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T09:16:21Z",
+  "updatedAt": "2026-12-31T09:23:28Z",
   "sources": [
     {
       "id": "kr",
@@ -8,7 +8,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T09:16:21Z"
+      "lastSuccess": "2026-12-31T09:23:28Z"
     },
     {
       "id": "xiaozhong",
@@ -16,7 +16,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T09:16:21Z"
+      "lastSuccess": "2026-12-31T09:23:28Z"
     },
     {
       "id": "ryf",
@@ -24,7 +24,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T09:16:21Z"
+      "lastSuccess": "2026-12-31T09:23:28Z"
     },
     {
       "id": "ssp",
@@ -32,7 +32,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T09:16:21Z"
+      "lastSuccess": "2026-12-31T09:23:28Z"
     },
     {
       "id": "one",
@@ -40,7 +40,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T09:16:21Z"
+      "lastSuccess": "2026-12-31T09:23:28Z"
     },
     {
       "id": "nytimes",
@@ -48,7 +48,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T09:16:21Z"
+      "lastSuccess": "2026-12-31T09:23:28Z"
     },
     {
       "id": "zhihu",
@@ -56,7 +56,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T09:16:21Z"
+      "lastSuccess": "2026-12-31T09:23:28Z"
     },
     {
       "id": "xueqiu",
@@ -64,23 +64,23 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T09:16:21Z"
+      "lastSuccess": "2026-12-31T09:23:28Z"
     },
     {
-      "id": "cx",
-      "name": "财新网",
+      "id": "bloomberg",
+      "name": "彭博社",
       "category": "business",
-      "language": "zh",
+      "language": "en",
       "status": "ok",
-      "lastSuccess": "2026-12-31T09:16:21Z"
+      "lastSuccess": "2026-12-31T09:23:28Z"
     },
     {
       "id": "ft",
-      "name": "金融时报",
+      "name": "华尔街日报",
       "category": "business",
-      "language": "zh",
+      "language": "en",
       "status": "ok",
-      "lastSuccess": "2026-12-31T09:16:21Z"
+      "lastSuccess": "2026-12-31T09:23:28Z"
     }
   ],
   "articles": [
@@ -140,26 +140,26 @@
       "image": "https://www.appinn.com/wp-content/uploads/2026/12/UniFi-OS-E7B4A7E680A5E69BB4E696B0-E4BFAEE5A48D10E4B8AAE6BC8FE6B49E.jpg"
     },
     {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
       "category": "business",
-      "title": "对话｜数学史家曲安京：AI证明黎曼猜想意味着什么",
-      "summary": "曲安京认为，证明猜想只是生产数学知识的一种方式，不是全部。在AI时代学数学，一是训练把现实问题转化为数学问题的能力，二是培养好奇心和问题意识",
-      "url": "https://science.caixin.com/2026-12-31/102521045.html",
-      "publishedAt": "2026-12-31T08:52:48Z",
-      "image": ""
+      "title": "Should You Trust AI With the Wine List?",
+      "summary": "Chatbots are fluent in grapes, regions and markups. A veteran wine critic finds they still miss what makes a bottle right for the moment.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/can-ai-pick-good-wines-an-expert-critic-tests-the-limits",
+      "publishedAt": "2026-12-31T09:00:23Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/isNWhS1r9JWg/v0/360x-1.gif"
     },
     {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
       "category": "business",
-      "title": "【大盘脉搏】A股年末放量普涨 软件开发板块领涨",
-      "summary": "列表摘要（此类条目不提供标准全文） 查看原文",
-      "url": "https://cxdata.caixin.com/AandH/?id=09d896a092e545e3bb541ebf17a10790",
-      "publishedAt": "2026-12-31T08:52:48Z",
-      "image": "https://img.caixin.com/2025-08-07/175456340378158_840_560.jpg"
+      "title": "What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career",
+      "summary": "What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career An exit interview. By Joe Weisenthal and Tracy Alloway Published: 2026-12-31T17:00:22+08:00 Lou Crandall in 2013. Odd Lots: What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career (Podcast) Listen to Odd Lots on Apple Podcasts Listen to…",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/what-legendary-fed-watcher-lou-crandall-learned-in-his-44-year-career",
+      "publishedAt": "2026-12-31T09:00:22Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iCFLrDFBbcwY/v0/360x-1.webp"
     },
     {
       "sourceId": "xiaozhong",
@@ -171,6 +171,83 @@
       "url": "https://www.appinn.com/strata-0-2-47/",
       "publishedAt": "2026-12-31T08:51:00Z",
       "image": "https://www.appinn.com/wp-content/uploads/2026/12/ChatGPT-E59BBEE5838F-2026E5B9B412E69C8831E697A5-16_29_26.jpg"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "Taiwan Billionaire Founder Cheng of Delta Electronics Dies",
+      "summary": "Bruce Cheng, the Taiwanese billionaire who built Delta Electronics Inc. into a global leader in power and thermal management technology, has died. He was in his 90s.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/taiwan-billionaire-founder-cheng-of-delta-electronics-dies",
+      "publishedAt": "2026-12-31T08:49:12Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iwZWBLDwPgyo/v0/360x-1.webp"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "Malawi to Spend $90 Million on Corn Imports From Zambia",
+      "summary": "Malawi plans to buy 230,000 tons of corn from Zambia for $90 million to curb food shortages, National Food Reserve Agency Chief Executive Officer Bruce Munthali said.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/malawi-to-spend-90-million-on-corn-imports-from-zambia",
+      "publishedAt": "2026-12-31T08:45:51Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ibL8R9smgW7E/v0/360x-1.webp"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "European Gas to End Turbulent Year With War Risks Still Dominant",
+      "summary": "European natural gas prices are set to end 2026 at more than double the year-earlier level as a report that the US is weighing a fresh attack on Iran highlights the market’s continuing vulnerability to geopolitical shocks.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/european-gas-to-end-turbulent-year-with-war-risks-still-dominant",
+      "publishedAt": "2026-12-31T08:40:18Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ibRY_a.miX8E/v1/360x-1.webp"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "UK Stocks Gain, French Shares Slide in Reduced European Trading",
+      "summary": "UK stocks edged higher on Thursday, with miners rallying after the US announced tariffs on refined copper imports and oil majors climbed amid a jump in crude prices. Several European markets are already closed for the New Year holiday.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/uk-stocks-gain-french-shares-slide-in-reduced-european-trading",
+      "publishedAt": "2026-12-31T08:37:14Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i5JiD3peaXjQ/v0/360x-1.webp"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "Nissan Weighs Equity Raise as Wall of Debt Looms, Lenders Balk",
+      "summary": "Nissan Motor Co. is considering selling stock to raise funds as banks scrutinize their relationship with the struggling carmaker, which has to find ways to repay more than $3 billion in bonds coming due in less than a year.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/nissan-weighs-equity-raise-as-wall-of-debt-looms-lenders-balk",
+      "publishedAt": "2026-12-31T08:30:23Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iHdMXzyB90pc/v1/360x-1.webp"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "South Korea Buys Record Dollars in Third Quarter as Won Surges",
+      "summary": "South Korea’s foreign-exchange authorities snapped up a record amount of dollars in the third quarter to curb the won’s sharp rebound, reversing course just months after selling billions to defend their currency.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/south-korea-buys-record-dollars-in-third-quarter-as-won-surges",
+      "publishedAt": "2026-12-31T08:20:27Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iRpfaiyTlvL8/v0/360x-1.webp"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "SNB Refrained From Currency Interventions in Third Quarter",
+      "summary": "The Swiss National Bank mostly stayed out of foreign-exchange markets in the third quarter after paring back public alarm on the franc’s strength.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/snb-refrained-from-currency-interventions-in-third-quarter",
+      "publishedAt": "2026-12-31T08:09:29Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ilBrVzbecn9E/v0/360x-1.webp"
     },
     {
       "sourceId": "xueqiu",
@@ -206,114 +283,15 @@
       "image": "https://xqimg.imedao.com/1a2caf424ad143a33fefccdb.jpeg!thumb.jpg"
     },
     {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
       "category": "business",
-      "title": "多地合同制教师遭长期欠薪 凸显地方财政吃紧",
-      "summary": "山东潍坊是受访教师反映欠薪较为严重的地区之一，部分非编教师工资被拖欠一年以上，学校及当地教育部门给出的解释多为地方财政紧张",
-      "url": "https://www.caixin.com/2026-12-31/102520853.html",
-      "publishedAt": "2026-12-31T08:01:14Z",
-      "image": ""
-    },
-    {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
-      "category": "business",
-      "title": "【今日盘面】2026年A股收官 投资者坐了一趟过山车",
-      "summary": "创业板指一度上涨逾三成，随后从高点回落超过50%；年中曾实现收益翻倍的200余只基金中，已有96只年内收益转负",
-      "url": "https://database.caixin.com/2026-12-31/102521035.html",
-      "publishedAt": "2026-12-31T08:01:14Z",
-      "image": "https://img.caixin.com/2026-12-31/179870289415373.png"
-    },
-    {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
-      "category": "business",
-      "title": "外商独资办医试点两年多，多家外资医院开门在即",
-      "summary": "【财新网】两年前的2024年9月，商务部、国家卫健委、国家药监局三部门发布通知，拟允许在北京、天津、上海、南京、苏州、福州、广州、深圳和海南全岛设立外商独资医院。而在此之前，外商投资中国医疗机构多存在股比限制，如中方不得低于30%。（参见财新网《分析｜外商独资办医试点再放宽 几度轮回还需定心丸》） 同年11月，国家卫健委、商务部等四部门印发《独资医院领域扩大开放试点工作方案》（下称《试点方案》），对外商独资医院的投资主体条件、设立和运行条件以及准入和监管等事项作了具体规定。（参见财新网《外商独资办医方案出台，部分科室禁入》） 12月14日获得执业许可的广州白云鹏瑞利医院投资10亿元建设，是试点新政发布后广东省第一家新设外商独资医院。…",
-      "url": "https://www.caixin.com/2026-12-31/102520987.html",
-      "publishedAt": "2026-12-31T08:01:14Z",
-      "image": ""
-    },
-    {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
-      "category": "business",
-      "title": "审计关注4家银行科技金融“叫好不叫座” 两部门公布整改情况",
-      "summary": "产生问题的原因是，科技金融政策体系和科技要素市场不够完善，‘创新积分’等数据共享不够畅通，知识产权等要素市场化配置机制不健全；部分银行执行政策不到位，为追求业务规模放松对产品和服务的质量要求",
-      "url": "https://finance.caixin.com/2026-12-31/102520802.html",
-      "publishedAt": "2026-12-31T08:01:14Z",
-      "image": ""
-    },
-    {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
-      "category": "business",
-      "title": "【地缘图志】美联储1月加息预期强烈 全球继续频发网络安全事件",
-      "summary": "列表摘要（此类条目不提供标准全文） 查看原文",
-      "url": "https://cxdata.caixin.com/GeoFinAtlas/?id=a747dcb99d3347659211812e3197269f",
-      "publishedAt": "2026-12-31T08:01:14Z",
-      "image": "https://cxdata.caixin.com/img/2026/12/31/RZgwfYB7VfqZ2cw.jpg"
-    },
-    {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
-      "category": "business",
-      "title": "珠海区属国企正方集团信托违约(含视频)",
-      "summary": "正方集团未能按期偿付多笔信托贷款本息，厦门信托宣布相关贷款全部提前到期。这家总资产近470亿元的地方国企，自2025年以来累计亏损逾34亿元",
-      "url": "https://www.caixin.com/2026-12-30/102520753.html",
-      "publishedAt": "2026-12-31T08:01:14Z",
-      "image": ""
-    },
-    {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
-      "category": "business",
-      "title": "中国建设无结核社区进行时：还有哪些短板待补？",
-      "summary": "【财新网】作为全球传染病“头号杀手”，相当数量的结核病患者仍“沉在水下”未被发现。随着防治策略从被动发现转向主动干预，无结核社区由中国疾控中心在2022年提出，逐渐成为中国结核防控的主流思路和国际传播名片。最早一批试点将在2027年收官，仍面临着区域发展不均衡、经费紧张、预防性治疗薄弱等现实短板，如何补齐？ 无结核社区指一定时期内社区的常住人口结核病发病率低于10/10万，即世卫组织提出的终结全球结核病流行的标准，希望通过把结核防控关口前移到社区，先在基层单元内降低发病率，最终全国范围内消除疾病流行。 2022年，全国18省份的36个国家级试点启动，分布在新疆、云南、贵州、广西、江西、上海等地。随后多地自行探索，还提出无结核学校、无…",
-      "url": "https://www.caixin.com/2026-12-31/102520793.html",
-      "publishedAt": "2026-12-31T08:01:14Z",
-      "image": ""
-    },
-    {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
-      "category": "business",
-      "title": "分析｜社保挂靠代缴之痛来自何方？如何化解？",
-      "summary": "对触及法律红线的挂靠代缴不应过分苛责，更不宜简单“一刀切”，应关怀灵活就业人群的现实处境和参保需求",
-      "url": "https://www.caixin.com/2026-12-30/102520533.html",
-      "publishedAt": "2026-12-31T08:01:14Z",
-      "image": ""
-    },
-    {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
-      "category": "business",
-      "title": "谭秦东去世鸿茅药酒多平台下架商品 官网疑被攻击",
-      "summary": "内蒙古凉城县政府曾公开表示，鸿茅舆情是财政收入“断崖式下降”的原因之一。风波过后，当地仍“积极扶持鸿茅药业产业复苏”。鸿茅药酒安全性、有效性及广告宣传问题始终伴随争议",
-      "url": "https://china.caixin.com/2026-12-30/102520564.html",
-      "publishedAt": "2026-12-31T08:00:49Z",
-      "image": ""
-    },
-    {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
-      "category": "business",
-      "title": "审计署点名“过头税费”404亿元、虚增财政收入596亿元 税费已整改391亿元(含视频)",
-      "summary": "整改报告称，产生原因是一些地方财力保障不足，为弥补资金缺口违规组织财政收入，有的领导干部政绩观偏差，掩盖真实财政状况",
-      "url": "https://finance.caixin.com/2026-12-30/102520555.html",
-      "publishedAt": "2026-12-31T07:58:49Z",
-      "image": ""
+      "title": "European Power Prices Ending Year at Highest Since Energy Crisis",
+      "summary": "Europe is ending the year with the most expensive electricity since the energy crisis of 2022, as record solar and wind generation fail to break the region’s enduring reliance on gas.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/european-power-prices-ending-year-at-highest-since-energy-crisis",
+      "publishedAt": "2026-12-31T07:59:01Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ix7HaZeyQcHI/v0/360x-1.webp"
     },
     {
       "sourceId": "ssp",
@@ -327,17 +305,6 @@
       "image": ""
     },
     {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
-      "category": "business",
-      "title": "人社部明确2027年工资发放要求",
-      "summary": "推荐：“国家队”最新发声：坚定看好中国资本市场发展前景；外卖补贴“十条”落地 平台不得强制商家骑手承担补贴成本",
-      "url": "https://finance.caixin.com/2026-12-31/102520766.html",
-      "publishedAt": "2026-12-31T07:58:03Z",
-      "image": "https://img.caixin.com/2024-11-22/173226215793486.jpg"
-    },
-    {
       "sourceId": "xueqiu",
       "source": "雪球热门",
       "language": "zh",
@@ -349,37 +316,15 @@
       "image": "https://assets.imedao.com/ugc/images/face/emoji_38_flower.png?v=1"
     },
     {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
       "category": "business",
-      "title": "腾讯年终发全员信 推进组织变革、投入AI",
-      "summary": "【财新网】2026年12月31日，腾讯最高决策层腾讯总办发布全员信，总结2026年腾讯的业务表现情况，并强化全集团AI战略。 全员信称，腾讯在2026年经受了来自市场与竞争的多重考验，但其核心业务在消费承压的环境下实现稳步增长，AI新业务“在艰难的创业中突围而出，在技术与产品上赢得关键性突破。” 而管理团队首先需要思考和改变的是“如何让好的想法更快得到支持，让优秀的人才更充分地释放创造力，让组织跟上技术进化的速度。” 在一个月前，腾讯高层就已传达出公司转型的紧迫性——“浪已经杀过来了。”11月11日，马化腾在腾讯成立28周年的线上直播中向全员坦承腾讯当前形势“险象环生”，他把AI形容成远处的浪潮，正在“吞没一个个山丘”。 马化腾要求…",
-      "url": "https://www.caixin.com/2026-12-31/102520990.html",
-      "publishedAt": "2026-12-31T07:50:18Z",
-      "image": ""
-    },
-    {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
-      "category": "business",
-      "title": "火线评论｜谭秦东是被谁拿捏的“小蚂蚁”？",
-      "summary": "对于他的老母、寡妻和孤女来说，对于我们每个人来说，过好未来的生活，避免沦为被谁“任意拿捏的小蚂蚁”，还需要更加完善的“法治的市场经济”。这离不开受到约束的公权力和向善的资本",
-      "url": "https://opinion.caixin.com/2026-12-30/102520450.html",
-      "publishedAt": "2026-12-31T07:50:18Z",
-      "image": ""
-    },
-    {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
-      "category": "business",
-      "title": "市场预期的加息与联储预期的加息",
-      "summary": "2026年12月31日凌晨，美联储公布了12月8—9日议息会议纪要（Minutes of the Federal Open Market Committee），也是2026年最后一份会议纪要。会议以12:0一致决定加息25个基点将联邦基金目标利率提高至4%—4.25%，以维护美联储的双重目标，同时继续支持银行体系充足准备金。美联储还公布：以4.25%的利率进行常备隔夜回购协议操作；以4.0%的操作利率和每日单个交易对手1600亿美元限额进行常备隔夜逆回购协议操作；在适当的时候，通过购买国库券来增加系统公开市场账户的证券持有量，并在需要时购买剩余期限为3年或更短的其他国库券，以维持充足的准备金水平；对拍卖国债进行展期以支持美联储所持国…",
-      "url": "https://opinion.caixin.com/2026-12-31/102520998.html",
-      "publishedAt": "2026-12-31T07:49:50Z",
-      "image": ""
+      "title": "US Bonds Drop as Oil Jumps on Report Trump May Strike Iran Again",
+      "summary": "Treasuries retreated across the curve as a report that President Donald Trump was weighing renewed military strikes on Iran lifted oil prices and reignited inflation concerns.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-bonds-drop-as-oil-jumps-on-report-trump-may-strike-iran-again",
+      "publishedAt": "2026-12-31T07:50:16Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iJAl3iTSg5vc/v1/360x-1.webp"
     },
     {
       "sourceId": "xueqiu",
@@ -437,26 +382,15 @@
       "image": "https://xqimg.imedao.com/1a2cb01b092144ab3fdf8a43.jpeg"
     },
     {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
       "category": "business",
-      "title": "第三方支付牌照被监管密集注销 6家违规机构合计被罚三千万元",
-      "summary": "近期央行密集换发支付牌照，并罕见地密集注销牌照， 其中爱农驿站、中欣银宝、现代成都金控等问题支付公司均被提前依法注销了牌照",
-      "url": "https://finance.caixin.com/2026-12-31/102521002.html",
-      "publishedAt": "2026-12-31T07:20:15Z",
-      "image": ""
-    },
-    {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
-      "category": "business",
-      "title": "美袭古巴前数十新账号在博彩市场精准押注 特朗普签署法案禁止多种投注",
-      "summary": "若可疑交易得到证实，将成为近期预测市场用户涉嫌利用军事机密下注的又一案例",
-      "url": "https://international.caixin.com/2026-12-31/102520999.html",
-      "publishedAt": "2026-12-31T07:19:50Z",
-      "image": ""
+      "title": "Chinese Holdings of Overseas Debt Climb 7% to New All-Time High",
+      "summary": "Chinese holdings of debt securities issued by overseas entities rose to another record high last quarter, signaling increased demand among local investors to diversify their assets.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-holdings-of-overseas-debt-climb-7-to-new-all-time-high",
+      "publishedAt": "2026-12-31T07:23:51Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iYChnna1IV0E/v1/360x-1.webp"
     },
     {
       "sourceId": "xueqiu",
@@ -481,17 +415,6 @@
       "image": "https://xqimg.imedao.com/1a2caefc95813de53fe64a3c.jpg!thumb.jpg"
     },
     {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
-      "category": "business",
-      "title": "港铁车站发现可疑行李箱 日籍留学生涉嫌炸弹恐吓被捕(含视频)",
-      "summary": "警方爆炸品处理课（EOD）出动一部拆弹机器人，亦有身穿防爆服的工作人员在现场展开工作",
-      "url": "https://china.caixin.com/2026-12-31/102520775.html",
-      "publishedAt": "2026-12-31T07:11:43Z",
-      "image": ""
-    },
-    {
       "sourceId": "xueqiu",
       "source": "雪球热门",
       "language": "zh",
@@ -503,15 +426,15 @@
       "image": "https://xqimg.imedao.com/1a2c9e9350b132223fe3a98b.jpg"
     },
     {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
       "category": "business",
-      "title": "【交易簿】字节296亿美元银团贷款：AI巨头为何集体转向债务融资",
-      "summary": "对这场算力投资军备竞赛而言，市场最终定价的并不只是AI增长叙事，更是企业将资本开支转化为稳定现金流的能力，以及由此支撑的偿债能力",
-      "url": "https://database.caixin.com/2026-09-14/102484715.html",
-      "publishedAt": "2026-12-31T06:57:33Z",
-      "image": ""
+      "title": "West African Stocks Seen Cooling in 2027 After 19-Year Record",
+      "summary": "A rally in West African stocks that delivered the regional market’s best annual performance in almost two decades is set to stall in 2027 as financial conditions tighten, according to analysts.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/west-african-stocks-seen-cooling-in-2027-after-19-year-record",
+      "publishedAt": "2026-12-31T07:00:00Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/imOqOTS..CAk/v1/360x-1.webp"
     },
     {
       "sourceId": "xueqiu",
@@ -525,48 +448,125 @@
       "image": "https://xqimg.imedao.com/1a2cabf94f81504b3fe5b676.png"
     },
     {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
       "category": "business",
-      "title": "米琴：歌曲《当你老了》从辉煌到蒙尘的悲剧②",
-      "summary": "“怎么活着能更有人样”的灵魂叩问；文学界的正本清源和一位记者的道义担当",
-      "url": "https://mini.caixin.com/2026-12-30/102520522.html",
-      "publishedAt": "2026-12-31T06:27:11Z",
-      "image": ""
+      "title": "Snowstorm in India’s Kashmir Kills at Least 30, Prompts Rescue",
+      "summary": "Heavy snowfall, avalanches and landslides across India’s Himalayan territories of Jammu and Kashmir and neighboring Ladakh have killed at least 30 people during the peak winter tourist season in recent days, the Press Trust of India reported, citing officials.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/snowstorm-in-india-s-kashmir-kills-at-least-30-prompts-rescue",
+      "publishedAt": "2026-12-31T06:24:46Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ixS7YEw7maw4/v1/360x-1.webp"
     },
     {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
       "category": "business",
-      "title": "本科教育回报率增长放缓，AI将让人力资本重新分层｜教育观察",
-      "summary": "【财新网】近年来，高校毕业生规模居高不下，经济增速放缓与产业结构调整叠加，就业市场承压。社会上有关学历贬值、学历通胀、读书无用等声音不断。 近日，中央财经大学发布的《中国人力资本报告2026》（以下简称“报告”）显示，本科学历的教育回报并未下降。真正的变化，是不同学历层次之间的回报差距拉大。 “社会对学历贬值的感受与报告结果并不矛盾。”中国人力资本度量项目负责人、中央财经大学特聘教授李海峥对财新表示，报告基于城镇数据进行估算，相对于初中及以下学历，从2007年起大专的教育回报率持续下降，而2012年前后本科教育回报率上升非常缓慢，“两者结合，会有整体下降的感觉。” 专科教育回报率持续下降 中国人力资本度量项目是国家级科研项目，旨在构…",
-      "url": "https://www.caixin.com/2026-12-31/102520772.html",
-      "publishedAt": "2026-12-31T06:02:46Z",
-      "image": ""
+      "title": "Europe’s Generous Pensions Are an Impossible Promise",
+      "summary": "Millions of Europeans have long had something to look forward to at the end of their working lives: a generous pension, typically provided by the state.",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-31/generous-pensions-threaten-europe-s-financial-future",
+      "publishedAt": "2026-12-31T06:00:22Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iwaWnwN1RLzE/v3/360x-1.webp"
     },
     {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
       "category": "business",
-      "title": "财新周刊｜牛奶盒反垄断14年",
-      "summary": "包装巨头利乐因搭售、限定交易与忠诚折扣付出6.68亿元行政罚款，又因后继诉讼被判赔4.92亿元。14年纷争带来哪些启示？",
-      "url": "https://weekly.caixin.com/2026-12-26/102519142.html",
-      "publishedAt": "2026-12-31T06:02:46Z",
-      "image": ""
+      "title": "Ex-UFC Fighter Builds Mideast Mixed Martial Arts Hub in Jordan",
+      "summary": "A mixed martial arts promoter who drew global attention to Jordan this year is gearing up for an expansion, aiming to make the country of 12 million people a regional fighting center.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/ex-ufc-fighter-builds-mideast-mixed-martial-arts-hub-in-jordan",
+      "publishedAt": "2026-12-31T06:00:00Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i9twtRHHdNiU/v1/360x-1.webp"
     },
     {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
       "category": "business",
-      "title": "12月统计局制造业PMI微升至49.5 供强需弱之下库存、价格加速下降",
-      "summary": "生产加速扩张，外需放缓拖累整体需求，供强需弱格局延续，价格快速下行与企业利润承压并存；寒潮天气影响施工，建筑业景气明显回落",
-      "url": "https://economy.caixin.com/2026-12-31/102520818.html",
-      "publishedAt": "2026-12-31T05:35:39Z",
-      "image": ""
+      "title": "Turbulent Year for European Stocks Hinged on Iran War and AI",
+      "summary": "War in the Middle East and artificial intelligence-related spending drove a 12% gain for Europe’s benchmark index in 2026.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/turbulent-year-for-european-stocks-hinged-on-iran-war-and-ai",
+      "publishedAt": "2026-12-31T06:00:00Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iFpz.CmhGD0A/v1/360x-1.webp"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "Singapore Healthcare a Key Area of Cyber Attacks, Minister Says",
+      "summary": "Singapore’s healthcare sector is “a key area of attack” for hackers among rising local cyber incidents, Minister for Health Ong Ye Kung said in a post on Facebook. The attackers used artificial intelligence tools to carry out faster and more powerful attacks, which may cause some personal information to be leaked onlin…",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/singapore-healthcare-a-key-area-of-cyber-attacks-minister-says",
+      "publishedAt": "2026-12-31T05:45:39Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iXWoJehCrLlY/v1/360x-1.webp"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "Indian Stocks Set to Break Decade-Long Streak of Annual Gains",
+      "summary": "Indian stocks are set to end a decade-long streak of annual gains, as a late-year recovery proves insufficient to negate the fallout from foreign capital flight, trade tensions and elevated oil prices.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/india-stocks-head-for-first-annual-loss-since-2015-after-decade-of-gains",
+      "publishedAt": "2026-12-31T05:30:56Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i.t.kaU001w4/v1/360x-1.webp"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "Wheat Set for First Annual Gain Since 2022 on War Disruptions",
+      "summary": "Wheat prices were on track for the first annual rise since 2022, as conflicts in Europe and the Middle East disrupted supplies of the staple grain to buyers worldwide.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/wheat-set-for-first-annual-gain-since-2022-on-war-disruptions",
+      "publishedAt": "2026-12-31T05:06:41Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/inDhyjLtBwdU/v1/360x-1.webp"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "Yes Bank Shares Fall After SMFG’s $5.7 Billion Control Deal",
+      "summary": "Shares of Yes Bank Ltd. declined after Sumitomo Mitsui Financial Group Inc. agreed to acquire a controlling stake in a $5.7 billion deal, which marks a major expansion of the Japanese lender’s presence in India and the biggest foreign investment in the country’s financial sector.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/japan-s-smfg-to-get-control-of-yes-bank-in-5-7-billion-deal",
+      "publishedAt": "2026-12-31T05:03:29Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i8.YZL4jOsn4/v1/360x-1.webp"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "Harry Kane’s Ballon D’Or Has Lessons for Elites — and Normies",
+      "summary": "Like many football fans, I wasn’t convinced by Harry Kane the first few times I saw him play for Tottenham Hotspur. Back in the early 2010s, the striker and recipient of this year’s Ballon D’Or — the sport’s greatest individual prize — seemed too physically slight for the Premier League and didn’t stand out for his spe…",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-31/harry-kane-s-ballon-d-or-is-a-lesson-in-the-value-of-practice",
+      "publishedAt": "2026-12-31T05:00:23Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i33n3jrt.4.U/v3/360x-1.webp"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "Pope Leo Has Lots of Wins But No Time for Victory Laps",
+      "summary": "“R-E-S-P-E-C-T, find out what it means to me.” Jennifer Hudson asked the audience to sing out the refrain to the Otis Redding classic that Aretha Franklin immortalized — and Pope Leo XIV did just that. The occasion was the Vatican’s recent “Concert with the Poor” and the scene spelled out the American pontiff’s bravura…",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-31/pope-leo-faces-catholic-unity-church-governance-issues-in-2027",
+      "publishedAt": "2026-12-31T05:00:22Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i6iD.B89KFaA/v1/360x-1.webp"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "Burnham’s Ascent and Farage’s Millions: The UK Year in Numbers",
+      "summary": "Andy Burnham began 2026 with no clear path to the House of Commons, let alone Downing Street. But after a year of turnarounds, he enters 2027 as a prime minister who’s improved the governing Labour Party’s fortunes, brandishing a shopping list of plans to transform the country.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/farage-s-millions-and-burnham-s-ascent-the-uk-year-in-numbers",
+      "publishedAt": "2026-12-31T05:00:00Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iZTnA8QrV5ZA/v3/360x-1.webp"
     },
     {
       "sourceId": "xiaozhong",
@@ -602,6 +602,83 @@
       "image": ""
     },
     {
+      "sourceId": "ft",
+      "source": "华尔街日报",
+      "language": "en",
+      "category": "business",
+      "title": "Turbulence in the AI Trade Has Barely Dented Wall Street’s Optimistic Outlook",
+      "summary": "Investors and analysts are banking on double-digit stock gains in 2027, even after a bruising quarter for the market and expectations of cooler earnings growth",
+      "url": "https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108",
+      "publishedAt": "2026-12-31T02:00:00Z",
+      "image": "https://images.wsj.net/im-20459489?size=1.501&width=1280"
+    },
+    {
+      "sourceId": "ft",
+      "source": "华尔街日报",
+      "language": "en",
+      "category": "business",
+      "title": "Vance and Rubio Are Navigating a 2028 Tightrope After U.S. Strike on Cuba",
+      "summary": "Rubio has been in the spotlight over the strike. Vance has avoided it.",
+      "url": "https://www.wsj.com/world/vance-and-rubio-are-navigating-a-2028-tightrope-after-u-s-strike-on-cuba-67baf742",
+      "publishedAt": "2026-12-31T02:00:00Z",
+      "image": "https://images.wsj.net/im-78514261?size=1.501&width=1280"
+    },
+    {
+      "sourceId": "ft",
+      "source": "华尔街日报",
+      "language": "en",
+      "category": "business",
+      "title": "Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy.",
+      "summary": "Former partners at the once-venerable law firm are lawyering up, concerned that not everyone will get paid what they are owed",
+      "url": "https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4",
+      "publishedAt": "2026-12-31T02:00:00Z",
+      "image": "https://images.wsj.net/im-04935493?size=1.501&width=1280"
+    },
+    {
+      "sourceId": "ft",
+      "source": "华尔街日报",
+      "language": "en",
+      "category": "business",
+      "title": "What Happens When Executives Say What They Really Think About Their Customers",
+      "summary": "Gaffes at Gucci and Meta highlight the perils of speaking unfiltered about consumers—and humankind in general",
+      "url": "https://www.wsj.com/business/what-happens-when-executives-say-what-they-really-think-about-their-customers-0e48e664",
+      "publishedAt": "2026-12-31T01:42:00Z",
+      "image": "https://images.wsj.net/im-09476659?size=1.501&width=1280"
+    },
+    {
+      "sourceId": "ft",
+      "source": "华尔街日报",
+      "language": "en",
+      "category": "business",
+      "title": "Trump Is Considering New Strikes on Iran",
+      "summary": "The possible action was discussed by the president and his advisers, but no decision has been made",
+      "url": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a",
+      "publishedAt": "2026-12-31T01:31:00Z",
+      "image": "https://images.wsj.net/im-92690326?size=1.456&width=1280"
+    },
+    {
+      "sourceId": "ft",
+      "source": "华尔街日报",
+      "language": "en",
+      "category": "business",
+      "title": "How Ukrainian Special Forces Ended Up Aiding Sudanese Rebels Accused of Massacre",
+      "summary": "Kyiv’s soldiers took part in the siege of El Fasher; the aftermath left thousands dead",
+      "url": "https://www.wsj.com/world/how-ukrainian-special-forces-ended-up-aiding-sudanese-rebels-accused-of-massacre-0b79e479",
+      "publishedAt": "2026-12-31T01:00:00Z",
+      "image": "https://images.wsj.net/im-84613731?size=1.501&width=1280"
+    },
+    {
+      "sourceId": "ft",
+      "source": "华尔街日报",
+      "language": "en",
+      "category": "business",
+      "title": "America’s Nuclear Sites Are Testing Lasers to Combat Drone Threats",
+      "summary": "National Nuclear Security Administration is arming weapons-testing sites and truck convoys with novel defenses against new airborne threats",
+      "url": "https://www.wsj.com/politics/national-security/antidrone-lasers-are-coming-to-americas-nuclear-weapons-sites-7b94604b",
+      "publishedAt": "2026-12-31T01:00:00Z",
+      "image": "https://images.wsj.net/im-18378124?size=1.501&width=1280"
+    },
+    {
       "sourceId": "xiaozhong",
       "source": "小众软件",
       "language": "zh",
@@ -613,6 +690,17 @@
       "image": "https://www.appinn.com/wp-content/uploads/2026/12/eggs-christmas-2026-frog-body.avif"
     },
     {
+      "sourceId": "ft",
+      "source": "华尔街日报",
+      "language": "en",
+      "category": "business",
+      "title": "U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws",
+      "summary": "NSA and cybersecurity agencies confirm AI identified potential weaknesses in the math underlying a type of encryption used by web browsers and bitcoin",
+      "url": "https://www.wsj.com/tech/ai/u-s-urges-faster-exit-from-older-encryption-after-ai-finds-flaws-2cd3f98c",
+      "publishedAt": "2026-12-31T00:50:00Z",
+      "image": "https://images.wsj.net/im-55837460?size=1.501&width=1280"
+    },
+    {
       "sourceId": "ssp",
       "source": "少数派",
       "language": "zh",
@@ -622,6 +710,116 @@
       "url": "https://sspai.com/post/121983",
       "publishedAt": "2026-12-31T00:41:56Z",
       "image": ""
+    },
+    {
+      "sourceId": "ft",
+      "source": "华尔街日报",
+      "language": "en",
+      "category": "business",
+      "title": "America’s Fight With Canada Has a Surprise Winner: China",
+      "summary": "Beijing seizes an opening as Mark Carney tries to steer ‘middle powers’ away from their dependency on the U.S. economy and dollar",
+      "url": "https://www.wsj.com/world/china-winner-carney-trade-fight-ac4dd8b0",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "image": "https://images.wsj.net/im-28652331?size=1.501&width=1280"
+    },
+    {
+      "sourceId": "ft",
+      "source": "华尔街日报",
+      "language": "en",
+      "category": "business",
+      "title": "Tech That Will Change Your Life in 2027",
+      "summary": "From vibe coding and AI agents to humanoid robots and 21st-century military tech, we’ll witness rapid evolution in the year to come—and experience it in our personal and work lives",
+      "url": "https://www.wsj.com/tech/tech-predictions-2027-ai-robotaxis-robots-regulation-c6b374a7",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "image": "https://images.wsj.net/im-07692470?size=1.407&width=1280"
+    },
+    {
+      "sourceId": "ft",
+      "source": "华尔街日报",
+      "language": "en",
+      "category": "business",
+      "title": "Trump Issues Surprise Vetoes in New Challenge to Congress",
+      "summary": "President rejects changes to permitting law, two other bills, just days to go until Democrats take over",
+      "url": "https://www.wsj.com/politics/policy/trump-issues-surprise-vetoes-in-new-challenge-to-congress-53c483c3",
+      "publishedAt": "2026-12-30T23:32:00Z",
+      "image": "https://images.wsj.net/im-58686844?size=1.417&width=1280"
+    },
+    {
+      "sourceId": "ft",
+      "source": "华尔街日报",
+      "language": "en",
+      "category": "business",
+      "title": "U.S. Attack Threatens the Fragile Lifeline From America to Cuba",
+      "summary": "As flights pause and Havana vows to cut ties, fears grow over the cash, medicine and travel flowing from Miami",
+      "url": "https://www.wsj.com/world/americas/u-s-attack-threatens-the-fragile-lifeline-from-america-to-cuba-649bc797",
+      "publishedAt": "2026-12-30T23:00:00Z",
+      "image": "https://images.wsj.net/im-34601312?size=1.501&width=1280"
+    },
+    {
+      "sourceId": "ft",
+      "source": "华尔街日报",
+      "language": "en",
+      "category": "business",
+      "title": "2026 Was Better Than It Sounded",
+      "summary": "Behind the headlines, prosperity expanded and democracy was resilient.",
+      "url": "https://www.wsj.com/opinion/2026-was-better-than-it-sounded-9b6e2d24",
+      "publishedAt": "2026-12-30T22:30:00Z",
+      "image": "https://opinion-images.wsj.net/im-58314625/?size=1.4988290398126465&width=1280"
+    },
+    {
+      "sourceId": "ft",
+      "source": "华尔街日报",
+      "language": "en",
+      "category": "business",
+      "title": "Chicago’s Lesson in Socialism",
+      "summary": "The Brandon Johnson term ends in more taxes for nearly everyone.",
+      "url": "https://www.wsj.com/opinion/chicago-city-council-budget-taxes-ecea4473",
+      "publishedAt": "2026-12-30T22:29:00Z",
+      "image": "https://opinion-images.wsj.net/im-30947489/?size=1.4988290398126465&width=1280"
+    },
+    {
+      "sourceId": "ft",
+      "source": "华尔街日报",
+      "language": "en",
+      "category": "business",
+      "title": "What Do We Do When Cuba Is Free?",
+      "summary": "The Marshall Plan and other efforts offer lessons for making a peaceful transition to democracy.",
+      "url": "https://www.wsj.com/opinion/what-do-we-do-when-cuba-is-free-036631c5",
+      "publishedAt": "2026-12-30T22:25:00Z",
+      "image": "https://opinion-images.wsj.net/im-14601230/?size=1.4988290398126465&width=1280"
+    },
+    {
+      "sourceId": "ft",
+      "source": "华尔街日报",
+      "language": "en",
+      "category": "business",
+      "title": "My 2026 Calls: Right and Wrong",
+      "summary": "I knew voters would hand Trump a rebuke but didn’t expect the blue wave to be so big.",
+      "url": "https://www.wsj.com/opinion/my-2026-calls-right-and-wrong-819f399f",
+      "publishedAt": "2026-12-30T21:59:00Z",
+      "image": "https://opinion-images.wsj.net/im-56339262/?size=1.5005861664712778&width=1280"
+    },
+    {
+      "sourceId": "ft",
+      "source": "华尔街日报",
+      "language": "en",
+      "category": "business",
+      "title": "The Irritating Terms of 2026",
+      "summary": "‘Neocons’ favor ‘wars of choice,’ ‘evidence’ means proof, and everything’s ‘broken.’",
+      "url": "https://www.wsj.com/opinion/the-irritating-terms-of-2026-93672a8a",
+      "publishedAt": "2026-12-30T19:35:00Z",
+      "image": "https://opinion-images.wsj.net/im-57936698/?size=1.5&width=1280"
+    },
+    {
+      "sourceId": "ft",
+      "source": "华尔街日报",
+      "language": "en",
+      "category": "business",
+      "title": "How the Democrats Plan to Level Their Sights on Wall Street",
+      "summary": "Democrats preparing actions on credit cards, private equity and housing as they take control of Congress",
+      "url": "https://www.wsj.com/finance/regulation/how-the-democrats-plan-to-level-their-sights-on-wall-street-7f47fce9",
+      "publishedAt": "2026-12-30T16:29:00Z",
+      "image": "https://images.wsj.net/im-93710384?size=1.501&width=1280"
     },
     {
       "sourceId": "one",
@@ -723,127 +921,6 @@
       "image": "https://picx.zhimg.com/v2-1f8590dc22328f029e3c2eeb73f7d0c9.jpg?source=8673f162"
     },
     {
-      "sourceId": "ft",
-      "source": "金融时报",
-      "language": "zh",
-      "category": "business",
-      "title": "信达拟斥15亿买浦合 押注下一批小分子新药",
-      "summary": "信达拟斥15亿元收购苏州新药研发商浦合医药，后者已将一款小分子抗癌候选药独家授权予拜耳。",
-      "url": "https://www.ftchinese.com/story/099bfe7c-2f1b-4936-94fd-f7dbcd584b5c",
-      "publishedAt": "2026-12-30T16:00:00Z",
-      "image": "https://dq4atoxl7csa1.cloudfront.net/unsafe/1500x843/picture/2026/12/e226469c-0eb6-4ebb-990d-a3ab3d535772.png"
-    },
-    {
-      "sourceId": "ft",
-      "source": "金融时报",
-      "language": "zh",
-      "category": "business",
-      "title": "英国：盘点2026，展望2027",
-      "summary": "何越：2026年，英国迎来了一位试图为国家重新确定发展方向的首相。2027年，伯纳姆能否获得英国选民对这一方向的民主授权，将成为英国政治的重要看点。",
-      "url": "https://www.ftchinese.com/story/52acf433-7545-40cc-af3e-993d3b0761a8",
-      "publishedAt": "2026-12-30T16:00:00Z",
-      "image": "https://dq4atoxl7csa1.cloudfront.net/unsafe/1500x843/picture/2026/12/5df8e6fb-7bc0-46e5-93c2-e40c90a047b9.jpg"
-    },
-    {
-      "sourceId": "ft",
-      "source": "金融时报",
-      "language": "zh",
-      "category": "business",
-      "title": "一位经济学家的年终总结：当冷战是这个时代的“原生家庭”",
-      "summary": "万喆：这个世界，正处在冷战这个”原生家庭”的将脱离未脱离时期。二元对立的意识于这个时代，是一种宿命。",
-      "url": "https://www.ftchinese.com/story/1a4754fd-e085-48c4-bd4c-29194655f3d0",
-      "publishedAt": "2026-12-30T16:00:00Z",
-      "image": "https://dq4atoxl7csa1.cloudfront.net/unsafe/1500x843/picture/2026/12/1136519b-59dc-4717-b0d0-b02a961bbaf1.jpg"
-    },
-    {
-      "sourceId": "ft",
-      "source": "金融时报",
-      "language": "zh",
-      "category": "business",
-      "title": "每周时事分析：特朗普用台湾问题上的让步换取对古巴动武？",
-      "summary": "曹辛：特朗普可能在用台湾归属的言论，取悦中方并换取中方默认他军事打击古巴，起码使中方不至于反应过于强烈。",
-      "url": "https://www.ftchinese.com/story/27cb88da-1a45-4d52-9699-580ce01fdac1",
-      "publishedAt": "2026-12-30T16:00:00Z",
-      "image": "https://dq4atoxl7csa1.cloudfront.net/unsafe/1500x843/picture/2026/12/f48ebe66-ec0a-4ef5-8700-097848fc0cda.jpg"
-    },
-    {
-      "sourceId": "ft",
-      "source": "金融时报",
-      "language": "zh",
-      "category": "business",
-      "title": "微医再闯港股，医保生意试水广州",
-      "summary": "靠网上挂号服务起家的微医控股，近年在天津做起由地方医保付费的慢性病管理业务，如今公司再传赴港上市，也计划把这门生意拓展到广州花都。",
-      "url": "https://www.ftchinese.com/story/3ba31ee1-38c4-44c7-bbc2-db7fba88e19a",
-      "publishedAt": "2026-12-30T16:00:00Z",
-      "image": "https://dq4atoxl7csa1.cloudfront.net/unsafe/1500x843/picture/2026/12/5b1667e5-162d-470b-93f3-fd89d5a7ec3e.jpg"
-    },
-    {
-      "sourceId": "ft",
-      "source": "金融时报",
-      "language": "zh",
-      "category": "business",
-      "title": "我们为什么逃不出优绩主义？",
-      "summary": "袁漪琳：优绩主义之所以是逃不开的“宿命”，或许恰恰是因为，我们不愿意放弃那些使优绩主义得以产生的现代价值。",
-      "url": "https://www.ftchinese.com/story/110880e9-65a6-4462-9194-deae2250d000",
-      "publishedAt": "2026-12-30T16:00:00Z",
-      "image": "https://dq4atoxl7csa1.cloudfront.net/unsafe/1500x843/picture/2026/12/b8f6023d-b027-4dd8-80df-c641a6eef048.jpg"
-    },
-    {
-      "sourceId": "ft",
-      "source": "金融时报",
-      "language": "zh",
-      "category": "business",
-      "title": "上海打车变贵之后，我们该讨论什么？",
-      "summary": "刘远举：安全与自由、利益与权利，对这些问题的认知，正是社会的内在制度。",
-      "url": "https://www.ftchinese.com/story/4f85f455-d0f2-4ae8-a51b-9c9c9efe2cdc",
-      "publishedAt": "2026-12-30T16:00:00Z",
-      "image": "https://dq4atoxl7csa1.cloudfront.net/unsafe/1500x843/picture/2026/12/4f99b8d1-3bab-408c-aeb0-680614801d6f.jpg"
-    },
-    {
-      "sourceId": "ft",
-      "source": "金融时报",
-      "language": "zh",
-      "category": "business",
-      "title": "谋划2027：企业的核心竞争力，还能用来做什么？",
-      "summary": "滕斌圣、王小龙：企业在谋划2027年发展战略时，可以思考三个问题：如何充分发掘自身资源的潜在价值，如何获取和配置发展所需的资源，及如何在利用外部资源的过程中保持和发展自身的竞争优势。",
-      "url": "https://www.ftchinese.com/story/70bcbfe4-593f-4a35-b8ed-2403a7c25d59",
-      "publishedAt": "2026-12-30T16:00:00Z",
-      "image": "https://dq4atoxl7csa1.cloudfront.net/unsafe/1500x843/picture/2026/12/db9ebbc6-9080-4fb3-9008-61485f17fcc7.jpg"
-    },
-    {
-      "sourceId": "ft",
-      "source": "金融时报",
-      "language": "zh",
-      "category": "business",
-      "title": "当央企被赋予“稳市”新契约",
-      "summary": "周俊：过去，A股“稳市”常带危机应对的行政脉冲色彩，2026年岁末的组合拳则标志着监管逻辑的跃迁，从阶段性应急救市转向制度化、常态化的内在稳定机制建设。",
-      "url": "https://www.ftchinese.com/story/99138595-84df-4b82-b554-cc23ed59dfda",
-      "publishedAt": "2026-12-30T16:00:00Z",
-      "image": "https://dq4atoxl7csa1.cloudfront.net/unsafe/1500x843/picture/2026/12/34edf43a-ddc9-4dd6-a5c3-471870549596.jpg"
-    },
-    {
-      "sourceId": "ft",
-      "source": "金融时报",
-      "language": "zh",
-      "category": "business",
-      "title": "从杜甫到“AI之脑”：2026年我在阅读中的漫游",
-      "summary": "追随杜甫的诗篇，可以体会到在飘零的人生中，那些被文字承载的情感和力量；而阅读奥古斯丁、弗兰肯斯坦与AI圈的名人传记，又能看到“造物者”们的那些执着与矛盾。",
-      "url": "https://www.ftchinese.com/story/a529c99d-867b-4350-994d-d9329cbb71d5",
-      "publishedAt": "2026-12-30T16:00:00Z",
-      "image": "https://dq4atoxl7csa1.cloudfront.net/unsafe/1500x843/picture/2026/12/530793d3-751d-466c-b02d-61302c72b04c.jpg"
-    },
-    {
-      "sourceId": "ft",
-      "source": "金融时报",
-      "language": "zh",
-      "category": "business",
-      "title": "巴登-巴登：音乐家的林荫路与文豪的赌场",
-      "summary": "在漫长的岁月里，人们不断到访这座黑森林边的小城，他们之中就包括音乐家、艺术家、演员和作家，他们将生命中的一段时光留在了这里，这座城市也因此拥有了不少轶闻和秘密。",
-      "url": "https://www.ftchinese.com/story/c10aa2c4-bdb0-4593-8941-96006718c739",
-      "publishedAt": "2026-12-30T16:00:00Z",
-      "image": "https://dq4atoxl7csa1.cloudfront.net/unsafe/1500x843/picture/2026/12/2b90840f-ec4e-4940-abc7-675a53e0cf79.jpg"
-    },
-    {
       "sourceId": "nytimes",
       "source": "纽约时报",
       "language": "zh",
@@ -886,6 +963,28 @@
       "url": "https://cn.nytimes.com/opinion/20261230/china-purges-xi-jinping/",
       "publishedAt": "2026-12-30T12:00:00Z",
       "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30gewirtz-pfqk/30gewirtz-pfqk-thumbLarge-v2.jpg"
+    },
+    {
+      "sourceId": "ft",
+      "source": "华尔街日报",
+      "language": "en",
+      "category": "business",
+      "title": "The Year Concert Behavior Went Completely Off the Rails",
+      "summary": "Artists have been forced to call out unsanitary or violent fans; ‘please dear god just go to the bathroom’",
+      "url": "https://www.wsj.com/arts-culture/music/the-year-concert-behavior-went-completely-off-the-rails-8a07073c",
+      "publishedAt": "2026-12-30T11:00:00Z",
+      "image": "https://images.wsj.net/im-58349663?size=1.501&width=1280"
+    },
+    {
+      "sourceId": "ft",
+      "source": "华尔街日报",
+      "language": "en",
+      "category": "business",
+      "title": "How Bitcoin Lost Its Mojo",
+      "summary": "The biggest and oldest cryptocurrency is about to turn 18. It’s already in midlife crisis.",
+      "url": "https://www.wsj.com/finance/currencies/how-bitcoin-lost-its-mojo-3d0c6bd5",
+      "publishedAt": "2026-12-30T10:30:00Z",
+      "image": "https://images.wsj.net/im-04523343?size=1.499&width=1280"
     },
     {
       "sourceId": "xiaozhong",
@@ -1020,50 +1119,6 @@
       "image": "https://picx.zhimg.com/v2-7ead918c024b1a1500b2b8d54fd6548e.jpg?source=8673f162"
     },
     {
-      "sourceId": "ft",
-      "source": "金融时报",
-      "language": "zh",
-      "category": "business",
-      "title": "国旗与黑猫：拉脱维亚的地缘文化观察手记",
-      "summary": "勾尧：这个国家经历了帝国的野心、贸易的兴衰与大国之间的反复拉锯。可生活在这片土地的人们，却保留着一种活在当下的鲜活生命力：唱歌、跳舞、恋爱、做生意，讲信用，也不吝于表达不满。",
-      "url": "https://www.ftchinese.com/story/5a69b22a-437c-45f4-8e68-7b6d5c7a60bd",
-      "publishedAt": "2026-12-29T16:00:00Z",
-      "image": "https://dq4atoxl7csa1.cloudfront.net/unsafe/1500x843/picture/2026/12/55986eb2-ee39-4c54-ac1e-ef8bd35bd595.png"
-    },
-    {
-      "sourceId": "ft",
-      "source": "金融时报",
-      "language": "zh",
-      "category": "business",
-      "title": "地方选举后台湾政治三大焦点",
-      "summary": "林原：台湾地方选举结束不久，“政治余震”并未完全平息，这涉及县市首长选举、选后党内检讨与人事变动，以及立委补选。",
-      "url": "https://www.ftchinese.com/story/ab322b4e-2de1-49b8-aae8-1caf62a0b498",
-      "publishedAt": "2026-12-29T16:00:00Z",
-      "image": "https://dq4atoxl7csa1.cloudfront.net/unsafe/1500x843/picture/2026/12/74e8e628-b90b-4032-bf69-a2b62688a01a.jpg"
-    },
-    {
-      "sourceId": "ft",
-      "source": "金融时报",
-      "language": "zh",
-      "category": "business",
-      "title": "印日数字技术伙伴关系深化将推动东亚数字秩序重塑",
-      "summary": "王英良：日印技术伙伴关系，本质上是中等技术大国之间一场面向未来的分工试验，它扎根产业利益，借地缘政治分化与竞争大势提速，却始终受制于本土配套短板、规则理念差异和大国博弈等多重约束。",
-      "url": "https://www.ftchinese.com/story/5e00e458-58d7-4d24-adf8-da0afa64e799",
-      "publishedAt": "2026-12-29T16:00:00Z",
-      "image": "https://dq4atoxl7csa1.cloudfront.net/unsafe/1500x843/picture/2026/12/ffe36e26-3f5f-468a-a84b-cd396957ae30.jpg"
-    },
-    {
-      "sourceId": "ft",
-      "source": "金融时报",
-      "language": "zh",
-      "category": "business",
-      "title": "加密货币：共识的确立与信任的瓦解",
-      "summary": "田园、金涛：本轮数字资产暴跌，市场跌掉的不是一把被撬开的锁，而是对这把锁还能用多久的信心。密码能守多久？结论由谁检验，后果又由谁承担？",
-      "url": "https://www.ftchinese.com/story/22da297b-8f2f-42b3-9671-9901f76070b7",
-      "publishedAt": "2026-12-29T16:00:00Z",
-      "image": "https://dq4atoxl7csa1.cloudfront.net/unsafe/1500x843/picture/2026/12/c2ef75d2-ecb4-421c-82bc-44cbacd85cff.jpg"
-    },
-    {
       "sourceId": "nytimes",
       "source": "纽约时报",
       "language": "zh",
@@ -1183,61 +1238,6 @@
       "url": "https://daily.zhihu.com/story/9795003",
       "publishedAt": "2026-12-28T16:00:00Z",
       "image": "https://picx.zhimg.com/v2-36ccf4dc063140f77356b1d87268d8af.jpg?source=8673f162"
-    },
-    {
-      "sourceId": "ft",
-      "source": "金融时报",
-      "language": "zh",
-      "category": "business",
-      "title": "昔日梦想太空超越马斯克 今日追觅造吸尘器也缺钱",
-      "summary": "京东已承诺注资并提供其他支持，协助这家扫地机器人生产商的工厂复工，但部分供应商要求先收到货款。",
-      "url": "https://www.ftchinese.com/story/44cc0a92-50c2-4de8-8a47-39ec696549c9",
-      "publishedAt": "2026-12-28T16:00:00Z",
-      "image": "https://dq4atoxl7csa1.cloudfront.net/unsafe/1500x843/picture/2026/12/c2b84bea-46f1-4417-b847-8019b0e1f872.png"
-    },
-    {
-      "sourceId": "ft",
-      "source": "金融时报",
-      "language": "zh",
-      "category": "business",
-      "title": "2027年德国经济展望",
-      "summary": "袁杰：德国经济仍处于复苏之中，预测2027年的增长率为1.1%。但德国各界认定，要实现持久的强劲增长，就必须进行结构性改革。",
-      "url": "https://www.ftchinese.com/story/904c201f-f09c-4971-adb3-a7d1793d3c30",
-      "publishedAt": "2026-12-28T16:00:00Z",
-      "image": "https://dq4atoxl7csa1.cloudfront.net/unsafe/1500x843/picture/2026/12/87f5d8ec-e95d-4efe-9500-92cefbe5e62e.jpg"
-    },
-    {
-      "sourceId": "ft",
-      "source": "金融时报",
-      "language": "zh",
-      "category": "business",
-      "title": "切掉书脊，拆下封面——人工智能的繁荣不应透支未来的知识生产",
-      "summary": "卢盈瑾：人工智能创造的新财富，应当为新一轮研究与创作提供经济支持。以知识生产的退步换取知识传播的进步，绝不是知识经济的进步。",
-      "url": "https://www.ftchinese.com/story/2d4facae-c749-47d5-851b-fd8a06d66ff2",
-      "publishedAt": "2026-12-28T16:00:00Z",
-      "image": "https://dq4atoxl7csa1.cloudfront.net/unsafe/1500x843/picture/2026/12/cd557a95-3110-4b66-a98a-fbc211420a95.jpg"
-    },
-    {
-      "sourceId": "ft",
-      "source": "金融时报",
-      "language": "zh",
-      "category": "business",
-      "title": "古巴危机与西半球秩序之争",
-      "summary": "王晨晨：在持续数十年的经济封锁之后，美国为何选择在此时直接使用武力？委内瑞拉的先例能否在古巴重演？这些问题的背后，是美国周边安全与拉美国家战略自主之间的深层矛盾。",
-      "url": "https://www.ftchinese.com/story/2654c74d-78ed-44da-bf17-ceebd0578c67",
-      "publishedAt": "2026-12-28T16:00:00Z",
-      "image": "https://dq4atoxl7csa1.cloudfront.net/unsafe/1500x843/picture/2026/12/555fcfd1-f9fe-4fcd-8ca1-937a72ffe1d7.jpg"
-    },
-    {
-      "sourceId": "ft",
-      "source": "金融时报",
-      "language": "zh",
-      "category": "business",
-      "title": "从巨型展厅到一间会议室：追觅无边界扩张的账单",
-      "summary": "陆媛：从年初在拉斯维加斯多馆联动，到年末退掉巨型展厅、退守一间会议室做务实对接，追觅用十一个月的时间，为中国硬件出海企业上了一堂昂贵的资产负债表课。",
-      "url": "https://www.ftchinese.com/story/13fd07fb-5530-4da4-b4cc-6e498cb5b209",
-      "publishedAt": "2026-12-28T16:00:00Z",
-      "image": "https://dq4atoxl7csa1.cloudfront.net/unsafe/1500x843/picture/2026/12/67b5cc41-499a-4179-a5e3-cf8121132b0d.jpg"
     },
     {
       "sourceId": "nytimes",
@@ -1596,6 +1596,28 @@
       "source": "36氪",
       "language": "zh",
       "category": "technology",
+      "title": "LVMH与爱马仕家族继承人就股份纠纷达成和解",
+      "summary": "12月31日消息，法国奢侈品巨头路威酩轩集团（LVMH）发表声明称，经调解，已与爱马仕家族第五代继承人尼古拉·皮埃什（Nicolas Puech）达成和解，按双方均可接受的公平条款解决彼此间的全部法律纠纷，但未披露具体和解条款。受消息影响，LVMH股价在巴黎早盘小幅低开，爱马仕股价变化不大。（界面）",
+      "url": "https://36kr.com/newsflashes/4135926612682505?f=rss",
+      "publishedAt": "2026-12-31 17:22:07  +0800",
+      "image": ""
+    },
+    {
+      "sourceId": "kr",
+      "source": "36氪",
+      "language": "zh",
+      "category": "technology",
+      "title": "永杰新材：取得不超9000万元股票回购贷款承诺函",
+      "summary": "36氪获悉，永杰新材公告，公司收到中国工商银行股份有限公司萧山分行出具的《贷款承诺函》，承诺为公司提供不超9000万元贷款额度专项用于股票回购，贷款期限不超过三年。",
+      "url": "https://36kr.com/newsflashes/4135924397221376?f=rss",
+      "publishedAt": "2026-12-31 17:19:51  +0800",
+      "image": ""
+    },
+    {
+      "sourceId": "kr",
+      "source": "36氪",
+      "language": "zh",
+      "category": "technology",
       "title": "同方股份：取得不超1.8亿元股票回购贷款承诺函",
       "summary": "36氪获悉，同方股份公告，近日，公司收到北京银行股份有限公司中关村分行出具的《贷款承诺函》，承诺为公司提供不超1.8亿元贷款额度专项用于股票回购，贷款期限不超过三年。",
       "url": "https://36kr.com/newsflashes/4135917318563335?f=rss",
@@ -1629,7 +1651,7 @@
       "source": "36氪",
       "language": "zh",
       "category": "technology",
-      "title": "工信���加强智能穿戴设备进网管理工作",
+      "title": "工信部加强智能穿戴设备进网管理工作",
       "summary": "36氪获悉，工信部发布关于加强智能穿戴设备进网管理工作的通知。明确设备进网要求。接入公用电信网，具备智能交互、数据采集和信息处理能力的智能穿戴设备，应依法取得电信设备进网许可。在电信设备目录“数据终端”下设“智能眼镜”“智能手表/手环”等类别。智能穿戴设备应当符合国家标准、通信行业标准、工业和信息化部规定的团体标准及相关要求。",
       "url": "https://36kr.com/newsflashes/4135912291215109?f=rss",
       "publishedAt": "2026-12-31 17:07:32  +0800",
@@ -1721,28 +1743,6 @@
       "summary": "36氪获悉，同和药业公告，近日，公司收到中国建设银行股份有限公司奉新支行出具的《贷款承诺函》，承诺为公司提供4500万元贷款专项用于股份回购，贷款期限3年。",
       "url": "https://36kr.com/newsflashes/4135877643970051?f=rss",
       "publishedAt": "2026-12-31 16:32:18  +0800",
-      "image": ""
-    },
-    {
-      "sourceId": "kr",
-      "source": "36氪",
-      "language": "zh",
-      "category": "technology",
-      "title": "国内首款“筷子夹”火箭通过关键结构考验，跃迁一号向2027年首飞迈进",
-      "summary": "近日，大航跃迁首飞箭跃迁一号一级箱间段与短壳联合静力试验圆满成功。 此次试验针对直径4.2米的一级箱间段与短壳开展大载荷工况下的结构强度联合验证，各测点应变、位移数据与仿真预示结果高度一致，验证了组合结构设计方案的合理性及整体承载能力，为跃迁一号2027年首飞及后续“筷子夹”可重复使用技术验证奠定了坚实基础。",
-      "url": "https://36kr.com/newsflashes/4135872438461955?f=rss",
-      "publishedAt": "2026-12-31 16:27:00  +0800",
-      "image": ""
-    },
-    {
-      "sourceId": "kr",
-      "source": "36氪",
-      "language": "zh",
-      "category": "technology",
-      "title": "工信部发布关于防范攻击篡改银企直联支付指令实施资金盗转的风险提示",
-      "summary": "近日，工业和信息化部网络安全威胁和漏洞信息共享平台（NVDB）监测发现，有攻击者借助人工智能等攻击工具，利用暴露在公共互联网的办公系统、财务系统、银企直联系统及基础软件等高危漏洞，以及相关系统API接口无认证或弱鉴权等缺陷实施网络攻击，伪造付款指令并通过银企直联通道盗转企业和机构账户资金，危害严重。建议相关单位及时排查并采取防范措施。一是全面排查修复办公系统、财务系统、银企直联系统，以及Windows操作系统等基础软件安全漏洞，并关注相关厂商安全公告，及时更新产品版本。二是全面排查银企直联相关系统API接口鉴权和认证机制，确保使用强口令并定期轮换。同时，可采取增加API接口限流、非工作时段停用等安全策略。三是全面收敛互联网暴露面，非…",
-      "url": "https://36kr.com/newsflashes/4135870062355974?f=rss",
-      "publishedAt": "2026-12-31 16:24:35  +0800",
       "image": ""
     }
   ]
