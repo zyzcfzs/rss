@@ -1,0 +1,73 @@
+name: News and Pages
+
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions: {}
+
+concurrency:
+  group: relay-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pages: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - name: Check parser and feed configuration
+        run: python -m unittest discover -s tests -v
+      - name: Fetch and merge RSS and Atom feeds
+        if: github.event_name != 'push'
+        run: python scripts/fetch_news.py
+      - name: Verify the exact snapshot being published
+        run: python scripts/check_site.py
+      - name: Commit only the new snapshot
+        if: github.event_name != 'push'
+        run: |
+          set -euo pipefail
+          git add -- site/data/news.json
+          if git diff --cached --quiet; then
+            echo "No changes to publish in Git."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "data: refresh news snapshot"
+          git push origin HEAD:main || {
+            echo "::error::Cannot push to main. Check Actions write access and branch rules. If main advanced, rerun the workflow."
+            exit 1
+          }
+      - uses: actions/configure-pages@v6
+      # Publish this checkout, including the JSON just committed by the bot.
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: publish
+        uses: actions/deploy-pages@v5
