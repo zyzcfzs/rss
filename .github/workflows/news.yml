@@ -31,12 +31,10 @@ jobs:
       - name: Check parser and feed configuration
         run: python -m unittest discover -s tests -v
       - name: Fetch and merge RSS and Atom feeds
-        if: github.event_name != 'push'
         run: python scripts/fetch_news.py
       - name: Verify the exact snapshot being published
         run: python scripts/check_site.py
       - name: Commit only the new snapshot
-        if: github.event_name != 'push'
         run: |
           set -euo pipefail
           git add -- site/data/news.json
