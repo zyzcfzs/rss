@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T16:58:26Z",
+  "updatedAt": "2026-12-31T16:59:36Z",
   "sources": [
     {
       "id": "kr",
@@ -8,7 +8,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T16:58:26Z"
+      "lastSuccess": "2026-12-31T16:59:36Z"
     },
     {
       "id": "xiaozhong",
@@ -16,7 +16,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T16:58:26Z"
+      "lastSuccess": "2026-12-31T16:59:36Z"
     },
     {
       "id": "ryf",
@@ -24,7 +24,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T16:58:26Z"
+      "lastSuccess": "2026-12-31T16:59:36Z"
     },
     {
       "id": "ssp",
@@ -32,7 +32,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T16:58:26Z"
+      "lastSuccess": "2026-12-31T16:59:36Z"
     },
     {
       "id": "one",
@@ -40,7 +40,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T16:58:26Z"
+      "lastSuccess": "2026-12-31T16:59:36Z"
     },
     {
       "id": "nytimes",
@@ -48,7 +48,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T16:58:26Z"
+      "lastSuccess": "2026-12-31T16:59:36Z"
     },
     {
       "id": "zhihu",
@@ -56,7 +56,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T16:58:26Z"
+      "lastSuccess": "2026-12-31T16:59:36Z"
     },
     {
       "id": "xueqiu",
@@ -64,7 +64,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T16:58:26Z"
+      "lastSuccess": "2026-12-31T16:59:36Z"
     },
     {
       "id": "bloomberg",
@@ -72,7 +72,7 @@
       "category": "business",
       "language": "en",
       "status": "ok",
-      "lastSuccess": "2026-12-31T16:58:26Z"
+      "lastSuccess": "2026-12-31T16:59:36Z"
     },
     {
       "id": "ft",
@@ -80,7 +80,7 @@
       "category": "business",
       "language": "en",
       "status": "ok",
-      "lastSuccess": "2026-12-31T16:58:26Z"
+      "lastSuccess": "2026-12-31T16:59:36Z"
     }
   ],
   "articles": [
@@ -1508,7 +1508,7 @@
       "source": "36氪",
       "language": "zh",
       "category": "technology",
-      "title": "求购垣信老股份额；求购上海微电子老股份额｜资情留言板第187期",
+      "title": "求购垣信老股份额；求购上海微电子老股份额｜资情留言板���187期",
       "summary": "资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。 本文是这个栏目的第187期。如果你对本文提到的相关的交易线索感兴趣，希望接触这些潜在的交易对手，或者如果你手中直接握有希望交易的资金或者资产，欢迎与我们联系。（邮箱：zcjy@36kr.com） 一、本月新增 1、求购垣信老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约5000万人民币 交易方式：直接老股交易，可以接受进入结构 联系方式：zcjy@36kr.com 2、求购上海微电子老股份额（预期估值面议） 交易价格…",
       "url": "https://36kr.com/p/4069176073343879?f=rss",
       "publishedAt": "2026-12-31 17:03:40  +0800",
@@ -1541,7 +1541,7 @@
       "source": "36氪",
       "language": "zh",
       "category": "technology",
-      "title": "盒马成了这届年轻人的「仪式感供应��」",
+      "title": "盒马成了这届年轻人的「仪式感供应商」",
       "summary": "撰文｜芋头 当朋友圈被各类“年度报告”刷屏的时候，意味着一年又快要过去了。 不知道你有没有发现：今年刷到的报告变“小”了，少了精确到小数点后两位的统计数字，更多的是一些小事： 深夜三点听到的一首歌、把每天刷的帖子写成一首诗、给自己做出了一顿漂亮饭、给小猫织了一件毛衣、给家里换了新的布置……越来越多具体的“小事”成了年轻人的“年度高光时刻”。 周末的小火锅，在盒马鲜生一站购齐 “大水大睡理论”影响下的年轻人，逐渐脱离那些“看起来很隆重”的里程碑数字，不再纠结于0点0分那一刻的跨年倒计时。 但这并不意味着年轻人缺少仪式感，他们要的是自己制造仪式，他们有自己的“仪式感供应商”。 01 你以为年轻人的跨年夜be like…… 一年前，某地跨…",
       "url": "https://36kr.com/p/4135772565415688?f=rss",
       "publishedAt": "2026-12-31 14:49:01  +0800",
