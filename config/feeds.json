@@ -6,9 +6,9 @@
     { "id": "kr", "name": "36氪", "url": "https://www.36kr.com/feed", "language": "zh", "category": "technology" },
     { "id": "xiaozhong", "name": "小众软件", "url": "https://www.appinn.com/feed", "language": "zh", "category": "technology" }, 
     { "id": "ryf", "name": "阮一峰的网络日志", "url": "http://feeds.feedburner.com/ruanyifeng", "language": "zh", "category": "technology" },
-    { "id": "wallcn", "name": "华尔街见闻", "url": "https://dedicated.wallstreetcn.com/rss.xml", "language": "zh", "category": "business" },
-    { "id": "zaobao", "name": "联合早报", "url": "https://rsshub.app/zaobao/realtime/world", "language": "zh", "category": "business" },
-    { "id": "xueqiu", "name": "雪球热帖", "url": "https://rsshub.app/xueqiu/hots", "language": "zh", "category": "business" },
-    { "id": "zhihu", "name": "知乎日报", "url": "https://rsshub.app/zhihu/daily", "language": "zh", "category": "business" }
+    { "id": "wallcn", "name": "华尔街见闻", "url": "https://plink.anyfeeder.com/weixin/wallstreetcn", "language": "zh", "category": "business" },
+    { "id": "ssp", "name": "少数派", "url": "https://sspai.com/feed", "language": "zh", "category": "technology" },
+    { "id": "ar", "name": "Abnormal Returns", "url": "https://abnormalreturns.com/feed/", "language": "en", "category": "business" },
+    { "id": "zaobao", "name": "联合早报", "url": "https://plink.anyfeeder.com/zaobao/realtime/world", "language": "zh", "category": "business" }
   ]
 }
