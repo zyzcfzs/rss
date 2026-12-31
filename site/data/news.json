@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T16:59:36Z",
+  "updatedAt": "2026-12-31T22:39:36Z",
   "sources": [
     {
       "id": "kr",
@@ -8,7 +8,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T16:59:36Z"
+      "lastSuccess": "2026-12-31T22:39:36Z"
     },
     {
       "id": "xiaozhong",
@@ -16,7 +16,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T16:59:36Z"
+      "lastSuccess": "2026-12-31T22:39:36Z"
     },
     {
       "id": "ryf",
@@ -24,7 +24,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T16:59:36Z"
+      "lastSuccess": "2026-12-31T22:39:36Z"
     },
     {
       "id": "ssp",
@@ -32,7 +32,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T16:59:36Z"
+      "lastSuccess": "2026-12-31T22:39:36Z"
     },
     {
       "id": "one",
@@ -40,7 +40,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T16:59:36Z"
+      "lastSuccess": "2026-12-31T22:39:36Z"
     },
     {
       "id": "nytimes",
@@ -48,7 +48,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T16:59:36Z"
+      "lastSuccess": "2026-12-31T22:39:36Z"
     },
     {
       "id": "zhihu",
@@ -56,7 +56,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T16:59:36Z"
+      "lastSuccess": "2026-12-31T22:39:36Z"
     },
     {
       "id": "xueqiu",
@@ -64,7 +64,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T16:59:36Z"
+      "lastSuccess": "2026-12-31T22:39:36Z"
     },
     {
       "id": "bloomberg",
@@ -72,7 +72,7 @@
       "category": "business",
       "language": "en",
       "status": "ok",
-      "lastSuccess": "2026-12-31T16:59:36Z"
+      "lastSuccess": "2026-12-31T22:39:36Z"
     },
     {
       "id": "ft",
@@ -80,10 +80,307 @@
       "category": "business",
       "language": "en",
       "status": "ok",
-      "lastSuccess": "2026-12-31T16:59:36Z"
+      "lastSuccess": "2026-12-31T22:39:36Z"
     }
   ],
   "articles": [
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "Trump Cuts Auto Tariff Rate For Firms That Expand US Production",
+      "summary": "President Donald Trump announced a plan to offer lower tariff rates for global auto manufacturers that build new plants in the US.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-cuts-auto-tariff-rate-for-firms-that-expand-us-production",
+      "publishedAt": "2026-12-31T22:13:08Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i1dHJdEzyQoo/v1/360x-1.webp"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
+      "summary": "The “bear market in diversification” continues to live up to its name.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year",
+      "publishedAt": "2026-12-31T21:44:04Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iHKvCgF.UuJE/v1/360x-1.webp"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "Virginia Is Fifth State to Declare Emergency After Cyberattacks",
+      "summary": "Virginia Governor Abigail Spanberger declared an emergency after cyberattacks on the state’s social services and wildlife agencies, joining four other states that made similar moves earlier this month.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/virginia-is-fifth-state-to-declare-emergency-after-cyberattacks",
+      "publishedAt": "2026-12-31T21:43:25Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iUX2ZsMyWM_E/v1/360x-1.webp"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "Trump Plans 35% Tariff on Canadian Vehicles and Parts",
+      "summary": "President Donald Trump said he plans to increase tariffs on Canadian-made vehicles and auto parts to 35%, a major escalation in the trade battle between two allies that will upend supply chains in one of North America’s most important industries.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-plans-35-tariff-on-canadian-vehicles-and-parts",
+      "publishedAt": "2026-12-31T21:42:29Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/it4Bu2R90TrI/v1/360x-1.webp"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "Trump Names EPA Chief Zeldin as Acting Ambassador to the UN",
+      "summary": "President Donald Trump said he is tapping Lee Zeldin, the head of the Environmental Protection Agency, to also serve as acting US ambassador to the United Nations.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-names-epa-chief-zeldin-as-acting-ambassador-to-the-un",
+      "publishedAt": "2026-12-31T21:20:39Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i1iX1F8B5X00/v1/360x-1.webp"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "China Sets Framework for Retaliation Against Financial Sanctions",
+      "summary": "China is laying the legal groundwork to hit back at potential financial sanctions, with legislation asserting Beijing’s authority to counter strike overseas measures targeting Chinese interests in areas ranging from currency to payments.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/china-sets-framework-for-retaliation-against-financial-sanctions",
+      "publishedAt": "2026-12-31T21:19:08Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iaoj9Kj.8vNw/v1/360x-1.webp"
+    },
+    {
+      "sourceId": "ft",
+      "source": "华尔街日报",
+      "language": "en",
+      "category": "business",
+      "title": "Markets Cap a Tumultuous Year With a New Bout of Uncertainty",
+      "summary": "Oil’s global benchmark price ends up 48% for the year, as Nasdaq closes more than 11% below its October high",
+      "url": "https://www.wsj.com/finance/commodities-futures/markets-cap-a-tumultuous-year-with-a-new-bout-of-uncertainty-c137be26",
+      "publishedAt": "2026-12-31T21:17:00Z",
+      "image": "https://images.wsj.net/im-41901668?size=1.501&width=1280"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "LA Lakers $12.5 Billion Sale Cleared as Buss Family Settles",
+      "summary": "Jeanie Buss, a part owner of the Los Angeles Lakers basketball team, has settled litigation she brought against her family, clearing the way for a sale of the franchise.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/jeanie-buss-settles-litigation-regarding-sale-of-la-lakers",
+      "publishedAt": "2026-12-31T20:19:14Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i51XL5dAM6Ec/v1/360x-1.webp"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "FAA Finalizes Deal for US to Acquire Stake in Contractor ASI",
+      "summary": "The Federal Aviation Administration finalized a deal to give the US government the ability to buy a stake in the startup that supplied an artificial intelligence tool to the agency designed to reduce flight delays.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/faa-finalizes-deal-for-us-to-acquire-stake-in-contractor-asi",
+      "publishedAt": "2026-12-31T20:15:43Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i1DXV8LsQ1Ww/v0/360x-1.webp"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "Macron Calls on French to Resist Defeatism in Presidential Vote",
+      "summary": "Emmanuel Macron called on the French people to resist giving into anger when they vote to replace him in April, acknowledging he’d failed to achieve everything he set out to during a decade in power.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/macron-calls-on-french-to-resist-defeatism-in-presidential-vote",
+      "publishedAt": "2026-12-31T20:12:26Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iMPFunliDQvE/v1/360x-1.webp"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "State Farm Agrees to Reexamine LA Wildfire Claims in Settlement",
+      "summary": "State Farm reached a settlement with California state insurance officials to give thousands of policyholders an opportunity to challenge disputed insurance claims from wildfires that devastated some Los Angeles neighborhoods two years ago.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/state-farm-agrees-to-reexamine-la-wildfire-claims-in-settlement",
+      "publishedAt": "2026-12-31T20:08:15Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iDmMiDQ.iI2M/v1/360x-1.webp"
+    },
+    {
+      "sourceId": "ft",
+      "source": "华尔街日报",
+      "language": "en",
+      "category": "business",
+      "title": "Afghanistan’s Opium Business Is Back and Spreading Beyond Its Borders",
+      "summary": "Despite Taliban efforts to ban poppies, farmers are spreading the crop to neighboring Iran and Pakistan",
+      "url": "https://www.wsj.com/world/middle-east/afghanistans-opium-business-is-back-and-spreading-beyond-its-borders-44edfe91",
+      "publishedAt": "2026-12-31T19:25:00Z",
+      "image": "https://images.wsj.net/im-18169915?size=1.501&width=1280"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "Nvidia-Backed Startup Wins FCC Approval for Orbital Data Centers",
+      "summary": "The US Federal Communications Commission issued its second approval for an orbital data center network, authorizing a plan by Nvidia Corp.-backed Starcloud Inc. to operate as many as 88,000 satellites.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers",
+      "publishedAt": "2026-12-31T19:17:04Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iwn9XP9m33NE/v1/360x-1.webp"
+    },
+    {
+      "sourceId": "ft",
+      "source": "华尔街日报",
+      "language": "en",
+      "category": "business",
+      "title": "FAA Inks Deal for Stake in AI Technology Contractor",
+      "summary": "Agreement allows U.S. government to own up to 10% of startup Air Space Intelligence, the provider of an air-traffic management tool",
+      "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411",
+      "publishedAt": "2026-12-31T19:00:00Z",
+      "image": "https://images.wsj.net/im-33621176?size=1.333&width=1280"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "Dollar Extends Rally to Reach Highest Level Since March 2025",
+      "summary": "The dollar extended its rally on the final day of the year to reach its highest level since March 2025, as a jump in oil prices fanned inflation concerns and cemented expectations for further Federal Reserve interest-rate increases.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/dollar-extends-rally-to-reach-highest-level-since-march-2025",
+      "publishedAt": "2026-12-31T18:54:30Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iBPP0NEhd6fU/v0/360x-1.webp"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "Why Is Trump Threatening Iran’s Pickaxe Mountain Site?",
+      "summary": "Amid concerns about an escalation of the simmering war the US and Israel have fought with Iran, one potential target is a central focus. US President Donald Trump has repeatedly threatened to bomb Pickaxe Mountain, a heavily fortified underground complex in Iran suspected of housing nuclear-related facilities. While it…",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/what-s-pickaxe-mountain-the-iranian-complex-trump-threatens-to-bomb",
+      "publishedAt": "2026-12-31T18:42:28Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/imsqN.BMBwvE/v0/360x-1.webp"
+    },
+    {
+      "sourceId": "ft",
+      "source": "华尔街日报",
+      "language": "en",
+      "category": "business",
+      "title": "How Betting Apps Have Hooked a New Generation of Teenage Gamblers",
+      "summary": "Card data and school network requests show how teens are flocking to sportsbooks and prediction markets",
+      "url": "https://www.wsj.com/business/media/how-betting-apps-have-hooked-a-new-generation-of-teenage-gamblers-7578910d",
+      "publishedAt": "2026-12-31T18:36:00Z",
+      "image": "https://images.wsj.net/im-07811091?size=1.000&width=1280"
+    },
+    {
+      "sourceId": "ft",
+      "source": "华尔街日报",
+      "language": "en",
+      "category": "business",
+      "title": "What to Watch Out for in 2027",
+      "summary": "The AI boom, a French election and other known unknowns.",
+      "url": "https://www.wsj.com/opinion/what-to-watch-out-for-in-2027-80d77719",
+      "publishedAt": "2026-12-31T18:34:00Z",
+      "image": "https://opinion-images.wsj.net/im-83563291/?size=1.5005861664712778&width=1280"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "Indie Film Studio A24 Buys Los Feliz 3 Theatre in Los Angeles",
+      "summary": "Independent film studio A24 has purchased the Los Feliz 3 Theatre in Los Angeles, an Art Deco-style landmark in an east side neighborhood with ties to early Hollywood.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/indie-film-studio-a24-buys-los-feliz-3-theatre-in-los-angeles",
+      "publishedAt": "2026-12-31T18:23:40Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iihNuLQ2Z4oQ/v1/360x-1.webp"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "US to Kick Off New Year With a Shrinking Population, Census Says",
+      "summary": "The Census Bureau’s US population clock is set to start ticking backwards heading into 2027, a rare event stemming from a decline in international immigration.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-to-kick-off-new-year-with-a-shrinking-population-census-says",
+      "publishedAt": "2026-12-31T17:48:48Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i8bfjlI6tjfU/v0/360x-1.webp"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "Exxon Said to Pick Oil Veteran Tucker to Lead Gas, Power Trading",
+      "summary": "ExxonMobil Holdings Corp. is set to name seasoned oil trader Matt Tucker as global head of natural gas and power trading, according to people with direct knowledge of the moves, an area where the company is seeking to boost revenue and tackle high attrition.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/exxon-said-to-pick-oil-veteran-tucker-to-lead-gas-power-trading",
+      "publishedAt": "2026-12-31T17:43:14Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/imJZgUI2c.Kk/v0/360x-1.webp"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "La crisis de combustible en Cuba retrasa la llegada de ayuda vital desde Florida",
+      "summary": "Las exportaciones estadounidenses a Cuba alcanzan su nivel más alto en décadas, pero la escasez de gasolina dificulta la distribución de alimentos y medicamentos en la isla.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/escasez-de-gasolina-en-cuba-afecta-los-envios-de-ayuda-desde-ee-uu",
+      "publishedAt": "2026-12-31T17:17:52Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iGkZDSemjOWU/v1/360x-1.webp"
+    },
+    {
+      "sourceId": "ft",
+      "source": "华尔街日报",
+      "language": "en",
+      "category": "business",
+      "title": "A 1998 Program Let Cops Moonlight as Security. A Mass Shooting Is Testing It.",
+      "summary": "A lawsuit blames the NYPD for not keeping people safe in a Park Avenue office tower",
+      "url": "https://www.wsj.com/us-news/a-1998-program-let-cops-moonlight-as-security-a-mass-shooting-is-testing-it-5f59b5a8",
+      "publishedAt": "2026-12-31T17:16:00Z",
+      "image": "https://images.wsj.net/im-11559084?size=1.501&width=1280"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "NYC Olive Garden’s $1,099 New Year’s Eve Celebration Sells Out",
+      "summary": "It’s the place to be on New Year’s Eve in New York City, especially if you want to watch the ball drop. And even at $1,099 a pop, the tickets are already all gone.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/nyc-olive-garden-s-1-099-new-year-s-eve-celebration-sells-out",
+      "publishedAt": "2026-12-31T17:09:18Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/icMzTmnoEoI0/v0/360x-1.webp"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "US Mortgage Rates Climb to 7.25%, Capping Tough Year for Home Buyers",
+      "summary": "US mortgage rates climbed in the final week of 2026, capping a difficult year for homebuyers as elevated borrowing costs eroded purchasing power and weighed on sales.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-mortgage-rates-climb-to-7-25-capping-tough-year-for-home-buyers",
+      "publishedAt": "2026-12-31T17:00:00Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/idIwJ1o8redw/v0/360x-1.webp"
+    },
+    {
+      "sourceId": "bloomberg",
+      "source": "彭博社",
+      "language": "en",
+      "category": "business",
+      "title": "Donald Sussman to Turn Hedge Fund Paloma Into Family Office",
+      "summary": "Donald Sussman, founder of Paloma Partners Management, plans to return all external cash to investors and turn the hedge fund into a family office, according to a person familiar with the matter.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/donald-sussman-to-turn-hedge-fund-paloma-into-family-office",
+      "publishedAt": "2026-12-31T16:34:32Z",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i9m98DSfEfaY/v1/360x-1.webp"
+    },
+    {
+      "sourceId": "ft",
+      "source": "华尔街日报",
+      "language": "en",
+      "category": "business",
+      "title": "Peloton Used to Mock the Gym. Now It’s Central to the Company’s Revival.",
+      "summary": "Under former Apple executive Peter Stern, the company is trying to expand its workouts outside the home",
+      "url": "https://www.wsj.com/business/peloton-used-to-mock-the-gym-now-its-central-to-the-companys-revival-598e4708",
+      "publishedAt": "2026-12-31T16:19:00Z",
+      "image": "https://images.wsj.net/im-66935973?size=1.429&width=1280"
+    },
     {
       "sourceId": "xueqiu",
       "source": "雪球热门",
@@ -100,19 +397,30 @@
       "source": "彭博社",
       "language": "en",
       "category": "business",
-      "title": "Private Credit Finds Opportunity in the AI Boom That Rattled It",
+      "title": "Private Credit Finds Opportunity in AI Boom That Rattled It",
       "summary": "A historically bad year for direct lending has private credit giants leaning into one of the very things that helped fuel the downturn: artificial intelligence.",
       "url": "https://www.bloomberg.com/news/articles/2026-12-31/private-credit-finds-opportunity-in-the-ai-boom-that-rattled-it",
       "publishedAt": "2026-12-31T16:03:14Z",
       "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iPvNXhmmz5FY/v0/360x-1.webp"
     },
     {
+      "sourceId": "one",
+      "source": "ONE · 一个",
+      "language": "zh",
+      "category": "world",
+      "title": "VOL.5200 新年寄语：捍卫好奇心，保持活人感",
+      "summary": "VOL.5200 · 2027-01-01 · 摄影 ｜ 每日一图：但愿在新的一年里，我们能远离一切古怪的事，大家都能做个健全的人。 ｜ 每日一文《新年寄语：捍卫好奇心，保持活人感》 作者/「一个」作者 ｜ 一个问题：一周的心情｜本周小记精选",
+      "url": "https://www.wufazhuce.com/article/7425",
+      "publishedAt": "2026-12-31T16:00:00Z",
+      "image": "https://image.wufazhuce.com/FgNYJy4h1Hk-v04PqCiAuENhzcg5"
+    },
+    {
       "sourceId": "bloomberg",
       "source": "彭博社",
       "language": "en",
       "category": "business",
-      "title": "S&P 500 Sinks Toward Key Options Level as Expiration Approaches",
-      "summary": "The drop in stocks Thursday has the S&P 500 approaching a large options position that expires at the end of the session, potentially adding volatility to an already thin year-end session.",
+      "title": "S&P 500 Sinks to Key Options Level as Expiration Approaches",
+      "summary": "The drop in stocks Thursday took the S&P 500 down to a large options position that expires at the end of the session, potentially adding volatility to already-thin year-end trading.",
       "url": "https://www.bloomberg.com/news/articles/2026-12-31/s-p-500-sinks-toward-key-options-level-as-expiration-approaches",
       "publishedAt": "2026-12-31T15:57:01Z",
       "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ikTONHPzsuhQ/v0/360x-1.webp"
@@ -151,17 +459,6 @@
       "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iK8dzXPdiLPE/v0/360x-1.webp"
     },
     {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "France’s ID Card Agency Suspends Site After Cyberattack",
-      "summary": "France’s Interior Ministry suspended services on the website of the agency that manages identification documents on Thursday after the latest in a wave of cyberattacks enabled by AI.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/france-s-id-card-agency-suspends-site-after-cyberattack",
-      "publishedAt": "2026-12-31T15:20:54Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i9w8YDHkWIl8/v0/360x-1.webp"
-    },
-    {
       "sourceId": "ft",
       "source": "华尔街日报",
       "language": "en",
@@ -184,28 +481,6 @@
       "image": ""
     },
     {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "Private Schools Go on $620 Million Debt Spree to Win Over Wealthy Families",
-      "summary": "US private schools are on a borrowing spree to upgrade campuses with perks such as innovation labs, classrooms for subjects like fashion and design, and even golf simulators, all part of a race to win over a dwindling pool of wealthy students.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-private-school-borrowing-hits-near-record-620-million-in-2026",
-      "publishedAt": "2026-12-31T15:09:46Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ihihJrU9rs.Q/v0/360x-1.webp"
-    },
-    {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "Ethiopia, Sudan Trade Barbs Amid Concerns of Wider Instability",
-      "summary": "Ethiopia and Sudan exchanged accusations over cross-border attacks, escalating tension between the two neighbors amid mounting concern over spillovers from Sudan’s ongoing civil war and wider regional instability.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/ethiopia-sudan-trade-barbs-amid-concerns-of-wider-instability",
-      "publishedAt": "2026-12-31T15:08:49Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/imxPeh.hedGM/v1/360x-1.webp"
-    },
-    {
       "sourceId": "ft",
       "source": "华尔街日报",
       "language": "en",
@@ -215,72 +490,6 @@
       "url": "https://www.wsj.com/business/logistics/inside-the-19-billion-overhaul-of-new-yorks-jfk-international-f009c5c0",
       "publishedAt": "2026-12-31T15:02:00Z",
       "image": ""
-    },
-    {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "MS&AD Seeks 30-Fold Increase in Japan Private Credit Investment",
-      "summary": "MS&AD Insurance Group Holdings Inc. plans to increase its investment in Japanese private credit to ¥300 billion ($1.8 billion) by around fiscal 2030, a roughly 30-fold increase from its current level, as it seeks longer-dated, higher-yielding assets to support a revamp of its life insurance business.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/ms-ad-seeks-30-fold-increase-in-japan-private-credit-investment",
-      "publishedAt": "2026-12-31T15:00:01Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iHtoQZu.wz6g/v0/600x-1.jpg"
-    },
-    {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "What to Know About MERS Virus as Mystery Infections Emerge in China",
-      "summary": "China has reported its first cases of Middle East respiratory syndrome (MERS) in more than a decade, including one death, prompting investigations into how the patients contracted the virus and whether it has spread further.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/mers-virus-what-to-know-as-china-reports-first-cases-since-2015",
-      "publishedAt": "2026-12-31T14:26:22Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i0zvzI7rlCRM/v0/360x-1.webp"
-    },
-    {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "El club de los más ricos del mundo tiene nuevos ganadores: quién ganó y quién perdió en 2026",
-      "summary": "Los 500 más ricos del mundo cerraron 2026 con US$617.000 millones adicionales en sus fortunas. La inteligencia artificial y el petróleo marcaron el reparto de la riqueza.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/elon-musk-lidera-otro-ano-de-ganancias-para-los-mas-ricos-del-mundo",
-      "publishedAt": "2026-12-31T14:23:02Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i.Jlib02_qa0/v0/360x-1.webp"
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "2026年小结",
-      "summary": "26年热闹异常，上天入地，最终收盘收益-12.5%。纸面富贵，终成南柯一梦，太多东西可以总结，教训满箩筐。去年末的持仓结构相对分散合理，今年由于上半年轰轰烈烈的AI行情，使得重心逐渐向AI相关产业链靠近，最高时相关持仓接近90%,埋下了滑铁卢的炸弹。年末经过适当的调整以及去杠杆，把Ai持...",
-      "url": "https://xueqiu.com/3577914518/423061264",
-      "publishedAt": "2026-12-31T14:19:59Z",
-      "image": "https://xqimg.imedao.com/1a2cc53c0cb157103fef1d45.png"
-    },
-    {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "Clash of the ETF Titans: The Vanguard-BlackRock Rivalry",
-      "summary": "On this episode, we revisit our live conversation in June with Vanguard’s Jonathan Cleborne and BlackRock’s Manuela Sperandeo.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/clash-of-the-etf-titans-blackrock-and-vanguard",
-      "publishedAt": "2026-12-31T14:16:43Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iD.cTMnTzryE/v1/360x-1.webp"
-    },
-    {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "Chile Vows to Raise Concerns With US Over Trump’s Copper Tariffs",
-      "summary": "Chile will raise concerns with US authorities over Donald Trump’s new tariffs on refined copper as President José Antonio Kast’s government seeks to safeguard access to one of its key export markets.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/chile-vows-to-raise-concerns-with-us-over-trump-s-copper-tariffs",
-      "publishedAt": "2026-12-31T14:08:00Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iGz4RN0Pa22A/v1/360x-1.webp"
     },
     {
       "sourceId": "xueqiu",
@@ -294,25 +503,14 @@
       "image": "https://xqimg.imedao.com/1a2cc612326162c53fe9c803.png"
     },
     {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "Xcel Strikes 20-Year Deal to Power Data Center for Hyperscaler",
-      "summary": "Xcel Energy signed a 20-year deal with an unidentified hyperscaler to provide electricity to a data center, with a capital investment of about $8 billion.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/xcel-strikes-20-year-deal-to-power-data-center-for-hyperscaler",
-      "publishedAt": "2026-12-31T13:49:48Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i2tAIVBB_DcM/v1/360x-1.webp"
-    },
-    {
       "sourceId": "xueqiu",
       "source": "雪球热门",
       "language": "zh",
       "category": "business",
-      "title": "今年3月的鸡蛋，我买了Mysteel的数据研究后得出结论：那种产能数据基本不可能有大行情，结果：来了大行情。导致我对这些产能数据产生了质疑，被反内卷口号入坑生猪…",
-      "summary": "今年3月的鸡蛋，我买了Mysteel的数据研究后得出结论：那种产能数据基本不可能有大行情，结果：来了大行情。导致我对这些产能数据产生了质疑，被反内卷口号入坑生猪后，搞生猪时不再去研究产能数据。中招后，前段时间再买了Mysteel账号研究了前面的生猪产能数据吓出一身冷汗：还好前面一年多一直移...",
-      "url": "https://xueqiu.com/9135070491/423058461",
-      "publishedAt": "2026-12-31T13:42:31Z",
+      "title": "2026年结--一个大写的M",
+      "summary": "2026年最后一天,市值回了约5%,从亏损16%定格为-11.24%.富有戏剧性.期末净值19.089,17个年度录得年化收益18.94%.如果扣除海外帐户因素,实际国内帐户亏损约7.3%(阿q精神胜利法),今年A/H投资仓位的亏损没想像中的那么多.其实在1月有色冲高时,自己确实有减仓的动作,但行动失于敏捷,幅度...",
+      "url": "https://xueqiu.com/9086045991/423058259",
+      "publishedAt": "2026-12-31T13:40:14Z",
       "image": ""
     },
     {
@@ -327,17 +525,6 @@
       "image": "https://xqimg.imedao.com/1a2cb2915961411f3fd8d8ca.jpeg"
     },
     {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "US Initial Jobless Claims Muted at 188,000 in Christmas Week",
-      "summary": "Applications for US unemployment benefits remained near historic lows last week as disruptions to state unemployment insurance systems from cyberattacks continued to cloud the numbers.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-initial-jobless-claims-muted-at-188-000-in-christmas-week",
-      "publishedAt": "2026-12-31T13:33:06Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iWw_3GY5MhaI/v0/360x-1.webp"
-    },
-    {
       "sourceId": "xueqiu",
       "source": "雪球热门",
       "language": "zh",
@@ -349,39 +536,6 @@
       "image": "https://xqimg.imedao.com/1a2cc4a5aa1152293fc1db64.jpg!thumb.jpg"
     },
     {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "Cómo México logró evitar la lista gris mundial de países bajo vigilancia por lavado",
-      "summary": "Consiguió mejorar calificaciones clave del GAFI tras meses de negociaciones internacionales. Sin embargo, persisten graves deficiencias en la lucha contra el lavado de dinero.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/mexico-la-carrera-para-evitar-la-lista-gris-de-lavado-de-dinero",
-      "publishedAt": "2026-12-31T13:26:39Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/imfLI.ekxRaM/v1/360x-1.webp"
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "我只能说我已经进入实质性谈价阶段了，双方就差两万的预期，随时可能落地。我的意思是，阿毛都出手了，你们本来就想买房的也可以考虑了，猛猛杀价，猛猛抄底!当然买房投资…",
-      "summary": "我只能说我已经进入实质性谈价阶段了，双方就差两万的预期，随时可能落地。我的意思是，阿毛都出手了，你们本来就想买房的也可以考虑了，猛猛杀价，猛猛抄底!当然买房投资就大可不必，脑子不好才干这种事。就算他房租回报率有2.5%，我买一篮子红利+打新都能做到6%回报。房价股价涨跌都另...",
-      "url": "https://xueqiu.com/6794427318/423056461",
-      "publishedAt": "2026-12-31T13:17:55Z",
-      "image": ""
-    },
-    {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "Sugar Set for Best Year Since 2021 on El Niño-Linked Bad Weather",
-      "summary": "Sugar futures are set for their biggest annual gains since 2021 as El Niño-linked adverse weather hurt production in key growing regions.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/sugar-set-for-best-year-since-2021-on-el-nino-linked-bad-weather",
-      "publishedAt": "2026-12-31T13:14:20Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ibo2ur3X4D3w/v0/360x-1.webp"
-    },
-    {
       "sourceId": "ft",
       "source": "华尔街日报",
       "language": "en",
@@ -391,94 +545,6 @@
       "url": "https://www.wsj.com/lifestyle/relationships/our-relationship-columnist-on-the-best-reader-advice-for-healing-family-rifts-39d44ac0",
       "publishedAt": "2026-12-31T13:08:00Z",
       "image": "https://images.wsj.net/im-59785249?size=1.501&width=1280"
-    },
-    {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "Worried About Flooding? These Apps Can Help",
-      "summary": "In California, a new generation of natural disaster apps allow residents to track El Niño-fueled flood waters in addition to wildfires.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/californians-turn-to-disaster-apps-to-navigate-el-nino-flooding",
-      "publishedAt": "2026-12-31T13:00:22Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ir9NKTRdMxXs/v2/360x-1.webp"
-    },
-    {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "Magyar Urges Calm as Roma Girl’s Killing Shocks Hungarians",
-      "summary": "Prime Minister Peter Magyar appealed for calm as Hungarians reacted with shock to Wednesday’s killing of a nine-year-old Roma girl, shot in her home by a neighbor who a day earlier had posted racist threats online.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/magyar-urges-calm-as-roma-girl-s-killing-shocks-hungarians",
-      "publishedAt": "2026-12-31T12:49:50Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iVyJuakbZPC0/v1/360x-1.webp"
-    },
-    {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "Stocks Extend Losses as Surging Copper, Oil Spur Inflation Fears",
-      "summary": "US stocks extended losses on Thursday as investors assessed a fresh spate of inflation triggers, with copper prices soaring on new US tariffs and oil jumping on a report that President Donald Trump is considering fresh military strikes on Iran. Advancing Treasury yields added to pressure on equities.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
-      "publishedAt": "2026-12-31T12:44:18Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ik31ul7_2bCo/v1/360x-1.webp"
-    },
-    {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "China Finds Signs of Possible MERS Coronavirus Spread Between People",
-      "summary": "Chinese health authorities found evidence of a possible fourth infection with the deadly coronavirus that causes Middle East respiratory syndrome.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/china-finds-signs-of-possible-mers-coronavirus-spread-between-people",
-      "publishedAt": "2026-12-31T12:43:33Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iPA1PUrWBz0k/v0/360x-1.webp"
-    },
-    {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "Deadly Avalanche Kills Scores in India’s Kashmir, Rescue Ongoing",
-      "summary": "An avalanche in a remote Himalayan village in India’s Jammu and Kashmir has left more than 65 people feared dead, potentially bringing the toll from extreme weather across the region and neighboring Ladakh to nearly 100 in recent days.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/india-s-kashmir-faces-mounting-toll-from-deadly-snowstorms",
-      "publishedAt": "2026-12-31T12:36:32Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ixS7YEw7maw4/v1/360x-1.webp"
-    },
-    {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "Inside Mexico’s Race to Avoid Global Watchdog’s Dirty-Money List",
-      "summary": "Behind closed doors, Mexican authorities were scrambling. For months, word had been spreading that the country was on track for a referral that could land it on a global financial watchdog’s dirty-money watchlist, a fate officials were desperate to avoid.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/inside-mexico-s-race-to-avoid-global-watchdog-s-dirty-money-list",
-      "publishedAt": "2026-12-31T12:30:00Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iVeMHauB7iB4/v0/360x-1.webp"
-    },
-    {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "Tesla Is Expected to Snap a Two-Year Slump in Vehicle Sales",
-      "summary": "Tesla Inc.’s vehicle sales largely rest on one car: the wildly popular Model Y crossover SUV.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/tesla-is-expected-to-snap-a-two-year-slump-in-vehicle-sales",
-      "publishedAt": "2026-12-31T12:30:00Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i5O2iq0TcZXI/v1/360x-1.webp"
-    },
-    {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "Dutch Banks Facing ‘Sharp Increase’ in Cyber Incidents, DNB Says",
-      "summary": "Dutch banks are dealing with a sharp increase in the number of cyber incidents as artificial intelligence makes it easier for attackers to exploit vulnerabilities, according to the Dutch central bank, De Nederlandsche Bank.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/dutch-banks-facing-sharp-increase-in-cyber-incidents-dnb-says",
-      "publishedAt": "2026-12-31T12:15:02Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i7.zGF1ls0Ks/v1/360x-1.webp"
     },
     {
       "sourceId": "nytimes",
@@ -518,11 +584,11 @@
       "source": "雪球热门",
       "language": "zh",
       "category": "business",
-      "title": "#鲨鱼投资者# 2026年的最后一个交易日，回了点血。今年来账户-11.93万，-9.18%。沪深300指数今日+0.89%，今年来涨幅-13.91%。$沪深3…",
-      "summary": "#鲨鱼投资者# 2026年的最后一个交易日，回了点血。今年来账户-11.93万，-9.18%。 沪深300 指数今日+0.89%，今年来涨幅-13.91%。$沪深300(SH000300)$ 今年是魔幻的一年，经历了市场的大风大浪，只能安慰自己：亏得不多，账户跑赢了 沪深300 指数将近5个点，还在牌桌上。刷了下...",
-      "url": "https://xueqiu.com/1910558321/423038985",
-      "publishedAt": "2026-12-31T10:36:47Z",
-      "image": ""
+      "title": "$Anthropic(ANT)$ Anthropic目标价300美元，2027年底之前。不是分析师拍脑袋，是筹码不够逼出来的。市面上流通股完全不够，各大基金、投…",
+      "summary": "$Anthropic(ANT)$ Anthropic 目标价300美元，2027年底之前。不是分析师拍脑袋，是筹码不够逼出来的。市面上流通股完全不够，各大基金、投资人都要配置这只稀缺股票，抢筹码大战开打。OpenAI没上市，模型层能买的只有Anthropic，全市场独一份。纳指100被动基金必须配，主动基金也要配，卖盘就...",
+      "url": "https://xueqiu.com/7167282542/423043844",
+      "publishedAt": "2026-12-31T11:21:11Z",
+      "image": "https://xqimg.imedao.com/1a2cbd4d467153113fba9b48.jpg!thumb.jpg"
     },
     {
       "sourceId": "ft",
@@ -547,17 +613,6 @@
       "image": "https://images.wsj.net/im-46649531?size=1.501&width=1280"
     },
     {
-      "sourceId": "ft",
-      "source": "华尔街日报",
-      "language": "en",
-      "category": "business",
-      "title": "This Simple Step Can Help You Avoid IRA and 401(k) Catastrophes",
-      "summary": "Check your retirement-beneficiary forms to prevent costly mistakes",
-      "url": "https://www.wsj.com/personal-finance/retirement/this-simple-step-can-help-you-avoid-ira-and-401-k-catastrophes-1d5b4f78",
-      "publishedAt": "2026-12-31T10:30:00Z",
-      "image": "https://images.wsj.net/im-29940879?size=1.384&width=1280"
-    },
-    {
       "sourceId": "ssp",
       "source": "少数派",
       "language": "zh",
@@ -573,22 +628,22 @@
       "source": "雪球热门",
       "language": "zh",
       "category": "business",
-      "title": "看到一大堆总结的，感觉没啥可说的。对片仔癀长期，还是很有信心，没啥变化。但是对银行和金融机构，感到担忧，这种担忧还在越来越强。内心在告诉我，赶紧撤退，越来越迫切…",
-      "summary": "看到一大堆总结的，感觉没啥可说的。对 片仔癀 长期，还是很有信心，没啥变化。但是对银行和金融机构，感到担忧，这种担忧还在越来越强。内心在告诉我，赶紧撤退，越来越迫切了。如果片仔癀没有合适的机会，那就买黄金etf吧。～～～～看到很多人说，抽流动性的时候...",
-      "url": "https://xueqiu.com/7024454928/423036399",
-      "publishedAt": "2026-12-31T10:10:01Z",
-      "image": ""
+      "title": "亿纬锂能-Q4分析",
+      "summary": "$亿纬锂能(SZ300014)$ 今天收盘就发了2026年预告：归母60.36～64.5亿，扣非43.34～49.53亿，营收破千亿。把近三年单季拆出来看，Q4确实掉了一大截（扣非中值更是从Q3的16.44亿掉到5.5亿）：为什么Q4凭空少了近10个亿？算两笔账、对一下财报，线索其实非常硬——大概率是被碳酸锂和套保砸...",
+      "url": "https://xueqiu.com/5865144469/423036859",
+      "publishedAt": "2026-12-31T10:13:36Z",
+      "image": "https://xqimg.imedao.com/1a2cb95ef901465a3fef0c38.png"
     },
     {
-      "sourceId": "ft",
-      "source": "华尔街日报",
-      "language": "en",
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
       "category": "business",
-      "title": "North Korean Accused of Scamming Americans Is Arrested",
-      "summary": "Rare detainment comes after 25-year-old who allegedly oversaw illicit trades worth over $1.8 billion is found with fake passport, luxury minivan",
-      "url": "https://www.wsj.com/world/asia/north-korean-accused-of-scamming-americans-is-arrested-418f2384",
-      "publishedAt": "2026-12-31T09:29:00Z",
-      "image": "https://images.wsj.net/im-75536967?size=1.501&width=1280"
+      "title": "2026年度总结：跌宕起伏，波折的一年；",
+      "summary": "截止26.12.31,年度总收益率：-2.32% 总仓位： 103.78%； 融资比例：3.87%；年末持仓明细如下图：累计进入股市几年，每年收益率如下：2018年为：4.94%；2019年为：10.42%；2020年为：-6.11%；2021年为：3.54%；2022年为：22.90%；2023年为：12.19%；2...",
+      "url": "https://xueqiu.com/3238555492/423035608",
+      "publishedAt": "2026-12-31T10:01:03Z",
+      "image": "https://xqimg.imedao.com/1a2cb35701b141c03fe29f69.png"
     },
     {
       "sourceId": "xueqiu",
@@ -646,17 +701,6 @@
       "image": "https://www.appinn.com/wp-content/uploads/2026/12/ChatGPT-E59BBEE5838F-2026E5B9B412E69C8831E697A5-15_30_54.jpg"
     },
     {
-      "sourceId": "ft",
-      "source": "华尔街日报",
-      "language": "en",
-      "category": "business",
-      "title": "Stock Market Today: Oil, Treasury Yields Jump on Prospect of Attack on Iran",
-      "summary": "Copper jumps on tariff announcement; stocks retreat in final session of year",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026",
-      "publishedAt": "2026-12-31T08:02:32Z",
-      "image": "https://images.wsj.netim-99370629?size=1.5&width=1280"
-    },
-    {
       "sourceId": "ssp",
       "source": "少数派",
       "language": "zh",
@@ -677,6 +721,17 @@
       "url": "https://xueqiu.com/4686466248/423017079",
       "publishedAt": "2026-12-31T07:47:50Z",
       "image": "https://xqimg.imedao.com/1a2cb03b5561f3613fe121e0.jpg!thumb.jpg"
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "$药明康德(SH603259)$年终总结——感谢祖国，感谢大A，感谢康德，感谢李博士特别鸣谢吕执着、高山、柯南等一众优秀老师们的辛苦付出，给大伙们指明了投资方向…",
+      "summary": "$药明康德(SH603259)$年终总结——感谢祖国，感谢大A，感谢康德，感谢李博士特别鸣谢吕执着、高山、柯南等一众优秀老师们的辛苦付出，给大伙们指明了投资方向，坚定了投资信心！@吕执着 @高山流水哗啦啦啦啦 @飞跃重重山岭今年是老天赏饭吃，感恩感谢感激！有...",
+      "url": "https://xueqiu.com/4580849336/423011523",
+      "publishedAt": "2026-12-31T07:19:07Z",
+      "image": "https://xqimg.imedao.com/1a2caf5d29b13da93fd79ba3.jpeg!thumb.jpg"
     },
     {
       "sourceId": "xueqiu",
@@ -716,28 +771,6 @@
       "source": "华尔街日报",
       "language": "en",
       "category": "business",
-      "title": "Vance and Rubio Are Navigating a 2028 Tightrope After U.S. Strike on Cuba",
-      "summary": "Rubio has been in the spotlight over the strike. Vance has avoided it.",
-      "url": "https://www.wsj.com/world/vance-and-rubio-are-navigating-a-2028-tightrope-after-u-s-strike-on-cuba-67baf742",
-      "publishedAt": "2026-12-31T02:00:00Z",
-      "image": "https://images.wsj.net/im-78514261?size=1.501&width=1280"
-    },
-    {
-      "sourceId": "ft",
-      "source": "华尔街日报",
-      "language": "en",
-      "category": "business",
-      "title": "Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy.",
-      "summary": "Former partners at the once-venerable law firm are lawyering up, concerned that not everyone will get paid what they are owed",
-      "url": "https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4",
-      "publishedAt": "2026-12-31T02:00:00Z",
-      "image": "https://images.wsj.net/im-04935493?size=1.501&width=1280"
-    },
-    {
-      "sourceId": "ft",
-      "source": "华尔街日报",
-      "language": "en",
-      "category": "business",
       "title": "Trump Is Considering New Strikes on Iran",
       "summary": "The possible action was discussed by the president and his advisers, but no decision has been made",
       "url": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a",
@@ -771,17 +804,6 @@
       "source": "华尔街日报",
       "language": "en",
       "category": "business",
-      "title": "Tech That Will Change Your Life in 2027",
-      "summary": "From vibe coding and AI agents to humanoid robots and 21st-century military tech, we’ll witness rapid evolution in the year to come—and experience it in our personal and work lives",
-      "url": "https://www.wsj.com/tech/tech-predictions-2027-ai-robotaxis-robots-regulation-c6b374a7",
-      "publishedAt": "2026-12-31T00:00:00Z",
-      "image": "https://images.wsj.net/im-07692470?size=1.407&width=1280"
-    },
-    {
-      "sourceId": "ft",
-      "source": "华尔街日报",
-      "language": "en",
-      "category": "business",
       "title": "America’s Fight With Canada Has a Surprise Winner: China",
       "summary": "Beijing seizes an opening as Mark Carney tries to steer ‘middle powers’ away from their dependency on the U.S. economy and dollar",
       "url": "https://www.wsj.com/world/china-winner-carney-trade-fight-ac4dd8b0",
@@ -793,11 +815,11 @@
       "source": "华尔街日报",
       "language": "en",
       "category": "business",
-      "title": "U.S. Attack Threatens the Fragile Lifeline From America to Cuba",
-      "summary": "As flights pause and Havana vows to cut ties, fears grow over the cash, medicine and travel flowing from Miami",
-      "url": "https://www.wsj.com/world/americas/u-s-attack-threatens-the-fragile-lifeline-from-america-to-cuba-649bc797",
-      "publishedAt": "2026-12-30T23:00:00Z",
-      "image": "https://images.wsj.net/im-34601312?size=1.501&width=1280"
+      "title": "Gov.-Elect Gina Hinojosa vs. Texas Parents",
+      "summary": "More than 100,000 students apply for a school choice program she’d like to kill.",
+      "url": "https://www.wsj.com/opinion/gina-hinojosa-texas-school-choice-don-huffines-6f587b1d",
+      "publishedAt": "2026-12-30T22:30:00Z",
+      "image": "https://opinion-images.wsj.net/im-22815966/?size=1.5005861664712778&width=1280"
     },
     {
       "sourceId": "ft",
@@ -826,11 +848,11 @@
       "source": "华尔街日报",
       "language": "en",
       "category": "business",
-      "title": "What Do We Do When Cuba Is Free?",
-      "summary": "The Marshall Plan and other efforts offer lessons for making a peaceful transition to democracy.",
-      "url": "https://www.wsj.com/opinion/what-do-we-do-when-cuba-is-free-036631c5",
-      "publishedAt": "2026-12-30T22:25:00Z",
-      "image": "https://opinion-images.wsj.net/im-14601230/?size=1.4988290398126465&width=1280"
+      "title": "Delaware May Give Companies Another Reason to Flee",
+      "summary": "Draft legislation would give public pension funds more power to force left-wing shareholder votes.",
+      "url": "https://www.wsj.com/opinion/delaware-may-give-companies-another-reason-to-flee-af76d189",
+      "publishedAt": "2026-12-30T22:26:00Z",
+      "image": "https://opinion-images.wsj.net/im-06903440/?size=1.391304347826087&width=1280"
     },
     {
       "sourceId": "ft",
@@ -844,24 +866,13 @@
       "image": "https://opinion-images.wsj.net/im-56339262/?size=1.5005861664712778&width=1280"
     },
     {
-      "sourceId": "ft",
-      "source": "华尔街日报",
-      "language": "en",
-      "category": "business",
-      "title": "The Irritating Terms of 2026",
-      "summary": "‘Neocons’ favor ‘wars of choice,’ ‘evidence’ means proof, and everything’s ‘broken.’",
-      "url": "https://www.wsj.com/opinion/the-irritating-terms-of-2026-93672a8a",
-      "publishedAt": "2026-12-30T19:35:00Z",
-      "image": "https://opinion-images.wsj.net/im-57936698/?size=1.5&width=1280"
-    },
-    {
       "sourceId": "one",
       "source": "ONE · 一个",
       "language": "zh",
       "category": "world",
-      "title": "VOL.5199 读中文进电企，最好的年纪困在自己的选择里",
-      "summary": "VOL.5199 · 2026-12-31 · 摄影 ｜ 每日一图：居麻说，差不多每年的十二月下旬到一月中旬总会是冬天里最难熬的日子，无可躲避。再往后，随着白昼的变长，气温总会渐渐缓过来。一切总会过去的。是的，“一切总会过去”。 ｜ 每日一文《读中文进电企，最好的年纪困在自己的选择里》 作者/射手作 ｜ 一个问题：一周的心情｜本周小记精选",
-      "url": "https://www.wufazhuce.com/article/7424",
+      "title": "VOL.5199 食为天",
+      "summary": "VOL.5199 · 2026-12-31 · 摄影 ｜ 每日一图：居麻说，差不多每年的十二月下旬到一月中旬总会是冬天里最难熬的日子，无可躲避。再往后，随着白昼的变长，气温总会渐渐缓过来。一切总会过去的。是的，“一切总会过去”。 ｜ 每日一文《食为天》 作者/蔡淼 ｜ 一个问题：聊一聊你的年度回顾",
+      "url": "https://www.wufazhuce.com/article/7421",
       "publishedAt": "2026-12-30T16:00:00Z",
       "image": "https://image.wufazhuce.com/FnmSUPAj1s3KHlptMOcLfaFIysuj"
     },
@@ -1101,9 +1112,9 @@
       "source": "ONE · 一个",
       "language": "zh",
       "category": "world",
-      "title": "VOL.5198 诗中有真意",
-      "summary": "VOL.5198 · 2026-12-30 · 摄影 ｜ 每日一图：表露自己的情感，对我来说是难事，也没有什么人在乎我的情绪反应。 ｜ 每日一文《诗中有真意》 作者/ ｜ 一个问题：聊一聊你的年度回顾",
-      "url": "https://www.wufazhuce.com/article/7423",
+      "title": "VOL.5198 读中文进电企，最好的年纪困在自己的选择里",
+      "summary": "VOL.5198 · 2026-12-30 · 摄影 ｜ 每日一图：表露自己的情感，对我来说是难事，也没有什么人在乎我的情绪反应。 ｜ 每日一文《读中文进电企，最好的年纪困在自己的选择里》 作者/射手作 ｜ 一个问题：今年的跨年，你准备怎么过？",
+      "url": "https://www.wufazhuce.com/article/7424",
       "publishedAt": "2026-12-29T16:00:00Z",
       "image": "https://image.wufazhuce.com/Fp2cgmOdcSUW3-O-RCVzI4vcqVKl"
     },
@@ -1211,9 +1222,9 @@
       "source": "ONE · 一个",
       "language": "zh",
       "category": "world",
-      "title": "VOL.5197 一天",
-      "summary": "VOL.5197 · 2026-12-29 · 摄影 ｜ 每日一图：什么事什么人来了都好好接着，结束了不追究。不让纠结在心上多停留一刻。 ｜ 每日一文《一天》 作者/安然 ｜ 一个问题：今年的跨年，你准备怎么过？",
-      "url": "https://www.wufazhuce.com/article/7420",
+      "title": "VOL.5197 诗中有真意",
+      "summary": "VOL.5197 · 2026-12-29 · 摄影 ｜ 每日一图：什么事什么人来了都好好接着，结束了不追究。不让纠结在心上多停留一刻。 ｜ 每日一文《诗中有真意》 作者/ ｜ 一个问题：一周的心情｜本周小记精选",
+      "url": "https://www.wufazhuce.com/article/7423",
       "publishedAt": "2026-12-28T16:00:00Z",
       "image": "https://image.wufazhuce.com/FizKf-oM9GytVW0l0sfZMGhNNTNz"
     },
@@ -1310,9 +1321,9 @@
       "source": "ONE · 一个",
       "language": "zh",
       "category": "world",
-      "title": "VOL.5196 漫长的请客",
-      "summary": "VOL.5196 · 2026-12-28 · 摄影 ｜ 每日一图：你们别费神了，我认识我的路，我知道我要走的路。 ｜ 每日一文《漫长的请客》 作者/郑亦 ｜ 一个问题：一周的心情｜本周小记精选",
-      "url": "https://www.wufazhuce.com/article/7419",
+      "title": "VOL.5196 一天",
+      "summary": "VOL.5196 · 2026-12-28 · 摄影 ｜ 每日一图：你们别费神了，我认识我的路，我知道我要走的路。 ｜ 每日一文《一天》 作者/安然 ｜ 一个问题：你收到/送出的，最用心的年末礼物是什么？",
+      "url": "https://www.wufazhuce.com/article/7420",
       "publishedAt": "2026-12-27T16:00:00Z",
       "image": "https://image.wufazhuce.com/FvsxrN_8AXEw3plQepMR5AlSBw2a"
     },
@@ -1354,9 +1365,9 @@
       "source": "ONE · 一个",
       "language": "zh",
       "category": "world",
-      "title": "VOL.5195 严冬",
-      "summary": "VOL.5195 · 2026-12-27 · 摄影 ｜ 每日一图：现在大部分人好像都只用头脑生活，跟身体失去了连接。 ｜ 每日一文《严冬》 作者/喵与茶 ｜ 一个问题：你收到/送出的，最用心的年末礼物是什么？",
-      "url": "https://www.wufazhuce.com/article/7418",
+      "title": "VOL.5195 漫长的请客",
+      "summary": "VOL.5195 · 2026-12-27 · 摄影 ｜ 每日一图：现在大部分人好像都只用头脑生活，跟身体失去了连接。 ｜ 每日一文《漫长的请客》 作者/郑亦 ｜ 一个问题：在你已知的人生里，“最好的时光”出现在哪一年？",
+      "url": "https://www.wufazhuce.com/article/7419",
       "publishedAt": "2026-12-26T16:00:00Z",
       "image": "https://image.wufazhuce.com/FrHg8CSSRITvSaMbmH6ssWufyn-i"
     },
@@ -1387,9 +1398,9 @@
       "source": "ONE · 一个",
       "language": "zh",
       "category": "world",
-      "title": "VOL.5194 我来自己说",
-      "summary": "VOL.5194 · 2026-12-26 · 摄影 ｜ 每日一图：降低要求，快乐则至，烦恼都是由于要求过高。 ｜ 每日一文《我来自己说》 作者/ ｜ 一个问题：在你已知的人生里，“最好的时光”出现在哪一年？",
-      "url": "https://www.wufazhuce.com/article/7415",
+      "title": "VOL.5194 严冬",
+      "summary": "VOL.5194 · 2026-12-26 · 摄影 ｜ 每日一图：降低要求，快乐则至，烦恼都是由于要求过高。 ｜ 每日一文《严冬》 作者/喵与茶 ｜ 一个问题：一周的心情｜本周小记精选",
+      "url": "https://www.wufazhuce.com/article/7418",
       "publishedAt": "2026-12-25T16:00:00Z",
       "image": "https://image.wufazhuce.com/Fr0syiV0dzE2OFL2fllIGrJ6Ymh0"
     },
@@ -1403,17 +1414,6 @@
       "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
       "publishedAt": "2026-12-25T00:21:46Z",
       "image": "https://cdn.beekka.com/blogimg/asset/202612/bg2026122406.webp"
-    },
-    {
-      "sourceId": "one",
-      "source": "ONE · 一个",
-      "language": "zh",
-      "category": "world",
-      "title": "VOL.5193 时隔7年，我们终于又出周边了",
-      "summary": "VOL.5193 · 2026-12-25 · 摄影 ｜ 每日一图：晴朗的日子，是老天为了让你看得更远。 ｜ 每日一文《时隔7年，我们终于又出周边了》 作者/ONE编辑部 ｜ 一个问题：一周的心情｜本周小记精选",
-      "url": "https://www.wufazhuce.com/article/7417",
-      "publishedAt": "2026-12-24T16:00:00Z",
-      "image": "https://image.wufazhuce.com/FrfgkQ_kH4-pHEcDEkDdUwFTB4Mg"
     },
     {
       "sourceId": "nytimes",
@@ -1508,7 +1508,7 @@
       "source": "36氪",
       "language": "zh",
       "category": "technology",
-      "title": "求购垣信老股份额；求购上海微电子老股份额｜资情留言板���187期",
+      "title": "求购垣信老股份额；求购上海微电子老股份额｜资情留言板第187期",
       "summary": "资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。 本文是这个栏目的第187期。如果你对本文提到的相关的交易线索感兴趣，希望接触这些潜在的交易对手，或者如果你手中直接握有希望交易的资金或者资产，欢迎与我们联系。（邮箱：zcjy@36kr.com） 一、本月新增 1、求购垣信老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约5000万人民币 交易方式：直接老股交易，可以接受进入结构 联系方式：zcjy@36kr.com 2、求购上海微电子老股份额（预期估值面议） 交易价格…",
       "url": "https://36kr.com/p/4069176073343879?f=rss",
       "publishedAt": "2026-12-31 17:03:40  +0800",
