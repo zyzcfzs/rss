@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T06:56:52Z",
+  "updatedAt": "2026-12-31T09:16:21Z",
   "sources": [
     {
       "id": "kr",
@@ -8,7 +8,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T06:56:52Z"
+      "lastSuccess": "2026-12-31T09:16:21Z"
     },
     {
       "id": "xiaozhong",
@@ -16,7 +16,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T06:56:52Z"
+      "lastSuccess": "2026-12-31T09:16:21Z"
     },
     {
       "id": "ryf",
@@ -24,7 +24,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T06:56:52Z"
+      "lastSuccess": "2026-12-31T09:16:21Z"
     },
     {
       "id": "ssp",
@@ -32,7 +32,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T06:56:52Z"
+      "lastSuccess": "2026-12-31T09:16:21Z"
     },
     {
       "id": "one",
@@ -40,7 +40,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T06:56:52Z"
+      "lastSuccess": "2026-12-31T09:16:21Z"
     },
     {
       "id": "nytimes",
@@ -48,7 +48,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T06:56:52Z"
+      "lastSuccess": "2026-12-31T09:16:21Z"
     },
     {
       "id": "zhihu",
@@ -56,7 +56,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T06:56:52Z"
+      "lastSuccess": "2026-12-31T09:16:21Z"
     },
     {
       "id": "xueqiu",
@@ -64,7 +64,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T06:56:52Z"
+      "lastSuccess": "2026-12-31T09:16:21Z"
     },
     {
       "id": "cx",
@@ -72,7 +72,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T06:56:52Z"
+      "lastSuccess": "2026-12-31T09:16:21Z"
     },
     {
       "id": "ft",
@@ -80,10 +80,21 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T06:56:52Z"
+      "lastSuccess": "2026-12-31T09:16:21Z"
     }
   ],
   "articles": [
+    {
+      "sourceId": "nytimes",
+      "source": "纽约时报",
+      "language": "zh",
+      "category": "world",
+      "title": "间谍警告、特朗普的沉默与黄仁勋折戟",
+      "summary": "黄仁勋与黄乐的关系并非轻易瓦解。采访和文件显示，黄仁勋试图保护黄乐并维系英伟达接触中国客户的渠道。特朗普政府内部对此事存在分歧，未就黄乐向黄仁勋提供简报。",
+      "url": "https://cn.nytimes.com/business/20261231/nvidia-jensen-huang-megaspeed-spy-trump/",
+      "publishedAt": "2026-12-31T12:00:00Z",
+      "image": "https://static01.nyt.com/images/2027/01/03/business/30biz-jensen-alice-fall-lead/30biz-jensen-alice-fall-lead-thumbLarge.jpg"
+    },
     {
       "sourceId": "nytimes",
       "source": "纽约时报",
@@ -107,15 +118,114 @@
       "image": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-thumbLarge.jpg"
     },
     {
+      "sourceId": "xiaozhong",
+      "source": "小众软件",
+      "language": "zh",
+      "category": "technology",
+      "title": "Ladybird（瓢虫）- 不用 Chromium，独立内核的开源浏览器：只开发网页浏览器，别的什么都不做。",
+      "summary": "2026 年 12 月 31 日更新：Ladybird 的 Windows 版来了！ 12 月 30 日，Ladybird 提前发布了 Windows Alpha 测试版（2026.53.0），目前仅",
+      "url": "https://www.appinn.com/ladybird-browser/",
+      "publishedAt": "2026-12-31T09:09:48Z",
+      "image": "https://www.appinn.com/wp-content/uploads/2026/11/Ladybird-E6B58FE8A788E599A8-E4B893E6B3A8E7BD91E9A1B5-E7AE80E6B481E5BC80E6BA90.jpg"
+    },
+    {
+      "sourceId": "xiaozhong",
+      "source": "小众软件",
+      "language": "zh",
+      "category": "technology",
+      "title": "紧急更新：网络硬件厂商 Ubiquiti 修复 10 个 UniFi OS 安全漏洞｜UBNT",
+      "summary": "使用 UniFi 网络设备的同学，注意检查一下管理后台的版本。 12 月 30 日，知名网络硬件厂商 Ubiquiti 发布第 075 号安全公告，一次性修复旗下 UniFi OS 系统的 10 个安",
+      "url": "https://www.appinn.com/unifi-os-security-update-10-vulnerabilities/",
+      "publishedAt": "2026-12-31T09:01:18Z",
+      "image": "https://www.appinn.com/wp-content/uploads/2026/12/UniFi-OS-E7B4A7E680A5E69BB4E696B0-E4BFAEE5A48D10E4B8AAE6BC8FE6B49E.jpg"
+    },
+    {
       "sourceId": "cx",
       "source": "财新网",
       "language": "zh",
       "category": "business",
-      "title": "腾讯年终发全员信 推进组织变革、投入AI",
-      "summary": "【财新网】2026年12月31日，腾讯最高决策层腾讯总办发布全员信，总结2026年腾讯的业务表现情况，并强化全集团AI战略。 全员信称，腾讯在2026年经受了来自市场与竞争的多重考验，但其核心业务在消费承压的环境下实现稳步增长，AI新业务“在艰难的创业中突围而出，在技术与产品上赢得关键性突破。” 而管理团队首先需要思考和改变的是“如何让好的想法更快得到支持，让优秀的人才更充分地释放创造力，让组织跟上技术进化的速度。” 在一个月前，腾讯高层就已传达出公司转型的紧迫性——“浪已经杀过来了。”11月11日，马化腾在腾讯成立28周年的线上直播中向全员坦承腾讯当前形势“险象环生”，他把AI形容成远处的浪潮，正在“吞没一个个山丘”。 马化腾要求…",
-      "url": "https://www.caixin.com/2026-12-31/102520990.html",
-      "publishedAt": "2026-12-31T06:27:48Z",
+      "title": "对话｜数学史家曲安京：AI证明黎曼猜想意味着什么",
+      "summary": "曲安京认为，证明猜想只是生产数学知识的一种方式，不是全部。在AI时代学数学，一是训练把现实问题转化为数学问题的能力，二是培养好奇心和问题意识",
+      "url": "https://science.caixin.com/2026-12-31/102521045.html",
+      "publishedAt": "2026-12-31T08:52:48Z",
       "image": ""
+    },
+    {
+      "sourceId": "cx",
+      "source": "财新网",
+      "language": "zh",
+      "category": "business",
+      "title": "【大盘脉搏】A股年末放量普涨 软件开发板块领涨",
+      "summary": "列表摘要（此类条目不提供标准全文） 查看原文",
+      "url": "https://cxdata.caixin.com/AandH/?id=09d896a092e545e3bb541ebf17a10790",
+      "publishedAt": "2026-12-31T08:52:48Z",
+      "image": "https://img.caixin.com/2025-08-07/175456340378158_840_560.jpg"
+    },
+    {
+      "sourceId": "xiaozhong",
+      "source": "小众软件",
+      "language": "zh",
+      "category": "technology",
+      "title": "Strata 0.2.47 发布，8GB 显卡也能用 GPU 读图了｜但我可能要叛变了",
+      "summary": "叛变了、叛变了！这可能是青小蛙最后一次追着写 Strata 了。 上次还在说，Qwen4-35B-A3B 在青小蛙的电脑上能跑到 200 Token/s，是真的快。 但，在换上了 Basalt 之后，",
+      "url": "https://www.appinn.com/strata-0-2-47/",
+      "publishedAt": "2026-12-31T08:51:00Z",
+      "image": "https://www.appinn.com/wp-content/uploads/2026/12/ChatGPT-E59BBEE5838F-2026E5B9B412E69C8831E697A5-16_29_26.jpg"
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "2026年尘埃落定，本来早该出去撒欢了，可是本周是教学周的最后一周，晚上正好有门研究生考查课要随堂考，只能弄到晚上8点之后再去同学家跨年。于是只好随便潦草先写个…",
+      "summary": "2026年尘埃落定，本来早该出去撒欢了，可是本周是教学周的最后一周，晚上正好有门研究生考查课要随堂考，只能弄到晚上8点之后再去同学家跨年。于是只好随便潦草先写个总结，具体的元旦假期再写吧。今天把昨天涨幅跌去一小半，年度收益率定格在10.91%，详见下面这张今年回本10次的净值图。如果仅算...",
+      "url": "https://xueqiu.com/3802738237/423019493",
+      "publishedAt": "2026-12-31T08:03:52Z",
+      "image": "https://xqimg.imedao.com/1a2cb198719155b43feb403b.jpeg!thumb.jpg"
+    },
+    {
+      "sourceId": "xiaozhong",
+      "source": "小众软件",
+      "language": "zh",
+      "category": "technology",
+      "title": "影子图书馆追踪：安娜的档案、Z-Library、Sci-Hub 等",
+      "summary": "在安娜的档案关闭之后，遇到了一个新的问题：如何追踪影子图书馆的状态？ 他们还活着？还是已经挂了很久了？ 这个时候，有一个专门的网站：Shadow Library Uptime Monitor，就看这一",
+      "url": "https://www.appinn.com/shadow-library-uptime-monitor/",
+      "publishedAt": "2026-12-31T08:03:11Z",
+      "image": "https://www.appinn.com/wp-content/uploads/2026/12/ChatGPT-E59BBEE5838F-2026E5B9B412E69C8831E697A5-15_30_54.jpg"
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "#2026滚雪球之旅#1. 2026年，我的收益率：_回撤比较多_% ，不好意思说。2. 新的一年，我许愿收益率达到：50%3. 过去的这一年，我的投资操作和感…",
+      "summary": "#2026滚雪球之旅#1. 2026年，我的收益率：_回撤比较多_% ，不好意思说。2. 新的一年，我许愿收益率达到：50%3. 过去的这一年，我的投资操作和感悟：今年很难，可以说是这么多年全职投资最难的一年。过于依赖基本面的数据分析，导致大回撤，如果说5月份之前的走势还算正常，5月...",
+      "url": "https://xueqiu.com/5243796549/423019298",
+      "publishedAt": "2026-12-31T08:02:27Z",
+      "image": "https://xqimg.imedao.com/1a2caf424ad143a33fefccdb.jpeg!thumb.jpg"
+    },
+    {
+      "sourceId": "cx",
+      "source": "财新网",
+      "language": "zh",
+      "category": "business",
+      "title": "多地合同制教师遭长期欠薪 凸显地方财政吃紧",
+      "summary": "山东潍坊是受访教师反映欠薪较为严重的地区之一，部分非编教师工资被拖欠一年以上，学校及当地教育部门给出的解释多为地方财政紧张",
+      "url": "https://www.caixin.com/2026-12-31/102520853.html",
+      "publishedAt": "2026-12-31T08:01:14Z",
+      "image": ""
+    },
+    {
+      "sourceId": "cx",
+      "source": "财新网",
+      "language": "zh",
+      "category": "business",
+      "title": "【今日盘面】2026年A股收官 投资者坐了一趟过山车",
+      "summary": "创业板指一度上涨逾三成，随后从高点回落超过50%；年中曾实现收益翻倍的200余只基金中，已有96只年内收益转负",
+      "url": "https://database.caixin.com/2026-12-31/102521035.html",
+      "publishedAt": "2026-12-31T08:01:14Z",
+      "image": "https://img.caixin.com/2026-12-31/179870289415373.png"
     },
     {
       "sourceId": "cx",
@@ -125,7 +235,7 @@
       "title": "外商独资办医试点两年多，多家外资医院开门在即",
       "summary": "【财新网】两年前的2024年9月，商务部、国家卫健委、国家药监局三部门发布通知，拟允许在北京、天津、上海、南京、苏州、福州、广州、深圳和海南全岛设立外商独资医院。而在此之前，外商投资中国医疗机构多存在股比限制，如中方不得低于30%。（参见财新网《分析｜外商独资办医试点再放宽 几度轮回还需定心丸》） 同年11月，国家卫健委、商务部等四部门印发《独资医院领域扩大开放试点工作方案》（下称《试点方案》），对外商独资医院的投资主体条件、设立和运行条件以及准入和监管等事项作了具体规定。（参见财新网《外商独资办医方案出台，部分科室禁入》） 12月14日获得执业许可的广州白云鹏瑞利医院投资10亿元建设，是试点新政发布后广东省第一家新设外商独资医院。…",
       "url": "https://www.caixin.com/2026-12-31/102520987.html",
-      "publishedAt": "2026-12-31T06:27:48Z",
+      "publishedAt": "2026-12-31T08:01:14Z",
       "image": ""
     },
     {
@@ -136,7 +246,7 @@
       "title": "审计关注4家银行科技金融“叫好不叫座” 两部门公布整改情况",
       "summary": "产生问题的原因是，科技金融政策体系和科技要素市场不够完善，‘创新积分’等数据共享不够畅通，知识产权等要素市场化配置机制不健全；部分银行执行政策不到位，为追求业务规模放松对产品和服务的质量要求",
       "url": "https://finance.caixin.com/2026-12-31/102520802.html",
-      "publishedAt": "2026-12-31T06:27:48Z",
+      "publishedAt": "2026-12-31T08:01:14Z",
       "image": ""
     },
     {
@@ -147,7 +257,7 @@
       "title": "【地缘图志】美联储1月加息预期强烈 全球继续频发网络安全事件",
       "summary": "列表摘要（此类条目不提供标准全文） 查看原文",
       "url": "https://cxdata.caixin.com/GeoFinAtlas/?id=a747dcb99d3347659211812e3197269f",
-      "publishedAt": "2026-12-31T06:27:48Z",
+      "publishedAt": "2026-12-31T08:01:14Z",
       "image": "https://cxdata.caixin.com/img/2026/12/31/RZgwfYB7VfqZ2cw.jpg"
     },
     {
@@ -158,7 +268,7 @@
       "title": "珠海区属国企正方集团信托违约(含视频)",
       "summary": "正方集团未能按期偿付多笔信托贷款本息，厦门信托宣布相关贷款全部提前到期。这家总资产近470亿元的地方国企，自2025年以来累计亏损逾34亿元",
       "url": "https://www.caixin.com/2026-12-30/102520753.html",
-      "publishedAt": "2026-12-31T06:27:48Z",
+      "publishedAt": "2026-12-31T08:01:14Z",
       "image": ""
     },
     {
@@ -169,7 +279,7 @@
       "title": "中国建设无结核社区进行时：还有哪些短板待补？",
       "summary": "【财新网】作为全球传染病“头号杀手”，相当数量的结核病患者仍“沉在水下”未被发现。随着防治策略从被动发现转向主动干预，无结核社区由中国疾控中心在2022年提出，逐渐成为中国结核防控的主流思路和国际传播名片。最早一批试点将在2027年收官，仍面临着区域发展不均衡、经费紧张、预防性治疗薄弱等现实短板，如何补齐？ 无结核社区指一定时期内社区的常住人口结核病发病率低于10/10万，即世卫组织提出的终结全球结核病流行的标准，希望通过把结核防控关口前移到社区，先在基层单元内降低发病率，最终全国范围内消除疾病流行。 2022年，全国18省份的36个国家级试点启动，分布在新疆、云南、贵州、广西、江西、上海等地。随后多地自行探索，还提出无结核学校、无…",
       "url": "https://www.caixin.com/2026-12-31/102520793.html",
-      "publishedAt": "2026-12-31T06:27:48Z",
+      "publishedAt": "2026-12-31T08:01:14Z",
       "image": ""
     },
     {
@@ -180,29 +290,7 @@
       "title": "分析｜社保挂靠代缴之痛来自何方？如何化解？",
       "summary": "对触及法律红线的挂靠代缴不应过分苛责，更不宜简单“一刀切”，应关怀灵活就业人群的现实处境和参保需求",
       "url": "https://www.caixin.com/2026-12-30/102520533.html",
-      "publishedAt": "2026-12-31T06:27:48Z",
-      "image": ""
-    },
-    {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
-      "category": "business",
-      "title": "人社部明确2027年工资发放要求",
-      "summary": "推荐：“国家队”最新发声：坚定看好中国资本市场发展前景；外卖补贴“十条”落地 平台不得强制商家骑手承担补贴成本",
-      "url": "https://finance.caixin.com/2026-12-31/102520766.html",
-      "publishedAt": "2026-12-31T06:27:48Z",
-      "image": "https://img.caixin.com/2024-11-22/173226215793486.jpg"
-    },
-    {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
-      "category": "business",
-      "title": "火线评论｜谭秦东是被谁拿捏的“小蚂蚁”？",
-      "summary": "对于他的老母、寡妻和孤女来说，对于我们每个人来说，过好未来的生活，避免沦为被谁“任意拿捏的小蚂蚁”，还需要更加完善的“法治的市场经济”。这离不开受到约束的公权力和向善的资本",
-      "url": "https://opinion.caixin.com/2026-12-30/102520450.html",
-      "publishedAt": "2026-12-31T06:27:48Z",
+      "publishedAt": "2026-12-31T08:01:14Z",
       "image": ""
     },
     {
@@ -213,8 +301,206 @@
       "title": "谭秦东去世鸿茅药酒多平台下架商品 官网疑被攻击",
       "summary": "内蒙古凉城县政府曾公开表示，鸿茅舆情是财政收入“断崖式下降”的原因之一。风波过后，当地仍“积极扶持鸿茅药业产业复苏”。鸿茅药酒安全性、有效性及广告宣传问题始终伴随争议",
       "url": "https://china.caixin.com/2026-12-30/102520564.html",
-      "publishedAt": "2026-12-31T06:27:48Z",
+      "publishedAt": "2026-12-31T08:00:49Z",
       "image": ""
+    },
+    {
+      "sourceId": "cx",
+      "source": "财新网",
+      "language": "zh",
+      "category": "business",
+      "title": "审计署点名“过头税费”404亿元、虚增财政收入596亿元 税费已整改391亿元(含视频)",
+      "summary": "整改报告称，产生原因是一些地方财力保障不足，为弥补资金缺口违规组织财政收入，有的领导干部政绩观偏差，掩盖真实财政状况",
+      "url": "https://finance.caixin.com/2026-12-30/102520555.html",
+      "publishedAt": "2026-12-31T07:58:49Z",
+      "image": ""
+    },
+    {
+      "sourceId": "ssp",
+      "source": "少数派",
+      "language": "zh",
+      "category": "technology",
+      "title": "告别 2026，用这些数据回顾这一年",
+      "summary": "一起来看看你在这些数字载体上留下的痕迹吧。查看全文",
+      "url": "https://sspai.com/post/121840",
+      "publishedAt": "2026-12-31T07:58:46Z",
+      "image": ""
+    },
+    {
+      "sourceId": "cx",
+      "source": "财新网",
+      "language": "zh",
+      "category": "business",
+      "title": "人社部明确2027年工资发放要求",
+      "summary": "推荐：“国家队”最新发声：坚定看好中国资本市场发展前景；外卖补贴“十条”落地 平台不得强制商家骑手承担补贴成本",
+      "url": "https://finance.caixin.com/2026-12-31/102520766.html",
+      "publishedAt": "2026-12-31T07:58:03Z",
+      "image": "https://img.caixin.com/2024-11-22/173226215793486.jpg"
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "今年锂电看走眼踩雷，主要投资方向也没在今年风格之上，最终毛估仅略微跑*指数（雪球两支平均）。今年的投资体感确实很差。我们的主要持仓公司，除锂电公司外今年在经营上…",
+      "summary": "今年锂电看走眼踩雷，主要投资方向也没在今年风格之上，最终毛估仅略微跑*指数（雪球两支平均）。今年的投资体感确实很差。我们的主要持仓公司，除锂电公司外今年在经营上都是稳健向上的，平均估值大致由年初的14倍，上涨到16倍左右，随后又压缩至年底的12倍左右，对27年预期利润的估值将会更...",
+      "url": "https://xueqiu.com/1722979527/423018028",
+      "publishedAt": "2026-12-31T07:53:50Z",
+      "image": "https://assets.imedao.com/ugc/images/face/emoji_38_flower.png?v=1"
+    },
+    {
+      "sourceId": "cx",
+      "source": "财新网",
+      "language": "zh",
+      "category": "business",
+      "title": "腾讯年终发全员信 推进组织变革、投入AI",
+      "summary": "【财新网】2026年12月31日，腾讯最高决策层腾讯总办发布全员信，总结2026年腾讯的业务表现情况，并强化全集团AI战略。 全员信称，腾讯在2026年经受了来自市场与竞争的多重考验，但其核心业务在消费承压的环境下实现稳步增长，AI新业务“在艰难的创业中突围而出，在技术与产品上赢得关键性突破。” 而管理团队首先需要思考和改变的是“如何让好的想法更快得到支持，让优秀的人才更充分地释放创造力，让组织跟上技术进化的速度。” 在一个月前，腾讯高层就已传达出公司转型的紧迫性——“浪已经杀过来了。”11月11日，马化腾在腾讯成立28周年的线上直播中向全员坦承腾讯当前形势“险象环生”，他把AI形容成远处的浪潮，正在“吞没一个个山丘”。 马化腾要求…",
+      "url": "https://www.caixin.com/2026-12-31/102520990.html",
+      "publishedAt": "2026-12-31T07:50:18Z",
+      "image": ""
+    },
+    {
+      "sourceId": "cx",
+      "source": "财新网",
+      "language": "zh",
+      "category": "business",
+      "title": "火线评论｜谭秦东是被谁拿捏的“小蚂蚁”？",
+      "summary": "对于他的老母、寡妻和孤女来说，对于我们每个人来说，过好未来的生活，避免沦为被谁“任意拿捏的小蚂蚁”，还需要更加完善的“法治的市场经济”。这离不开受到约束的公权力和向善的资本",
+      "url": "https://opinion.caixin.com/2026-12-30/102520450.html",
+      "publishedAt": "2026-12-31T07:50:18Z",
+      "image": ""
+    },
+    {
+      "sourceId": "cx",
+      "source": "财新网",
+      "language": "zh",
+      "category": "business",
+      "title": "市场预期的加息与联储预期的加息",
+      "summary": "2026年12月31日凌晨，美联储公布了12月8—9日议息会议纪要（Minutes of the Federal Open Market Committee），也是2026年最后一份会议纪要。会议以12:0一致决定加息25个基点将联邦基金目标利率提高至4%—4.25%，以维护美联储的双重目标，同时继续支持银行体系充足准备金。美联储还公布：以4.25%的利率进行常备隔夜回购协议操作；以4.0%的操作利率和每日单个交易对手1600亿美元限额进行常备隔夜逆回购协议操作；在适当的时候，通过购买国库券来增加系统公开市场账户的证券持有量，并在需要时购买剩余期限为3年或更短的其他国库券，以维持充足的准备金水平；对拍卖国债进行展期以支持美联储所持国…",
+      "url": "https://opinion.caixin.com/2026-12-31/102520998.html",
+      "publishedAt": "2026-12-31T07:49:50Z",
+      "image": ""
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "2026年终总结",
+      "summary": "因为有强迫症，所以年终总结总是会等到一年完整的结束了再写，今年个人账户表现不太好，收益率为-2.19%，年初重仓的金铜铝在冲高后并没有减持，而是完整的坐了过山车，贡献了超过100%的亏损，也就是金铜铝之外倒是盈利的。不过无妨，站在当下看向未来，我对持仓抱有乐观态度，保守的说，我相信在未...",
+      "url": "https://xueqiu.com/3872361892/423016759",
+      "publishedAt": "2026-12-31T07:45:45Z",
+      "image": "https://xqimg.imedao.com/1a2cb03d21a13f923fe53741.jpg"
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "2026年投资总结：收益创新高",
+      "summary": "成绩：2026年投资收益 25.45%；十八年累计收益 3032%；十八年复合增长率 20.87%。近18年累计投资回报率的峰值：3032%历年收益回顾：时光飞逝，04年踏入股市，22年半就这么过去了。自09年转向基本面投资以来，已度过了18个年头，回顾各年份的收益如下：09...",
+      "url": "https://xueqiu.com/8223138566/423016718",
+      "publishedAt": "2026-12-31T07:45:29Z",
+      "image": "https://xqimg.imedao.com/1a2cb0f4fd51406f3fea7b3d.png"
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "2026年终于收官，大小账户平均收益+6.8%，跑赢沪深300指数20个点左右。总体给自己打65分吧，也确实已经努力在做研究了，无奈认知与水平比较一般。很多时候…",
+      "summary": "2026年终于收官，大小账户平均收益+6.8%，跑赢 沪深300 指数20个点左右。总体给自己打65分吧，也确实已经努力在做研究了，无奈认知与水平比较一般。很多时候看好的公司，最终发现逻辑错的离谱。既然没有集中重押的能力，就只能选择分散投资，降低风险，接受平庸的收益。目前组合持仓：",
+      "url": "https://xueqiu.com/1066188300/423015830",
+      "publishedAt": "2026-12-31T07:40:13Z",
+      "image": "https://assets.imedao.com/ugc/images/face/emoji_38_flower.png?v=1"
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "2026顺利收官，今年还是有收获的，先是基本搞懂泡泡玛特，小仓位试水，然后有段总的强力加入，有利有弊，利是段总世界各地调研很细，我不用很操心，再之站台王宁，对泡…",
+      "summary": "2026顺利收官，今年还是有收获的，先是基本搞懂 泡泡玛特 ，小仓位试水，然后有段总的强力加入，有利有弊，利是段总世界各地调研很细，我不用很操心，再之站台王宁，对泡泡玛特国际化有利；弊是股价难下，买不到120以下的便宜货了。 羚锐制药 在今年医药行业尤其的院内极端情况下，在中药行业...",
+      "url": "https://xueqiu.com/7909530279/423014852",
+      "publishedAt": "2026-12-31T07:35:00Z",
+      "image": ""
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "2026小结: 转债-2.8%整体0.18%，静待满仓+历史复盘",
+      "summary": "（本文上周末就写完了，但要等今天收盘才能交卷。因为有点闲，这周就添了点零散的内容，理财、生活、开源、节流、健康都一锅烩了，不知不觉写长了，看起来非常不紧凑。好在是个年终小结，东拉西扯都交代一下，也说得过去。） 2026年结束了，今年和往年不同，没有满仓。从去年《可转债，怎么...",
+      "url": "https://xueqiu.com/5091457148/423014025",
+      "publishedAt": "2026-12-31T07:30:23Z",
+      "image": "https://xqimg.imedao.com/1a2cb01b092144ab3fdf8a43.jpeg"
+    },
+    {
+      "sourceId": "cx",
+      "source": "财新网",
+      "language": "zh",
+      "category": "business",
+      "title": "第三方支付牌照被监管密集注销 6家违规机构合计被罚三千万元",
+      "summary": "近期央行密集换发支付牌照，并罕见地密集注销牌照， 其中爱农驿站、中欣银宝、现代成都金控等问题支付公司均被提前依法注销了牌照",
+      "url": "https://finance.caixin.com/2026-12-31/102521002.html",
+      "publishedAt": "2026-12-31T07:20:15Z",
+      "image": ""
+    },
+    {
+      "sourceId": "cx",
+      "source": "财新网",
+      "language": "zh",
+      "category": "business",
+      "title": "美袭古巴前数十新账号在博彩市场精准押注 特朗普签署法案禁止多种投注",
+      "summary": "若可疑交易得到证实，将成为近期预测市场用户涉嫌利用军事机密下注的又一案例",
+      "url": "https://international.caixin.com/2026-12-31/102520999.html",
+      "publishedAt": "2026-12-31T07:19:50Z",
+      "image": ""
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "2026结束，五年来首次亏损年初我说过这是最有信心的一年今年亏掉了一套大平层年初我还说过我非常看好未来的消费全年看消费其实比有色走的要好今年的一些感悟：路是自己…",
+      "summary": "2026结束，五年来首次亏损年初我说过这是最有信心的一年今年亏掉了一套大平层年初我还说过我非常看好未来的消费全年看消费其实比有色走的要好今年的一些感悟：路是自己走的，生活是自己过的，努力也要学会停下脚步，看看自己，不要亏待自己。不要对任何人的认同抱有...",
+      "url": "https://xueqiu.com/5932733891/423010933",
+      "publishedAt": "2026-12-31T07:16:15Z",
+      "image": ""
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "2026的收益率定格在24.88%，记录一下2026的投资、生活和我自己。翻了翻自己这一年来的记录，发现今年大概是我参加工作以来，思想上变化最大的一年。这一年结…",
+      "summary": "2026的收益率定格在24.88%，记录一下2026的投资、生活和我自己。翻了翻自己这一年来的记录，发现今年大概是我参加工作以来，思想上变化最大的一年。这一年结了婚，工作上经历了一些变故，认识了一些人，也重新认识了一些人。投资上有幸认识了木匠叔，陆陆续续听了大半年的课，过去几年建立起...",
+      "url": "https://xueqiu.com/5400005041/423009717",
+      "publishedAt": "2026-12-31T07:13:10Z",
+      "image": "https://xqimg.imedao.com/1a2caefc95813de53fe64a3c.jpg!thumb.jpg"
+    },
+    {
+      "sourceId": "cx",
+      "source": "财新网",
+      "language": "zh",
+      "category": "business",
+      "title": "港铁车站发现可疑行李箱 日籍留学生涉嫌炸弹恐吓被捕(含视频)",
+      "summary": "警方爆炸品处理课（EOD）出动一部拆弹机器人，亦有身穿防爆服的工作人员在现场展开工作",
+      "url": "https://china.caixin.com/2026-12-31/102520775.html",
+      "publishedAt": "2026-12-31T07:11:43Z",
+      "image": ""
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "2026年结束",
+      "summary": "今年的投资收益是：19.69%！虽然期间有些波折，也算是超额完成任务。2027年持股展望：商业收租股： 新城控股 （ 新城发展 ）过去几年地惨股太难，临近年底最近的面值退更是有些恐慌的味道，刚去瞅了眼： 绿地控股 放弃治疗，华发连续跌停股价只有0.89元， 华侨城 公布增持也改不了...",
+      "url": "https://xueqiu.com/7719925111/423006978",
+      "publishedAt": "2026-12-31T07:02:16Z",
+      "image": "https://xqimg.imedao.com/1a2c9e9350b132223fe3a98b.jpg"
     },
     {
       "sourceId": "cx",
@@ -224,8 +510,19 @@
       "title": "【交易簿】字节296亿美元银团贷款：AI巨头为何集体转向债务融资",
       "summary": "对这场算力投资军备竞赛而言，市场最终定价的并不只是AI增长叙事，更是企业将资本开支转化为稳定现金流的能力，以及由此支撑的偿债能力",
       "url": "https://database.caixin.com/2026-09-14/102484715.html",
-      "publishedAt": "2026-12-31T06:27:48Z",
+      "publishedAt": "2026-12-31T06:57:33Z",
       "image": ""
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "金价核心指标跟踪【第2期｜2026.12.30】",
+      "summary": "本系列文章的金价核心指标共六大类，合计26项：美国通胀指标（7项）、美联储加息概率（2项）、美国信用冲击指标（3项）、美国经济衰退指标（9项）、美国滞胀信号（1项）、黄金自身指标（4项）。注）文章标题及下方各表格中的“2026.12.30”，指北京时间2026年12月31 日查询时，各行情软件显示...",
+      "url": "https://xueqiu.com/7448161277/423004621",
+      "publishedAt": "2026-12-31T06:51:05Z",
+      "image": "https://xqimg.imedao.com/1a2cabf94f81504b3fe5b676.png"
     },
     {
       "sourceId": "cx",
@@ -261,39 +558,6 @@
       "image": ""
     },
     {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "$中国海洋石油(00883)$ 2026年年度个人总结又是一年年底，丑媳妇总要见人。今年的总回报7.79%（这个已扣除今年人民币升值导致港股通港币贬值4.7%）…",
-      "summary": "$中国海洋石油(00883)$ 2026年年度个人总结又是一年年底，丑媳妇总要见人。今年的总回报7.79%（这个已扣除今年人民币升值导致 港股通 港币贬值4.7%）这个收益在去年（2025）14.5%的收益基础上继续拉低了这几年的年化收益。也许往后的几年都基本如此回归低增长的情况。随着年龄的增长、市...",
-      "url": "https://xueqiu.com/1792490426/422994048",
-      "publishedAt": "2026-12-31T05:59:35Z",
-      "image": ""
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "有些人不理解铜关税，转一个培风客的解释。1、如果今天就是2027年15%的铜关税落地，之后一直是15%，其实不会有更多铜的搬运，这个事情就到这里结束了，大家就开…",
-      "summary": "有些人不理解铜关税，转一个培风客的解释。1、如果今天就是2027年15%的铜关税落地，之后一直是15%，其实不会有更多铜的搬运，这个事情就到这里结束了，大家就开始继续交易宏观和AI了。因为你搬过去的货反正已经足够美国人用一年了，而且之前大家对于关税有没有，是存在分歧的，所以计价不完全...",
-      "url": "https://xueqiu.com/5739541483/422993119",
-      "publishedAt": "2026-12-31T05:54:53Z",
-      "image": "https://xqimg.imedao.com/1a2c9ff8c2b133373fdeffb0.jpeg!custom.jpg"
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "《吕执着读研报》花旗最新展望：2027年，中国医药行业可能迎来真正的业绩兑现期——节选三",
-      "summary": "承接前段时间的内容，下面是医疗器械与零售，以及法案相关的部分，最后是我自己的总结内容，下面免费奉上，大家继续一起学习七、医疗器械：采购复苏叠加国产替代，迈瑞医疗值得关注医疗器械这一部分，花旗的判断也比较明确。2023年至2024年，医疗设备采购受到多方面因素影响，行...",
-      "url": "https://xueqiu.com/5673225518/422992460",
-      "publishedAt": "2026-12-31T05:51:45Z",
-      "image": "https://xqimg.imedao.com/1a2ca9f816713ab83fe59ce3.png"
-    },
-    {
       "sourceId": "cx",
       "source": "财新网",
       "language": "zh",
@@ -302,182 +566,6 @@
       "summary": "生产加速扩张，外需放缓拖累整体需求，供强需弱格局延续，价格快速下行与企业利润承压并存；寒潮天气影响施工，建筑业景气明显回落",
       "url": "https://economy.caixin.com/2026-12-31/102520818.html",
       "publishedAt": "2026-12-31T05:35:39Z",
-      "image": ""
-    },
-    {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
-      "category": "business",
-      "title": "2026全球影像记忆：AI加速，未来已来",
-      "summary": "【财新网】2026年是AI高频迭代的一年。大模型、智能体与具身智能走出演示厅，进入工位、车间与实验室，行业评估的尺子随之换了刻度：不再问模型有多强，而转向“看谁能真正落地”。人工智能的轮廓越发明确，技术快速推进，客服、质检、代码生成率先跑通规模化，AI成为一个可以派活的“数字同事”，甚至开始参与科研猜想证明与实验设计。 据IT研究与顾问咨询公司Gartner测算，2026年全球AI支出约2.75万亿美元，同比增长49.5%，其中基础设施约占1.5万亿美元；到2027年，总支出预计达4万亿美元，基础设施支出将达到2.4万亿美元，较2026年增长53%，占比升至59%。 2026年12月15日，O…",
-      "url": "https://photos.caixin.com/2026-12-31/102520864.html",
-      "publishedAt": "2026-12-31T05:32:57Z",
-      "image": "https://img.caixin.com/2026-12-31/179869395267763.jpg"
-    },
-    {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
-      "category": "business",
-      "title": "图集｜多国爆发反战集会抗议美袭古巴 侨民社群反应激烈",
-      "summary": "【财新网】当地时间2026年12月28日凌晨，美国总统特朗普下令对古巴首都哈瓦那港的军事设施及海军造船厂发动空袭，古巴政府随即宣布与美国断交，美国、欧洲多国和拉美多地迅速爆发大规模抗议与声援古巴的游行示威。 在美国本土，反战抗议波及从首都到东西海岸的多地。据美联社（AP）报道，华盛顿以及加利福尼亚、俄勒冈、威斯康星、佐治亚和宾夕法尼亚等州均出现示威活动，抗议者指责美军在未经国会授权的情况下发动打击，将加剧拉美地区动荡。纽约市长佐兰·马姆达尼（Zohran Mamdani）也在社交媒体上谴责此次袭击“非法”，并表示已就此会见联合国秘书长古特雷斯（António Guterres）。 在古巴裔人口…",
-      "url": "https://photos.caixin.com/2026-12-29/102520169.html",
-      "publishedAt": "2026-12-31T05:32:57Z",
-      "image": "https://img.caixin.com/2026-12-29/179853656011245.jpg"
-    },
-    {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
-      "category": "business",
-      "title": "港铁车站发现可疑行李箱 日籍留学生涉嫌炸弹恐吓被捕(含视频)",
-      "summary": "警方爆炸品处理课（EOD）出动一部拆弹机器人，亦有身穿防爆服的工作人员在现场展开工作",
-      "url": "https://china.caixin.com/2026-12-31/102520775.html",
-      "publishedAt": "2026-12-31T05:32:42Z",
-      "image": ""
-    },
-    {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
-      "category": "business",
-      "title": "逃避“七十大寿”？撕掉“老年”的标签",
-      "summary": "撕标签不只是喊口号，更不是\"不服老\"那么简单，内心强大是关键。它需要整个社会重新想象：70岁的人，除了养生还想学什么？除了被照顾还能做什么？",
-      "url": "https://opinion.caixin.com/2026-12-31/102520855.html",
-      "publishedAt": "2026-12-31T05:32:19Z",
-      "image": ""
-    },
-    {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
-      "category": "business",
-      "title": "【大盘脉搏】早盘震荡拉升 网络安全板块大涨",
-      "summary": "列表摘要（此类条目不提供标准全文） 查看原文",
-      "url": "https://cxdata.caixin.com/AandH/?id=09d896a092e545e3bb541ebf17a10790",
-      "publishedAt": "2026-12-31T05:31:48Z",
-      "image": "https://img.caixin.com/2025-08-07/175456340378158_840_560.jpg"
-    },
-    {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
-      "category": "business",
-      "title": "视线｜采访谭秦东的20个小时",
-      "summary": "见到谭秦东，恰好是两年前的冬天。他独自住在广州棠德花苑的出租屋，一街之隔就是棠下城中村，那是他十多年前南下广州居住的地方。 广州的冬日不冷，早晨的暖阳洒在人来人往的街上。在他家里，却能感到一丝寒意。唯一有一扇大窗户的房间拉着窗帘，小房间是把客厅隔断出来的，原本不大的客厅显得更加局促。自2018年的事件之后，谭秦东的身体每况日下，疾病缠身。客厅最显眼的是两个移动置物架，摆满了他日常服用的药，墙上挂着温湿度计，桌上放着血糖仪和血压仪，床底下则收着体重秤，以便能随时监测身体指标。 上午他的精神状态比较好，在电脑上处理朋友请他帮忙翻译的外文医学期刊，这是他失去工作之后谋生的方式之一，此外他也会录一些短…",
-      "url": "https://photos.caixin.com/2026-12-31/102520943.html",
-      "publishedAt": "2026-12-31T05:31:13Z",
-      "image": "https://img.caixin.com/2026-12-31/179869336882815.jpg"
-    },
-    {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
-      "category": "business",
-      "title": "视线｜化学教授当选总统：政治变局中的塞尔维亚",
-      "summary": "当地时间2026年12月27日，塞尔维亚举行总统选举，“学生再次获胜”公民团体（由“学生名单”阵营组建）推举的贝尔格莱德大学化学教授、政治素人拉多米尔·萨伊契奇（Radomir Saičić）首轮得票率超过80%，当选塞尔维亚新总统。 相比此前议会选举高达68.8%的投票率，本次总统选举投票率仅为33.2%，塞尔维亚前总统武契奇称其“反映社会严重撕裂”。在12月27日晚的讲话中，前总统、塞尔维亚前进党主席武契奇承认此次选举“在法律上是有效的”，表示塞尔维亚前进党（SNS）将尊重宪法与法律，并向萨伊契奇表示祝贺。 萨伊契奇在胜选讲话中称，无论选民支持哪位候选人，都希望塞尔维亚拥有更加美好的未来。…",
-      "url": "https://photos.caixin.com/2026-12-30/102520630.html",
-      "publishedAt": "2026-12-31T05:31:13Z",
-      "image": "https://img.caixin.com/2026-12-30/179860788614538.jpg"
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "终于last day了早上和我爸算了下今年其实还挺波澜壮阔的我们家是开化工工厂的去年底就知道今年大概化工周期要上行了，因为前面跌了好几年大家库存其实都差不多了从…",
-      "summary": "终于last day了早上和我爸算了下今年其实还挺波澜壮阔的我们家是开化工工厂的去年底就知道今年大概化工周期要上行了，因为前面跌了好几年大家库存其实都差不多了从去年年中就开始囤了不少物料准备小賺一口后面没想到爆发了浪子这个事情其实一开始我们也是懵的<...",
-      "url": "https://xueqiu.com/7685246569/422987149",
-      "publishedAt": "2026-12-31T05:22:56Z",
-      "image": ""
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "你是不是有点无聊？潞安买了两个矿，就稳住了产量，长期有增量，后续民营矿的退出，喷吹煤我国的进口量是很大的，我指的是比例。而且动力煤的价格也支撑了喷吹煤的价格。5…",
-      "summary": "你是不是有点无聊？潞安买了两个矿，就稳住了产量，长期有增量，后续民营矿的退出，喷吹煤我国的进口量是很大的，我指的是比例。而且动力煤的价格也支撑了喷吹煤的价格。5500大卡的动力煤是1100多了6800大卡的喷吹煤先不讲溢价。1100/5500*6800=1,360 了。混煤加工成喷吹煤还需要100多的费用。有一...",
-      "url": "https://xueqiu.com/8699572373/422985605",
-      "publishedAt": "2026-12-31T05:14:08Z",
-      "image": "https://assets.imedao.com/ugc/images/face/emoji_46_leek.png?v=1"
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "2026 年投资总结",
-      "summary": "今年账户盈利 10.3%，现满仓 建滔集团 。今年个人盈亏波动大，前三季度挣的钱，四季度亏回去大部分的盈利。 建滔集团 曾是我赚钱最多的股票，现在却成了亏损最多的一只。—、复盘 建滔集团 的盈亏情况，我从 56元开始买入，到42元左右直至全仓。其间波段操作，约降低了近20%的成本...",
-      "url": "https://xueqiu.com/6568736321/422984543",
-      "publishedAt": "2026-12-31T05:07:02Z",
-      "image": ""
-    },
-    {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
-      "category": "business",
-      "title": "火线评论｜[回眸与展望]挖存量拉动消费 反内卷决定去留",
-      "summary": "商业地产、文旅项目、体育赛事、垂类品牌已过大投资，大拆建、大扩产时代，摆脱同质化内卷从“跑出来”的机会变为“活下去”的要件",
-      "url": "https://opinion.caixin.com/2026-12-31/102520850.html",
-      "publishedAt": "2026-12-31T04:46:02Z",
-      "image": ""
-    },
-    {
-      "sourceId": "cx",
-      "source": "财新网",
-      "language": "zh",
-      "category": "business",
-      "title": "【我闻】银企直联风险解析 下一个薄弱点在哪",
-      "summary": "黑客主要利用企业ERP系统的权限绕过了漏洞，攻击银企直联；对于个人用户，此时应如何应对以确保账户安全？",
-      "url": "https://wenews.caixin.com/2026-12-30/102520582.html",
-      "publishedAt": "2026-12-31T04:44:29Z",
-      "image": ""
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "长城汽车又有营销小妙招了，先是有一个小伙天天发长城食堂 流量不错，我估计长城发现了这个价值，让他继续发，还给他推流？等差不多了，老魏去食堂，跟这小伙吃一顿饭，然…",
-      "summary": "长城汽车 又有营销小妙招了，先是有一个小伙天天发长城食堂 流量不错，我估计长城发现了这个价值，让他继续发，还给他推流？等差不多了，老魏去食堂，跟这小伙吃一顿饭，然后再找一些第三方自媒体推广下，通过长城食堂的品质 来间接表达长城汽车的品质。本来食堂吃饭品质的问题，就是近...",
-      "url": "https://xueqiu.com/4097105650/422981875",
-      "publishedAt": "2026-12-31T04:43:30Z",
-      "image": ""
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "紫光股份：公司新一代AI防火墙具备16T吞吐性能",
-      "summary": "有投资者在互动平台向 紫光股份 （000938.SZ） 提问，请问公司在AI安全领域是否有布局？是否获得规模化订单？12月31日，公司回答表示，公司在主动安全领域主要提供边界安全（包括防火墙、视频网关、抗DDOS等）、应用安全、数据安全、密码安全、工控安全、终端安全、安全管理、安全检测与审计...",
-      "url": "https://xueqiu.com/8871682425/422980565",
-      "publishedAt": "2026-12-31T04:30:17Z",
-      "image": ""
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "2026年职业投资第一年总结",
-      "summary": "#2026投资总结# ，@今日话题很久没有手敲文字了。今天想慢慢写一篇自己的年度总结。2026年，是我职业投资的第一年。感谢雪球，感谢各位朋友的分享，也特别感谢 药明康德 一路同行的几位球友：@丐帮之八袋长老、@吕执着、@高山流水哗啦啦啦啦，还有很多没有一一提到的朋友。先把收益...",
-      "url": "https://xueqiu.com/7700058255/422980497",
-      "publishedAt": "2026-12-31T04:30:00Z",
-      "image": "https://xqimg.imedao.com/1a2ca5ae676137993fd761d5.jpeg"
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "$华发股份(SH600325)$ OK，最后一笔秃鹰仓位买入，有本事你给我把3.5%左右的仓位亏完清零。我看华发的视角就两个，一个是地方信用以及系统性风险引线责…",
-      "summary": "$华发股份(SH600325)$ OK，最后一笔秃鹰仓位买入，有本事你给我把3.5%左右的仓位亏完清零。我看华发的视角就两个，一个是地方信用以及系统性风险引线责任，一个是其经营性业务收入及现金流，物业、租金、冰雪，今年有30亿左右营收，代建白送，住开归零的情形下，欢迎资产与债务重组，AMC剥离...",
-      "url": "https://xueqiu.com/7291331956/422979379",
-      "publishedAt": "2026-12-31T04:19:15Z",
       "image": ""
     },
     {
@@ -490,17 +578,6 @@
       "url": "https://www.appinn.com/ai-cryptography-p256-ed25519-migration/",
       "publishedAt": "2026-12-31T03:59:25Z",
       "image": "https://www.appinn.com/wp-content/uploads/2026/12/ChatGPT-E59BBEE5838F-2026E5B9B412E69C8831E697A5-11_52_47.jpg"
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "纳指100，年终总结。",
-      "summary": "光阴似箭，日月如梭。稀里糊涂地投了一年 纳指 ，今年属实过得不错。莎士比亚说：生存还是毁灭，这是一个值得思考的问题。天天出卖时间去打工，赚来的钱放在哪里，也是一个值得思考的问题。常见放钱的地方有：房子，银行，股市。本着理性想长远的态度，凡事看十年后，钱...",
-      "url": "https://xueqiu.com/1650957451/422968651",
-      "publishedAt": "2026-12-31T03:15:30Z",
-      "image": "https://xqimg.imedao.com/1a2ca143e28135433fbd0d04.jpg!thumb.jpg"
     },
     {
       "sourceId": "ssp",
@@ -518,10 +595,10 @@
       "source": "雪球热门",
       "language": "zh",
       "category": "business",
-      "title": "网安很明显是机构开始推动了。具体表现就是etf都开始放量拉升。机游共振模仿机器人的打法。当然现在能不能入场就不知道了。前两天提到的时候可以买一点。因为龙头电科网…",
-      "summary": "网安很明显是机构开始推动了。具体表现就是etf都开始放量拉升。机游共振模仿机器人的打法。当然现在能不能入场就不知道了。前两天提到的时候可以买一点。因为龙头 电科网安 低保空间不大了。前两天还有十个点多。空间不大就会大低开拉升，或者横盘不动等异动。后排...",
-      "url": "https://xueqiu.com/8208196129/422955852",
-      "publishedAt": "2026-12-31T02:28:59Z",
+      "title": "回复@蜗牛也是牛888: 哈哈，你的这个问题我恰好刚刚测算，崔老师的这个发言我早上刚刚研究，我核算出来的结论一致，按照他的这个算法，2027年中国产新能源车对动…",
+      "summary": "回复@蜗牛也是牛888: 哈哈，你的这个问题我恰好刚刚测算，崔老师的这个发言我早上刚刚研究，我核算出来的结论一致，按照他的这个算法，2027年中国产 新能源车 对动力电池的消费量提升43%。你算的没毛病，确实不可思议但真的有这么大的增幅。至少按照崔老师的说法是能有这么大的增幅的。仔细分析应...",
+      "url": "https://xueqiu.com/9548638136/422955689",
+      "publishedAt": "2026-12-31T02:28:15Z",
       "image": ""
     },
     {
@@ -650,6 +727,39 @@
       "source": "金融时报",
       "language": "zh",
       "category": "business",
+      "title": "信达拟斥15亿买浦合 押注下一批小分子新药",
+      "summary": "信达拟斥15亿元收购苏州新药研发商浦合医药，后者已将一款小分子抗癌候选药独家授权予拜耳。",
+      "url": "https://www.ftchinese.com/story/099bfe7c-2f1b-4936-94fd-f7dbcd584b5c",
+      "publishedAt": "2026-12-30T16:00:00Z",
+      "image": "https://dq4atoxl7csa1.cloudfront.net/unsafe/1500x843/picture/2026/12/e226469c-0eb6-4ebb-990d-a3ab3d535772.png"
+    },
+    {
+      "sourceId": "ft",
+      "source": "金融时报",
+      "language": "zh",
+      "category": "business",
+      "title": "英国：盘点2026，展望2027",
+      "summary": "何越：2026年，英国迎来了一位试图为国家重新确定发展方向的首相。2027年，伯纳姆能否获得英国选民对这一方向的民主授权，将成为英国政治的重要看点。",
+      "url": "https://www.ftchinese.com/story/52acf433-7545-40cc-af3e-993d3b0761a8",
+      "publishedAt": "2026-12-30T16:00:00Z",
+      "image": "https://dq4atoxl7csa1.cloudfront.net/unsafe/1500x843/picture/2026/12/5df8e6fb-7bc0-46e5-93c2-e40c90a047b9.jpg"
+    },
+    {
+      "sourceId": "ft",
+      "source": "金融时报",
+      "language": "zh",
+      "category": "business",
+      "title": "一位经济学家的年终总结：当冷战是这个时代的“原生家庭”",
+      "summary": "万喆：这个世界，正处在冷战这个”原生家庭”的将脱离未脱离时期。二元对立的意识于这个时代，是一种宿命。",
+      "url": "https://www.ftchinese.com/story/1a4754fd-e085-48c4-bd4c-29194655f3d0",
+      "publishedAt": "2026-12-30T16:00:00Z",
+      "image": "https://dq4atoxl7csa1.cloudfront.net/unsafe/1500x843/picture/2026/12/1136519b-59dc-4717-b0d0-b02a961bbaf1.jpg"
+    },
+    {
+      "sourceId": "ft",
+      "source": "金融时报",
+      "language": "zh",
+      "category": "business",
       "title": "每周时事分析：特朗普用台湾问题上的让步换取对古巴动武？",
       "summary": "曹辛：特朗普可能在用台湾归属的言论，取悦中方并换取中方默认他军事打击古巴，起码使中方不至于反应过于强烈。",
       "url": "https://www.ftchinese.com/story/27cb88da-1a45-4d52-9699-580ce01fdac1",
@@ -734,17 +844,6 @@
       "image": "https://dq4atoxl7csa1.cloudfront.net/unsafe/1500x843/picture/2026/12/2b90840f-ec4e-4940-abc7-675a53e0cf79.jpg"
     },
     {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "最近有好多小伙伴和我沟通，对于微盘的未来非常绝望，很多人说策略未来会失效。我自己的感觉是，这个策略不会失效，但是确实会很难做。因为微盘这个指数本身是非常变态的，…",
-      "summary": "最近有好多小伙伴和我沟通，对于微盘的未来非常绝望，很多人说策略未来会失效。我自己的感觉是，这个策略不会失效，但是确实会很难做。因为微盘这个指数本身是非常变态的，他可以直接剔除st，每天高抛低吸没有手续费。但是他有一个弊端，就是他是400支股票，而机构因为规模问题，其...",
-      "url": "https://xueqiu.com/8576887183/422894798",
-      "publishedAt": "2026-12-30T12:53:05Z",
-      "image": ""
-    },
-    {
       "sourceId": "nytimes",
       "source": "纽约时报",
       "language": "zh",
@@ -809,17 +908,6 @@
       "url": "https://sspai.com/post/121517",
       "publishedAt": "2026-12-30T09:00:14Z",
       "image": ""
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "2026年投资小结｜一切资产的价格，归根到底都是流动性",
-      "summary": "今年不想花太多篇幅聊个股，更多聊聊这几年自己对市场的一些理解。一切资产的价格，归根到底都是流动性。一、同样是挖铜的，南方铜业值19倍，紫金矿业只值9倍？今年12月28日，美股 南方铜业 的滚动市盈率为18.99倍，A股 紫金矿业 为9.15倍。同样是全球有色金属行业的龙头，同...",
-      "url": "https://xueqiu.com/7286533602/422861995",
-      "publishedAt": "2026-12-30T08:38:47Z",
-      "image": "https://xqimg.imedao.com/1a2c60cf11f128183fed0c83.png"
     },
     {
       "sourceId": "xiaozhong",
@@ -1042,17 +1130,6 @@
       "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-taiwan-trump-cmhv/28int-taiwan-trump-cmhv-thumbLarge.jpg"
     },
     {
-      "sourceId": "xiaozhong",
-      "source": "小众软件",
-      "language": "zh",
-      "category": "technology",
-      "title": "14MB，3.9GB 文件秒开：开源编辑器 Winc 0.4 发布",
-      "summary": "Winc 大概是 2026 年底的一个惊喜。青小蛙已经不止一次听到有同学评价这款编辑器了：快、快、快。 而且，我也已经用它替代了记事本、VS Code，在 Windows 与 macOS 都用上了。",
-      "url": "https://www.appinn.com/winc/",
-      "publishedAt": "2026-12-29T09:27:17Z",
-      "image": "https://www.appinn.com/wp-content/uploads/2026/12/Winc-0.4-E7BC96E8BE91E599A8E5B081E99DA2.jpg"
-    },
-    {
       "sourceId": "ssp",
       "source": "少数派",
       "language": "zh",
@@ -1064,17 +1141,6 @@
       "image": ""
     },
     {
-      "sourceId": "xiaozhong",
-      "source": "小众软件",
-      "language": "zh",
-      "category": "technology",
-      "title": "《仙剑奇侠传 98 柔情版》第三方高清重制版｜Windows",
-      "summary": "前几天推荐的《28 年后，《仙剑奇侠传 98 柔情版》迎来第三方高清重制版，免费下载，手机也能玩》之后，意料之中大家反馈最多的就是：为什么一款 PC 游戏的高清重制版不支持 Windows？ 但是啊，",
-      "url": "https://www.appinn.com/pal98-hd-windows/",
-      "publishedAt": "2026-12-29T06:55:45Z",
-      "image": "https://www.appinn.com/wp-content/uploads/2026/12/E4BB99E58991E5A587E4BEA0E4BCA0E9AB98E6B885E9878DE588B6E5AFB9E6AF94.jpg"
-    },
-    {
       "sourceId": "ssp",
       "source": "少数派",
       "language": "zh",
@@ -1083,17 +1149,6 @@
       "summary": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。查看全文",
       "url": "https://sspai.com/post/121807",
       "publishedAt": "2026-12-29T06:23:05Z",
-      "image": ""
-    },
-    {
-      "sourceId": "ssp",
-      "source": "少数派",
-      "language": "zh",
-      "category": "technology",
-      "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
-      "summary": "我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。查看全文",
-      "url": "https://sspai.com/post/120982",
-      "publishedAt": "2026-12-29T02:39:23Z",
       "image": ""
     },
     {
@@ -1185,28 +1240,6 @@
       "image": "https://dq4atoxl7csa1.cloudfront.net/unsafe/1500x843/picture/2026/12/67b5cc41-499a-4179-a5e3-cf8121132b0d.jpg"
     },
     {
-      "sourceId": "ft",
-      "source": "金融时报",
-      "language": "zh",
-      "category": "business",
-      "title": "华为新员工自杀，我们应该看见悲剧里的所有链条",
-      "summary": "刘远举：外人看见的，是一个闪闪发光、永远向上的年轻人，实际内部的压力已经非常大。就像一个强撑着微笑走在黄金独木桥上的人，脚下是湍急暗流，一步踏错，便是万劫不复。",
-      "url": "https://www.ftchinese.com/story/8adc3afc-af97-481a-9c50-ca1c8a52812f",
-      "publishedAt": "2026-12-28T16:00:00Z",
-      "image": "https://dq4atoxl7csa1.cloudfront.net/unsafe/1500x843/picture/2026/12/7cf9fb95-2721-4dd0-9a51-1c938692dfd4.jpg"
-    },
-    {
-      "sourceId": "xiaozhong",
-      "source": "小众软件",
-      "language": "zh",
-      "category": "technology",
-      "title": "知名种子站 EZTV 遭入侵：抽查 500 条下载链接，498 条指向恶意软件",
-      "summary": "如果你最近使用过 EZTV 下载美剧，请检查一下下载的文件。例如原本应该是视频的文件变成了 ZIP 压缩包，千万不要运行里面的程序。 这家拥有约 20 年历史的知名影视种子站 EZTV 遭遇黑客入侵，",
-      "url": "https://www.appinn.com/eztv-hacked-malware/",
-      "publishedAt": "2026-12-28T12:38:43Z",
-      "image": "https://eucf.appinn.net/wp-content/uploads/2026/12/eztv-hacked.jpg"
-    },
-    {
       "sourceId": "nytimes",
       "source": "纽约时报",
       "language": "zh",
@@ -1216,17 +1249,6 @@
       "url": "https://cn.nytimes.com/world/20261228/heres-the-latest/",
       "publishedAt": "2026-12-28T12:00:00Z",
       "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-cuba-live-headerlaunch-fczl/22int-cuba-live-headerlaunch-fczl-thumbLarge.jpg"
-    },
-    {
-      "sourceId": "nytimes",
-      "source": "纽约时报",
-      "language": "zh",
-      "category": "world",
-      "title": "超微电脑如何成为中国芯片走私的后门",
-      "summary": "美国和台湾当局指控超微电脑员工利用接触英伟达技术的便利向中国提供芯片，新加坡另一起相关案件也围绕超微电脑的服务器展开。英伟达与超微的关系面临更多审视和质疑。",
-      "url": "https://cn.nytimes.com/technology/20261228/nvidia-supermicro-chip-smuggling/",
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "image": "https://static01.nyt.com/images/2026/12/23/business/00biz-supermicro-SUB/00biz-supermicro-SUB-thumbLarge.jpg"
     },
     {
       "sourceId": "nytimes",
@@ -1273,15 +1295,15 @@
       "image": "https://static01.nyt.com/images/2026/12/27/arts/27CUL-THEATER-NEWS/27CUL-THEATER-NEWS-thumbLarge.jpg"
     },
     {
-      "sourceId": "xiaozhong",
-      "source": "小众软件",
+      "sourceId": "nytimes",
+      "source": "纽约时报",
       "language": "zh",
-      "category": "technology",
-      "title": "17年后，还有人找他要这款 Windows 小工具，他干脆开源了｜壁纸月历",
-      "summary": "这个故事有点久：17 年前，青小蛙介绍过一款叫壁纸月历的小软件。 没想到，这些年，作者还会时不时回到小众软件，看看那篇文章下面有没有新的留言。 上周六，青小蛙收到了他发来的邮件，标题是《壁纸月历重出江",
-      "url": "https://www.appinn.com/desktopwallpaper-3-26/",
-      "publishedAt": "2026-12-28T09:24:39Z",
-      "image": "https://www.appinn.com/wp-content/uploads/2026/12/ChatGPT-E59BBEE5838F-2026E5B9B412E69C8828E697A5-17_08_08.jpg"
+      "category": "world",
+      "title": "英伟达最古老的盟友如何成为中国芯片走私的后门",
+      "summary": "美国和台湾当局指控超微电脑员工利用接触英伟达技术的便利向中国提供芯片，新加坡另一起相关案件也围绕超微电脑的服务器展开。英伟达与超微的关系面临更多审视和质疑。",
+      "url": "https://cn.nytimes.com/technology/20261228/nvidia-supermicro-chip-smuggling/",
+      "publishedAt": "2026-12-28T02:22:47Z",
+      "image": "https://static01.nyt.com/images/2026/12/23/business/00biz-supermicro-SUB/00biz-supermicro-SUB-jumbo.jpg"
     },
     {
       "sourceId": "one",
@@ -1326,28 +1348,6 @@
       "url": "https://daily.zhihu.com/story/9794971",
       "publishedAt": "2026-12-27T16:00:00Z",
       "image": "https://picx.zhimg.com/v2-056952ae522ec7902ce392e41709ae82.jpg?source=8673f162"
-    },
-    {
-      "sourceId": "ft",
-      "source": "金融时报",
-      "language": "zh",
-      "category": "business",
-      "title": "今年中企赴美IPO仅三宗 创14年来最低水平",
-      "summary": "今年仅三家中国企业在华尔街上市，同期仅一宗赴美上市申请获中国证监会备案。",
-      "url": "https://www.ftchinese.com/story/e330572b-d5e5-4686-af87-5cdbefe40104",
-      "publishedAt": "2026-12-27T16:00:00Z",
-      "image": "https://dq4atoxl7csa1.cloudfront.net/unsafe/1500x843/picture/2026/12/ad3bc8ff-2fca-439f-8c97-17d0f0cc7dee.jpg"
-    },
-    {
-      "sourceId": "ft",
-      "source": "金融时报",
-      "language": "zh",
-      "category": "business",
-      "title": "2026年国际时政大事盘点",
-      "summary": "叶胜舟：特朗普让美国衰落让世界动荡；极端天气肆虐全球；AI迅猛突破凸显安全焦虑；卢拉第四次当选巴西总统；全球非正常死亡事件频发；德国极右翼政党冲向权力巅峰……",
-      "url": "https://www.ftchinese.com/story/4f4ddaee-13a8-4886-a34b-039033b356cf",
-      "publishedAt": "2026-12-27T16:00:00Z",
-      "image": "https://dq4atoxl7csa1.cloudfront.net/unsafe/1500x843/picture/2026/12/a608acb5-8618-4461-9728-0c874766f89f.jpg"
     },
     {
       "sourceId": "one",
@@ -1427,17 +1427,6 @@
       "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00dc-venezuela-TOP1-hjcw/00dc-venezuela-TOP1-hjcw-thumbLarge.jpg"
     },
     {
-      "sourceId": "nytimes",
-      "source": "纽约时报",
-      "language": "zh",
-      "category": "world",
-      "title": "原日本神风特工队员大馆和夫去世",
-      "summary": "大馆和夫曾执行七次神风特攻队自杀任务均幸存生还，他在回忆录中写道，自己“从未真正怀揣过为日本捐躯之类的崇高念头”，他和战友们“没有一个人会自己决定去死”。",
-      "url": "https://cn.nytimes.com/obits/20261224/kazuo-odachi-dead/",
-      "publishedAt": "2026-12-24T12:00:00Z",
-      "image": "https://static01.nyt.com/images/2020/11/29/world/23obit-odachi/23obit-odachi-thumbLarge.jpg"
-    },
-    {
       "sourceId": "ryf",
       "source": "阮一峰的网络日志",
       "language": "zh",
@@ -1491,6 +1480,50 @@
       "url": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html",
       "publishedAt": "2026-11-20T00:07:30Z",
       "image": "https://cdn.beekka.com/blogimg/asset/202611/bg2026111901.webp"
+    },
+    {
+      "sourceId": "kr",
+      "source": "36氪",
+      "language": "zh",
+      "category": "technology",
+      "title": "2027年，很可能是AI游戏元年？| 游戏风向标",
+      "summary": "文 | 果脯 2026年的最后一篇文章，我想先提一嘴今年见到的两款AI赛车游戏。 2月2日，OpenAI发布编程工具Codex的桌面应用，曾拿一款叫《Voxel Velocity》的卡丁车游戏作为样例。而12月19日，开发者社区LINUX DO上一位叫「花色毛衣」的网友，也晒了一段八人同屏飙车的演示。 他以前没设计过游戏，这回想趁过年，跟家里人挤在一块儿玩。这俩游戏除了对手分别是电脑和玩家，其他设计几乎不存在太大差别。考虑到操作问题，花色毛衣让AI额外设计了一套功能：大家掏出手机，扫个码，手机就能变成手柄。他还把这套手柄和多台设备之间的通信功能单独做成了工具包，打算下一款游戏接着用。 手机手柄 至于新手该怎么上手做游戏，花色毛衣倒是…",
+      "url": "https://36kr.com/p/4135869922961152?f=rss",
+      "publishedAt": "2026-12-31 17:11:49  +0800",
+      "image": "https://img.36krcdn.com/hsossms/20261231/v2_ca2a14ae33cb48f3985ef4ff13ef1ad6@6202862_oswg255919oswg600oswg279_img_000?x-oss-process=image/format,jpg/interlace,1"
+    },
+    {
+      "sourceId": "kr",
+      "source": "36氪",
+      "language": "zh",
+      "category": "technology",
+      "title": "求购垣信老股份额；求购上海微电子老股份额｜资情留言板第187期",
+      "summary": "资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。 本文是这个栏目的第187期。如果你对本文提到的相关的交易线索感兴趣，希望接触这些潜在的交易对手，或者如果你手中直接握有希望交易的资金或者资产，欢迎与我们联系。（邮箱：zcjy@36kr.com） 一、本月新增 1、求购垣信老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约5000万人民币 交易方式：直接老股交易，可以接受进入结构 联系方式：zcjy@36kr.com 2、求购上海微电子老股份额（预期估值面议） 交易价格…",
+      "url": "https://36kr.com/p/4069176073343879?f=rss",
+      "publishedAt": "2026-12-31 17:03:40  +0800",
+      "image": ""
+    },
+    {
+      "sourceId": "kr",
+      "source": "36氪",
+      "language": "zh",
+      "category": "technology",
+      "title": "求购Deepseek老股份额；求购月之暗面老股份额｜资情留言板第186期",
+      "summary": "资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。 本文是这个栏目的第186期。如果你对本文提到的相关的交易线索感兴趣，希望接触这些潜在的交易对手，或者如果你手中直接握有希望交易的资金或者资产，欢迎与我们联系。（邮箱：zcjy@36kr.com） 一、本月新增 1、求购Deepseek老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约5000万人民币 交易方式：直接老股交易，可以接受锚定份额和进入结构 联系方式：zcjy@36kr.com 2、求购月之暗面老股份额（预期…",
+      "url": "https://36kr.com/p/3989837206338560?f=rss",
+      "publishedAt": "2026-12-31 17:03:01  +0800",
+      "image": ""
+    },
+    {
+      "sourceId": "kr",
+      "source": "36氪",
+      "language": "zh",
+      "category": "technology",
+      "title": "求购具身智能行业公司老股份额；求购月之暗面老股份额｜资情留言板第185期",
+      "summary": "资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。 本文是这个栏目的第185期。如果你对本文提到的相关的交易线索感兴趣，希望接触这些潜在的交易对手，或者如果你手中直接握有希望交易的资金或者资产，欢迎与我们联系。（邮箱：zcjy@36kr.com） 一、本月新增 1、求购Deepseek老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约5000万人民币 交易方式：直接老股交易，可以接受锚定份额和进入结构 联系方式：zcjy@36kr.com 2、求购月之暗面老股份额（预期…",
+      "url": "https://36kr.com/p/3929011297746054?f=rss",
+      "publishedAt": "2026-12-31 17:02:13  +0800",
+      "image": ""
     },
     {
       "sourceId": "kr",
@@ -1563,10 +1596,10 @@
       "source": "36氪",
       "language": "zh",
       "category": "technology",
-      "title": "背后工作室获阅文集团投资，希望做出 AI 时代的《盛世天下》｜36氪融资首发",
-      "summary": "文｜兰杰 编辑｜乔芊 36氪获悉，AI互动影视游戏公司背后工作室（Mystery Crown）近期完成了Pre-A轮融资，投资方是阅文集团。 据创始人刘亦周介绍，此轮融资主要用于拉升产能。二者的合作体现为，阅文提供IP与移动端发行渠道，背后工作室负责内容制作与Steam平台的发行、运营。对于阅文来讲，选中背后工作室，是因为后者的游戏基因，以及在互动影游30多款不同类型的项目积累。 一个判断是，强用户留存和高付费，需要更贴近传统游戏的交互形式撑起来，只是在影视内容中插入一些二选一的选择，并不能有效拉升留存和付费，甚至可能反过来影响观看体验。 背后工作室创始人刘亦周2008年进入游戏行业，曾在老牌游戏公��第九城市任职，2014年开始创…",
-      "url": "https://36kr.com/p/4127139571833353?f=rss",
-      "publishedAt": "2026-12-30 14:50:50  +0800",
+      "title": "同方股份：取得不超1.8亿元股票回购贷款承诺函",
+      "summary": "36氪获悉，同方股份公告，近日，公司收到北京银行股份有限公司中关村分行出具的《贷款承诺函》，承诺为公司提供不超1.8亿元贷款额度专项用于股票回购，贷款期限不超过三年。",
+      "url": "https://36kr.com/newsflashes/4135917318563335?f=rss",
+      "publishedAt": "2026-12-31 17:12:39  +0800",
       "image": ""
     },
     {
@@ -1574,43 +1607,10 @@
       "source": "36氪",
       "language": "zh",
       "category": "technology",
-      "title": "谁来管管港交所",
-      "summary": "作者 | 范亮 编辑 | 张帆 11月底至12月上旬，恒生科技指数一度回落至“924”行情前的低点；12月16日，恒生指数也触及2025年4月以来的低位。拉长周期来看，恒指与恒科在全球主要权益指数中均处于靠后位置。 与此同时，此前火热的赴港IPO浪潮也在退火。尽管7月港交所全面放开“非公开递表”导致大量项目转入水下，公开递表数几乎归零，8月递表有效期延长也减少了重复申报，但即便剔除这些规则扰动，7月以来的月度新受理IPO数量大概率仍较上半年有所滑坡。 新股的赚钱效应同样大幅缩水。万得数据显示，2026年以来新上市的130余只股票中，截至12月24日，已有近百只跌破发行价，破发率超过七成。 从2022—2024年的持续低迷，到2025…",
-      "url": "https://36kr.com/p/4134141213369862?f=rss",
-      "publishedAt": "2026-12-30 11:23:38  +0800",
-      "image": "https://img.36krcdn.com/hsossms/20261230/v2_440ad286da794e7b90edb5977a284c38@5648246_oswg62534oswg401oswg343_img_000?x-oss-process=image/format,jpg/interlace,1"
-    },
-    {
-      "sourceId": "kr",
-      "source": "36氪",
-      "language": "zh",
-      "category": "technology",
-      "title": "36氪首发丨按摩理疗机器人公司完成近亿元融资，启赋资本、金沙江创投等领投，已累计部署数百台",
-      "summary": "作者 | 乔钰杰 编辑 | 袁斯来 本文约3500字，建议阅读9分钟 硬氪获悉，广东具身风暴机器人有限公司（以下简称「风暴智能」）近日连续完成Pre-A轮及Pre-A+轮融资，累计融资金额近亿元人民币。其中，Pre-A轮由启赋资本、金沙江创投共同领投，产业方湖南灵犀资本跟投；Pre-A+轮由清智资本领投，洛可可创新设计集团等产业方跟投。向阳资本担任财务顾问。 风暴智能成立于2024年，是一家AI原生的智能理疗科技企业，自主研发人体感知、个性化决策与柔顺控制技术，旨在将传统依赖人工经验的身体护理服务转化为可标准化、规模化交付的智能服务。 创始人李晓辉博士毕业于新南威尔士大学系统与控制方向，曾在鹏城实验室从事具身智能研究；CTO莫继学博…",
-      "url": "https://36kr.com/p/4134121137939972?f=rss",
-      "publishedAt": "2026-12-30 10:47:13  +0800",
-      "image": "https://img.36krcdn.com/hsossms/20261230/v2_ffcff893dd55455ea605b51a81a3af1d@5920579_oswg41640oswg1080oswg608_img_000?x-oss-process=image/format,jpg/interlace,1"
-    },
-    {
-      "sourceId": "kr",
-      "source": "36氪",
-      "language": "zh",
-      "category": "technology",
-      "title": "前美团高管创业做“机器人原生新一代平台”，拿下千方、鼎晖、九合等超亿元融资｜硬氪首发",
-      "summary": "作者｜黄楠 编辑｜袁斯来 硬氪获悉，机器人原生新一代平台「原子跳动」近日完成Pre-A轮融资，本轮融资实现超募，距离天使轮交割仅过去六个月，公司累计融资规模突破亿元，投资方包括千方科技（002373.SZ）、鼎晖VGC、九合创投、南山战新投等。义柏资本担任财务顾问。 本轮资金，将重点投向机器人原生履约与调度系统的持续建设、加快技术迭代与平台构建，市场落地以及团队扩充，持续推进Robovan无人货运车队规模化落地。 原子跳动成立于2026年，创始成员来自美团等头部科技大厂，公司定位机器人技术原生的新一代平台，以面向物理AI的机器人履约系统与调度系统技术为核心，瞄准同城货运场景，搭建开放的“机器人生产力公有云”。 平台上线数月来，原子跳…",
-      "url": "https://36kr.com/p/4124254097051912?f=rss",
-      "publishedAt": "2026-12-30 09:55:22  +0800",
-      "image": "https://img.36krcdn.com/hsossms/20261229/v2_27e1f8d834d14d7ebeb86c2464f9f167@6022551_oswg1661304oswg1817oswg866_img_jpg?x-oss-process=image/quality,q_90/format,jpg/interlace,1"
-    },
-    {
-      "sourceId": "kr",
-      "source": "36氪",
-      "language": "zh",
-      "category": "technology",
-      "title": "京广高铁、京广铁路新增火车票预约购票服务",
-      "summary": "今天，记者从中国国家铁路集团有限公司客运中心获悉，自2027年1月1日起，铁路部门将在京广高铁、京广铁路的300多趟列车新增火车票预约购票服务，继续提供火车票预售、退票、改签服务。（央视新闻）",
-      "url": "https://36kr.com/newsflashes/4135779664160513?f=rss",
-      "publishedAt": "2026-12-31 14:52:38  +0800",
+      "title": "工信部：前11个月我国软件业务收入147497亿元，同比增长8.4%",
+      "summary": "36氪获悉，据工信部，前11个月，我国软件业务收入147497亿元，同比增长8.4%。软件业利润总额15906亿元，同比增长0.3%。软件业务出口650.7亿美元，同比增长11.6%。",
+      "url": "https://36kr.com/newsflashes/4135915541178112?f=rss",
+      "publishedAt": "2026-12-31 17:10:51  +0800",
       "image": ""
     },
     {
@@ -1618,10 +1618,10 @@
       "source": "36氪",
       "language": "zh",
       "category": "technology",
-      "title": "众泰汽车：争取各方支持应对股价异动危机",
-      "summary": "36氪获悉，众泰汽车发布《致全体员工的一封信》称，近日，公司股价出现了较大幅度的下跌。本次股价短期波动主要受短期市场情绪影响，并不等同于公司的经营现状。相信每位同事都能看到当前公司各项业务的进展，整车复产、海外业务推进及零部件生产等各项工作，正在按计划稳步向前推进。我们已经顺利完成左舵、右舵样车试制，多台样车投入各类试验验证，其中两台样车发往德国开展测试；欧盟等海外市场法规认证工作有序推进，海外订单对接持续落地，与印度等市场伙伴推进KD散件组装工厂合作，出海战略正在一步步落地。面对本次股价异动带来的危机，公司管理层没有观望等待。我们和主要股东、政府相关部门以及各类机构已经快速行动，共同研究应对方案。并通过主流媒体传递公司真实经营信息…",
-      "url": "https://36kr.com/newsflashes/4135773638878980?f=rss",
-      "publishedAt": "2026-12-31 14:46:30  +0800",
+      "title": "深圳：支持装修住房提取住房公积金，每套住房每次申请提取的可提取额均不超过25万元",
+      "summary": "36氪获悉，深圳市住房公积金管理委员会发布关于支持装修住房提取住房公积金等有关事项的通知。职工及家庭成员可以申请提取住房公积金用于装修其在本市范围内拥有的住房。申请提取时应当同时满足以下条件：1.取得不动产权属证书或者购房合同网签备案满六个月；2.住房装修完工注销之日起三年内（装修完工注销在2026年9月20日之后）。职工及家庭成员拥有多套住房的，仅能就其中一套住房申请同时提取一次；再次申请提取的，两次提取的时间应当间隔满十年。职工及家庭成员凭具备建筑装修装饰工程专业承包资质的企业开具的房屋装修装饰增值税发票申请提取的，可提取额不超过发票金额；无法提供前述发票的，可以按照装修住房实际支出申请提取，可提取额不超过住房建筑面积×1800…",
+      "url": "https://36kr.com/newsflashes/4135914958415367?f=rss",
+      "publishedAt": "2026-12-31 17:10:15  +0800",
       "image": ""
     },
     {
@@ -1629,10 +1629,10 @@
       "source": "36氪",
       "language": "zh",
       "category": "technology",
-      "title": "华发集团、格力集团等6家珠海国企与多家银行签署《战略合作框架协议》",
-      "summary": "12月31日上午，“政银协同稳预期 金融赋能促发展——金融支持珠海高质量发展”战略合作签约仪式在广州举行。在广东省委金融办、人民银行广东省分行、广东金融监管局、广东证监局指导支持下，工商银行、农业银行、中国银行、建设银行、交通银行以及政策性银行等金融机构组团与珠海市人民政府签署《金融赋能珠海市行动方案》，珠海科技产业集团、华发集团、格力集团、交控集团等6家珠海国企与相关银行签署《战略合作框架协议》。（21世纪经济报道）",
-      "url": "https://36kr.com/newsflashes/4135767822608129?f=rss",
-      "publishedAt": "2026-12-31 14:40:35  +0800",
+      "title": "工信���加强智能穿戴设备进网管理工作",
+      "summary": "36氪获悉，工信部发布关于加强智能穿戴设备进网管理工作的通知。明确设备进网要求。接入公用电信网，具备智能交互、数据采集和信息处理能力的智能穿戴设备，应依法取得电信设备进网许可。在电信设备目录“数据终端”下设“智能眼镜”“智能手表/手环”等类别。智能穿戴设备应当符合国家标准、通信行业标准、工业和信息化部规定的团体标准及相关要求。",
+      "url": "https://36kr.com/newsflashes/4135912291215109?f=rss",
+      "publishedAt": "2026-12-31 17:07:32  +0800",
       "image": ""
     },
     {
@@ -1640,10 +1640,10 @@
       "source": "36氪",
       "language": "zh",
       "category": "technology",
-      "title": "OpenAl高管：不排除未来自建半导体制造工厂",
-      "summary": "OpenAl硬件部门副总裁Richard Ho在接受采访时表示，未来不排除OpenAI自建晶圆厂的可能性。Richard Ho认为，以往数据中心设计需要足够的专业性，许多学科都非常复杂，现在有了人工智能，这些“孤岛”正在消失。（新浪财经）",
-      "url": "https://36kr.com/newsflashes/4135756964865793?f=rss",
-      "publishedAt": "2026-12-31 14:29:32  +0800",
+      "title": "开普云：全资子公司签订4.18亿元高性能算力一体机销售合同",
+      "summary": "36氪获悉，开普云公告，全资子公司北京开普云信息科技有限公司（简称“乙方”）近日与某央企运营商（简称“甲方”）签订两份《高性能算力一体机采购协议》，合同约定甲方向乙方采购算力服务器和智能推理上下文缓存管理系统软件（简称“高性能算力一体机”），合计合同总价为4.18亿元。",
+      "url": "https://36kr.com/newsflashes/4135909621016066?f=rss",
+      "publishedAt": "2026-12-31 17:04:49  +0800",
       "image": ""
     },
     {
@@ -1651,10 +1651,10 @@
       "source": "36氪",
       "language": "zh",
       "category": "technology",
-      "title": "英伟达拟向三星电机投资67.45亿美元，扩大基板产能",
-      "summary": "据韩国经济日报报道，英伟达计划于明年投资扩大三星电机位于世宗市和釜山市的基板生产产能。英伟达计划向世宗工厂投资约7万亿韩元，向釜山工厂投资约2万亿韩元，合计约9万亿韩元（约合67.45亿美元），双方预计将于明年1月签署协议。距离双方去年11月达成共同投资建设基板工厂的协议仅过去两个月，相关投资规模及具体范围便已浮出水面。据报道，三星电机计划最早于今年第一季度启动新工厂建设，目标是在2029年投入运营。（新浪财经）",
-      "url": "https://36kr.com/newsflashes/4135751855859206?f=rss",
-      "publishedAt": "2026-12-31 14:24:20  +0800",
+      "title": "中国外汇交易中心：进一步降低银行间外汇市场收费标准",
+      "summary": "36氪获悉，中国外汇交易中心发布2027年度银行间外汇市场收费方案。为进一步贯彻国家减税降费政策精神，降低市场机构成本，经中国人民银行批准，中国外汇交易中心进一步降低银行间外汇市场收费标准。",
+      "url": "https://36kr.com/newsflashes/4135899914413573?f=rss",
+      "publishedAt": "2026-12-31 16:54:57  +0800",
       "image": ""
     },
     {
@@ -1662,10 +1662,10 @@
       "source": "36氪",
       "language": "zh",
       "category": "technology",
-      "title": "印尼央行优先保障印尼盾汇率稳定，出台激励措施吸引资金流入",
-      "summary": "印尼央行行长德斯特里·达马扬蒂在一份声明中表示，为在年底前提振本国经济，印尼央行将优先保障印尼盾汇率稳定，同时保留激励政策，引导资本流入实体经济与金融市场。该央行将持续优化政策组合，兼顾稳增长与保稳定。全球不确定性仍是主要风险，尤其是2026年末地缘局势持续紧张。宏观审慎政策将重点支持中小微企业等重点领域融资。印尼央行将协同金融服务管理局以及国家网络与加密局，强化支付系统抵御网络攻击的能力。政府、实体企业以及财政、货币、金融监���部门需加强协同，加快推进达南塔拉集团战略项目投资。（新浪财经）",
-      "url": "https://36kr.com/newsflashes/4135749250967040?f=rss",
-      "publishedAt": "2026-12-31 14:21:41  +0800",
+      "title": "OPPO将于2027年1月1日对部分机型降价",
+      "summary": "12月31日，从OPPO方面获悉，2027年1月1日起，OPPO将推出新年购机优惠活动，覆盖Find X10系列、Reno17系列等部分机型，最高降价600元。（证券时报）",
+      "url": "https://36kr.com/newsflashes/4135894924535556?f=rss",
+      "publishedAt": "2026-12-31 16:49:52  +0800",
       "image": ""
     },
     {
@@ -1673,10 +1673,10 @@
       "source": "36氪",
       "language": "zh",
       "category": "technology",
-      "title": "马斯克证实：SpaceX已投入使用超过120万颗英伟达GPU",
-      "summary": "一份研究显示，SpaceX旗下Colossus 2项目算力规模在全球102个AI数据中心排名第一，其算力比第二名的星际之门高出近45%。马斯克随后回复道，SpaceX现在拥有超过120万块英伟达Blackwell芯片，其中100万块是GB300。（财联社）",
-      "url": "https://36kr.com/newsflashes/4135744566683139?f=rss",
-      "publishedAt": "2026-12-31 14:16:55  +0800",
+      "title": "胜蓝股份：中标某机柜高速背板连接器及线缆组件项目",
+      "summary": "36氪获悉，胜蓝股份公告，近日，公司收到某客户发来的《中标通知书》及《合作备忘录》，确定公司为某机柜高速背板连接器及线缆组件项目的中标单位，公司在此项目预计份额对应的执行金额约22.7亿元（含税）。",
+      "url": "https://36kr.com/newsflashes/4135890936653574?f=rss",
+      "publishedAt": "2026-12-31 16:45:49  +0800",
       "image": ""
     },
     {
@@ -1684,10 +1684,10 @@
       "source": "36氪",
       "language": "zh",
       "category": "technology",
-      "title": "三星计划验证High-NA EUV技术，瞄准2028年DRAM量产",
-      "summary": "据韩媒消息，三星电子正在推进一项战略，计划率先在DRAM生产中引入高数值孔径（High-NA）极紫外（EUV）光刻设备——该设备代表了当前半导体行业的最尖端技术，此举旨在减少日益复杂的工艺步骤。预计明年将作为该工艺的验证期，为随后一年的全面量产做准备。据业内人士31日透露，三星电子计划在2028年成为业内首家使用High-NA EUV设备量产DRAM的企业。为此，预计明年的关键任务除了验证设备本身的性能外，还将重点验证生产良率和产能。（新浪财经）",
-      "url": "https://36kr.com/newsflashes/4135740706203140?f=rss",
-      "publishedAt": "2026-12-31 14:13:00  +0800",
+      "title": "昊志机电：拟1.35亿元—2亿元回购公司股份",
+      "summary": "36氪获悉，昊志机电公告，拟1.35亿元—2亿元回购公司股份，用于维护公司价值及股东权益，本次回购股份价格不超过85元/股。",
+      "url": "https://36kr.com/newsflashes/4135884609070592?f=rss",
+      "publishedAt": "2026-12-31 16:39:23  +0800",
       "image": ""
     },
     {
@@ -1695,10 +1695,10 @@
       "source": "36氪",
       "language": "zh",
       "category": "technology",
-      "title": "飞书CEO谢欣转岗，将继续兼任飞书首席顾问",
-      "summary": "飞书CEO谢欣将在字节跳动内部转岗至宏观政策研究团队，关注AI相关议题。同时，谢欣还将继续兼任飞书首席顾问，服务飞书产品及客户。（界面）",
-      "url": "https://36kr.com/newsflashes/4135735686506242?f=rss",
-      "publishedAt": "2026-12-31 14:07:53  +0800",
+      "title": "日产汽车考虑通过发行股票融资，未来一年面临超30亿美元债务到期压力",
+      "summary": "12月31日，据报道，日产汽车正考虑通过发行股票筹集资金，以应对未来一年超过30亿美元债券到期的偿债压力。日产本月在一份文件中表示，鉴于银行对公司融资关系趋于谨慎，债务融资难度上升，股权融资可能是更优选择。日产称，目前不存在迫切的融资问题，仍在评估多种融资方案。公司股价今年已下跌30%。（界面）",
+      "url": "https://36kr.com/newsflashes/4135880556439046?f=rss",
+      "publishedAt": "2026-12-31 16:35:15  +0800",
       "image": ""
     },
     {
@@ -1706,10 +1706,10 @@
       "source": "36氪",
       "language": "zh",
       "category": "technology",
-      "title": "A股三大指数午后持续拉升，沪指重新站上3600点",
-      "summary": "36氪获悉，A股三大指数午后持续拉升，沪指重新站上3600点，现涨0.57%，深证成指涨1.21%，创业板指涨0.77%。",
-      "url": "https://36kr.com/newsflashes/4135725045245442?f=rss",
-      "publishedAt": "2026-12-31 13:57:04  +0800",
+      "title": "2026年基金发行量达1980只，发行份额超1.13万亿份",
+      "summary": "2026年基金发行火热。公募排排网数据显示，按认购起始日统计，截至2026年12月31日，全年共计有1980只新基开启认购，发行份额11327.08亿份，其中发行数量较2025年增长27.50%。（证券时报）",
+      "url": "https://36kr.com/newsflashes/4135878586607369?f=rss",
+      "publishedAt": "2026-12-31 16:33:15  +0800",
       "image": ""
     },
     {
@@ -1717,10 +1717,10 @@
       "source": "36氪",
       "language": "zh",
       "category": "technology",
-      "title": "杭州市医药健康产业集团登记成立，注册资本30亿",
-      "summary": "36氪获悉，天眼查App显示，近日，杭州市医药健康产业集团有限公司成立，法定代表人为何怡洁，注册资本30亿人民币，经营范围包括医学研究和试验发展、互联网销售、第一类医疗器械生产等，由杭州市国有资本投资运营有限公司全资持股。",
-      "url": "https://36kr.com/newsflashes/4135713130915334?f=rss",
-      "publishedAt": "2026-12-31 13:44:57  +0800",
+      "title": "同和药业：取得金融机构股票回购专项贷款承诺函",
+      "summary": "36氪获悉，同和药业公告，近日，公司收到中国建设银行股份有限公司奉新支行出具的《贷款承诺函》，承诺为公司提供4500万元贷款专项用于股份回购，贷款期限3年。",
+      "url": "https://36kr.com/newsflashes/4135877643970051?f=rss",
+      "publishedAt": "2026-12-31 16:32:18  +0800",
       "image": ""
     },
     {
@@ -1728,10 +1728,10 @@
       "source": "36氪",
       "language": "zh",
       "category": "technology",
-      "title": "机构估计2026年被盗加密货币总值超100亿美元",
-      "summary": "2026年，随着网络攻击激增，加密货币领域的黑客事件造成了创纪录的损失，金额较前一年增长了两倍多；不过，单起事件的平均损失额则出现了大幅下降。去中心化金融（DeFi）分析与数据聚合平台DefiLlama的数据显示，2026年的损失总额为90.6亿美元，而前一年为27.2亿美元；与此同时，区块链分析公司Chainalysis估计，从1月到12月初，被盗的加密货币总值超过100亿美元，高于2025年全年的43.4亿美元。（新浪财经）",
-      "url": "https://36kr.com/newsflashes/4135703209256710?f=rss",
-      "publishedAt": "2026-12-31 13:34:51  +0800",
+      "title": "国内首款“筷子夹”火箭通过关键结构考验，跃迁一号向2027年首飞迈进",
+      "summary": "近日，大航跃迁首飞箭跃迁一号一级箱间段与短壳联合静力试验圆满成功。 此次试验针对直径4.2米的一级箱间段与短壳开展大载荷工况下的结构强度联合验证，各测点应变、位移数据与仿真预示结果高度一致，验证了组合结构设计方案的合理性及整体承载能力，为跃迁一号2027年首飞及后续“筷子夹”可重复使用技术验证奠定了坚实基础。",
+      "url": "https://36kr.com/newsflashes/4135872438461955?f=rss",
+      "publishedAt": "2026-12-31 16:27:00  +0800",
       "image": ""
     },
     {
@@ -1739,21 +1739,10 @@
       "source": "36氪",
       "language": "zh",
       "category": "technology",
-      "title": "交易商协会细化承销定价自律规则，一二级倒挂设5BP上限",
-      "summary": "近日，中国银行间市场交易商协会组织召开银行间市场乱象整治暨促进债券市场高质量发展座谈会。据了解会议主要内容，包括债务融资工具发行前确定相关参照估值，一二级倒挂不超过5个基点（BP），单只债券自营、理财投资各自不超过10%等。另外，关于债务融资工具承销发行定价自律承诺有关事项的问答文件对上述内容进行了细化解释。同时问答文件还明确，对于担任当期发行债务融资工具的主承销商，其银行自营、券商自营及银行理财投资本期债务融资工具，按照各自不超过10%的自律承诺执行。（中证报）",
-      "url": "https://36kr.com/newsflashes/4135687317071616?f=rss",
-      "publishedAt": "2026-12-31 13:18:41  +0800",
-      "image": ""
-    },
-    {
-      "sourceId": "kr",
-      "source": "36氪",
-      "language": "zh",
-      "category": "technology",
-      "title": "印度拟出台本土电池储能设备相关规定，将允许使用进口电芯",
-      "summary": "根据印度政府的一份指导方针草案，印度计划在一项规模为1450亿卢比（约合15.5亿美元）的储能计划中，要求储能集装箱及关键电气设备主要在印度本土制造；但同时允许进口电芯。这份日期为12月11日的草案还要求开发商使用印度自主研发的软件，来监测电池安全并控制所储电能向电网的输送。（新浪财经）",
-      "url": "https://36kr.com/newsflashes/4135683496732162?f=rss",
-      "publishedAt": "2026-12-31 13:14:48  +0800",
+      "title": "工信部发布关于防范攻击篡改银企直联支付指令实施资金盗转的风险提示",
+      "summary": "近日，工业和信息化部网络安全威胁和漏洞信息共享平台（NVDB）监测发现，有攻击者借助人工智能等攻击工具，利用暴露在公共互联网的办公系统、财务系统、银企直联系统及基础软件等高危漏洞，以及相关系统API接口无认证或弱鉴权等缺陷实施网络攻击，伪造付款指令并通过银企直联通道盗转企业和机构账户资金，危害严重。建议相关单位及时排查并采取防范措施。一是全面排查修复办公系统、财务系统、银企直联系统，以及Windows操作系统等基础软件安全漏洞，并关注相关厂商安全公告，及时更新产品版本。二是全面排查银企直联相关系统API接口鉴权和认证机制，确保使用强口令并定期轮换。同时，可采取增加API接口限流、非工作时段停用等安全策略。三是全面收敛互联网暴露面，非…",
+      "url": "https://36kr.com/newsflashes/4135870062355974?f=rss",
+      "publishedAt": "2026-12-31 16:24:35  +0800",
       "image": ""
     }
   ]
