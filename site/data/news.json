@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T16:44:45Z",
+  "updatedAt": "2026-12-31T16:58:26Z",
   "sources": [
     {
       "id": "kr",
@@ -8,7 +8,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T16:44:45Z"
+      "lastSuccess": "2026-12-31T16:58:26Z"
     },
     {
       "id": "xiaozhong",
@@ -16,7 +16,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T16:44:45Z"
+      "lastSuccess": "2026-12-31T16:58:26Z"
     },
     {
       "id": "ryf",
@@ -24,7 +24,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T16:44:45Z"
+      "lastSuccess": "2026-12-31T16:58:26Z"
     },
     {
       "id": "ssp",
@@ -32,7 +32,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T16:44:45Z"
+      "lastSuccess": "2026-12-31T16:58:26Z"
     },
     {
       "id": "one",
@@ -40,7 +40,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T16:44:45Z"
+      "lastSuccess": "2026-12-31T16:58:26Z"
     },
     {
       "id": "nytimes",
@@ -48,7 +48,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T16:44:45Z"
+      "lastSuccess": "2026-12-31T16:58:26Z"
     },
     {
       "id": "zhihu",
@@ -56,7 +56,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T16:44:45Z"
+      "lastSuccess": "2026-12-31T16:58:26Z"
     },
     {
       "id": "xueqiu",
@@ -64,7 +64,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2026-12-31T16:44:45Z"
+      "lastSuccess": "2026-12-31T16:58:26Z"
     },
     {
       "id": "bloomberg",
@@ -72,7 +72,7 @@
       "category": "business",
       "language": "en",
       "status": "ok",
-      "lastSuccess": "2026-12-31T16:44:45Z"
+      "lastSuccess": "2026-12-31T16:58:26Z"
     },
     {
       "id": "ft",
@@ -80,10 +80,21 @@
       "category": "business",
       "language": "en",
       "status": "ok",
-      "lastSuccess": "2026-12-31T16:44:45Z"
+      "lastSuccess": "2026-12-31T16:58:26Z"
     }
   ],
   "articles": [
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "朋友们，新年好",
+      "summary": "2027年了，老柏给朋友们拜年了！这两天翻了一下自己以前在雪球上写的东西，发现2020年老柏居然写了168篇长文。也不知道那时候哪来那么多时间，看年报、做表格、写文章，还要和朋友们吹牛、抬杠、发红包。有些文章今天再看，觉得自己当时还是下了些功夫的。还有一些嘛，实在有...",
+      "url": "https://xueqiu.com/9148433633/423071593",
+      "publishedAt": "2026-12-31T16:17:44Z",
+      "image": ""
+    },
     {
       "sourceId": "bloomberg",
       "source": "彭博社",
@@ -162,6 +173,17 @@
       "image": "https://images.wsj.net/im-60804588?size=1.501&width=1280"
     },
     {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "今年的收益表现平平，大约3%左右，作为自己记录。简单说两句。今年开始只涨两天。然后就一路跌到6月底。上半年收益大概在负22%。7月份开始就反转。直到年底收益转正…",
+      "summary": "今年的收益表现平平，大约3%左右，作为自己记录。简单说两句。今年开始只涨两天。然后就一路跌到6月底。上半年收益大概在负22%。7月份开始就反转。直到年底收益转正。这种先跌后涨给人感觉总体还是不错的。由于上半年一路跌。这让我有机会在上半年加仓了4000多万。闪电下来，你必须在场。（见上半...",
+      "url": "https://xueqiu.com/2970647622/423066823",
+      "publishedAt": "2026-12-31T15:10:47Z",
+      "image": ""
+    },
+    {
       "sourceId": "bloomberg",
       "source": "彭博社",
       "language": "en",
@@ -206,39 +228,6 @@
       "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iHtoQZu.wz6g/v0/600x-1.jpg"
     },
     {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "2027自己目标就是30%+，不会太多。上证区间：3150-3850/3900创业板：1888-2950/3050。我不怕预测有误，先写上神棍预测。整体趋势应该…",
-      "summary": "2027自己目标就是30%+，不会太多。上证区间：3150-3850/3900 创业板 ：1888-2950/3050。我不怕预测有误，先写上神棍预测。整体趋势应该是先反弹1-2个月。到达后下杀。中间可能有几次小波段机会300-500点（创业板）。所以整体思路是做完科技反弹后不会再做科技股。",
-      "url": "https://xueqiu.com/8213944529/423064660",
-      "publishedAt": "2026-12-31T14:46:21Z",
-      "image": ""
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "北交和沪深市值打新最关键的差异单位市值额度不同沪深是 5000 元市值对应 500 股；北交所征求意见稿是 2500 元市值对应 500 股。也就是说，同样 1…",
-      "summary": "北交和沪深市值打新最关键的差异单位市值额度不同沪深是 5000 元市值对应 500 股；北交所征求意见稿是 2500 元市值对应 500 股。也就是说，同样 1 万元市值，沪深通常可获得 2 个申购单位，北交所拟获得 4 个单位。申购上限更宽沪深网上申购上限通常按网上初始发行量的千分之...",
-      "url": "https://xueqiu.com/6778788563/423063284",
-      "publishedAt": "2026-12-31T14:35:15Z",
-      "image": ""
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "一转眼就到了一年的最后一天，时间如白驹过隙，去年同期还在工业富联挨打的日子仍历历在目。今年市场从初春的平淡如水到六月的盛夏狂欢，再至接近半年持续不断的大跌，高波…",
-      "summary": "一转眼就到了一年的最后一天，时间如白驹过隙，去年同期还在 工业富联 挨打的日子仍历历在目。今年市场从初春的平淡如水到六月的盛夏狂欢，再至接近半年持续不断的大跌，高波让每一位参与者都记忆深刻。之前有写过很多反思的帖子，痛苦是反思的温床，同样也是我们成为更好自己的源动力。蓬勃...",
-      "url": "https://xueqiu.com/1623974213/423061842",
-      "publishedAt": "2026-12-31T14:27:51Z",
-      "image": "https://xqimg.imedao.com/1a2cc7eb008163b63fecfefe.jpg!thumb.jpg"
-    },
-    {
       "sourceId": "bloomberg",
       "source": "彭博社",
       "language": "en",
@@ -265,11 +254,11 @@
       "source": "雪球热门",
       "language": "zh",
       "category": "business",
-      "title": "告别2026",
-      "summary": "今天的大阳没有出现，但中阳也算不错，财神应该听到了千万人的心声，略微发力给大家元旦一个好心情。 2026过去了，可能大部分人坐了一次过山车，希望没摔的太惨，我看到一些统计，最终77％的人是亏损的，甚至于亏损70％还能跑赢5％的人，可见战况之惨烈。对我来说，剧本和大部分人不一样，上...",
-      "url": "https://xueqiu.com/7953326500/423061091",
-      "publishedAt": "2026-12-31T14:16:56Z",
-      "image": "https://xqimg.imedao.com/1a2cc6c4ab9163253fd76d05.jpeg"
+      "title": "2026年小结",
+      "summary": "26年热闹异常，上天入地，最终收盘收益-12.5%。纸面富贵，终成南柯一梦，太多东西可以总结，教训满箩筐。去年末的持仓结构相对分散合理，今年由于上半年轰轰烈烈的AI行情，使得重心逐渐向AI相关产业链靠近，最高时相关持仓接近90%,埋下了滑铁卢的炸弹。年末经过适当的调整以及去杠杆，把Ai持...",
+      "url": "https://xueqiu.com/3577914518/423061264",
+      "publishedAt": "2026-12-31T14:19:59Z",
+      "image": "https://xqimg.imedao.com/1a2cc53c0cb157103fef1d45.png"
     },
     {
       "sourceId": "bloomberg",
@@ -294,6 +283,17 @@
       "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iGz4RN0Pa22A/v1/360x-1.webp"
     },
     {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "2026年投资总结",
+      "summary": "2025年投资总结：网页链接2026年第一季度投资总结：网页链接2026年第二季度投资总结：网页链接2026年第三季度投资总结：网页链接<...",
+      "url": "https://xueqiu.com/5231009643/423059941",
+      "publishedAt": "2026-12-31T14:02:14Z",
+      "image": "https://xqimg.imedao.com/1a2cc612326162c53fe9c803.png"
+    },
+    {
       "sourceId": "bloomberg",
       "source": "彭博社",
       "language": "en",
@@ -303,6 +303,28 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-31/xcel-strikes-20-year-deal-to-power-data-center-for-hyperscaler",
       "publishedAt": "2026-12-31T13:49:48Z",
       "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i2tAIVBB_DcM/v1/360x-1.webp"
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "今年3月的鸡蛋，我买了Mysteel的数据研究后得出结论：那种产能数据基本不可能有大行情，结果：来了大行情。导致我对这些产能数据产生了质疑，被反内卷口号入坑生猪…",
+      "summary": "今年3月的鸡蛋，我买了Mysteel的数据研究后得出结论：那种产能数据基本不可能有大行情，结果：来了大行情。导致我对这些产能数据产生了质疑，被反内卷口号入坑生猪后，搞生猪时不再去研究产能数据。中招后，前段时间再买了Mysteel账号研究了前面的生猪产能数据吓出一身冷汗：还好前面一年多一直移...",
+      "url": "https://xueqiu.com/9135070491/423058461",
+      "publishedAt": "2026-12-31T13:42:31Z",
+      "image": ""
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "2026年终投资总结",
+      "summary": "#2026滚雪球之旅# $贵州茅台(SH600519)$ $招商银行(SH600036)$ $永新股份(SZ002014)$ 真快呀，2026又过去了。还是老规矩，先上图。账户一∶账户二∶收益很一般，这几年收益率明显低于疫情之前的几年，看来水平还是不够优秀。这两年操作很少，25年应该是全...",
+      "url": "https://xueqiu.com/3990973061/423057808",
+      "publishedAt": "2026-12-31T13:34:35Z",
+      "image": "https://xqimg.imedao.com/1a2cb2915961411f3fd8d8ca.jpeg"
     },
     {
       "sourceId": "bloomberg",
@@ -316,6 +338,17 @@
       "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iWw_3GY5MhaI/v0/360x-1.webp"
     },
     {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "美联储这帮人，跨年夜都不让人过年。10年期收益率5.134%，今天涨5.8个基点，上个月涨19.4个基点，年终收5.1%以上，2000年以来第一次。钱变贵了，借…",
+      "summary": "美联储这帮人，跨年夜都不让人过年。10年期收益率5.134%，今天涨5.8个基点，上个月涨19.4个基点，年终收5.1%以上，2000年以来第一次。钱变贵了，借钱的难受，股市多头被按在地上摩擦，鹰派带着鞭子跨年。主席沃什5月22日上任，懂王选他指望降息。结果他加息两次，12月9日加到4.00%到4.25%，20...",
+      "url": "https://xueqiu.com/7167282542/423057531",
+      "publishedAt": "2026-12-31T13:30:44Z",
+      "image": "https://xqimg.imedao.com/1a2cc4a5aa1152293fc1db64.jpg!thumb.jpg"
+    },
+    {
       "sourceId": "bloomberg",
       "source": "彭博社",
       "language": "en",
@@ -325,6 +358,17 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-31/mexico-la-carrera-para-evitar-la-lista-gris-de-lavado-de-dinero",
       "publishedAt": "2026-12-31T13:26:39Z",
       "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/imfLI.ekxRaM/v1/360x-1.webp"
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "我只能说我已经进入实质性谈价阶段了，双方就差两万的预期，随时可能落地。我的意思是，阿毛都出手了，你们本来就想买房的也可以考虑了，猛猛杀价，猛猛抄底!当然买房投资…",
+      "summary": "我只能说我已经进入实质性谈价阶段了，双方就差两万的预期，随时可能落地。我的意思是，阿毛都出手了，你们本来就想买房的也可以考虑了，猛猛杀价，猛猛抄底!当然买房投资就大可不必，脑子不好才干这种事。就算他房租回报率有2.5%，我买一篮子红利+打新都能做到6%回报。房价股价涨跌都另...",
+      "url": "https://xueqiu.com/6794427318/423056461",
+      "publishedAt": "2026-12-31T13:17:55Z",
+      "image": ""
     },
     {
       "sourceId": "bloomberg",
@@ -347,17 +391,6 @@
       "url": "https://www.wsj.com/lifestyle/relationships/our-relationship-columnist-on-the-best-reader-advice-for-healing-family-rifts-39d44ac0",
       "publishedAt": "2026-12-31T13:08:00Z",
       "image": "https://images.wsj.net/im-59785249?size=1.501&width=1280"
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "2026-12-31 周四 -3639今年的收益率将近24个点，cos了一下老巴。这一年资产增长了34w，其中浮盈8w，大超26年计划。心仪的川投能源加仓到92…",
-      "summary": "2026-12-31 周四 -3639今年的收益率将近24个点，cos了一下老巴。这一年资产增长了34w，其中浮盈8w，大超26年计划。心仪的 川投能源 加仓到9200股，当然给的回报也是不负期望。现在心仪的股票都好贵哦，下一年看看持仓中有没有像6月份一样的低估买入的机会吧，一堆子弹根本不慌。<...",
-      "url": "https://xueqiu.com/8015538045/423055160",
-      "publishedAt": "2026-12-31T13:01:06Z",
-      "image": "https://xqimg.imedao.com/1a2cc1811e9150623fe41983.jpg!thumb.jpg"
     },
     {
       "sourceId": "bloomberg",
@@ -485,10 +518,10 @@
       "source": "雪球热门",
       "language": "zh",
       "category": "business",
-      "title": "2026经验折旧，2027理解变化",
-      "summary": "2026年最后一天了，聊聊今年的市场，以及自己这一年来的一些投资感悟。霍华德·马克斯曾经在一篇投资备忘录中，分享过一段他和儿子安德鲁的对话。当时他正在撰写《周期》这本书，回顾自己过去几十年的投资经历，颇为满意地对儿子说，我觉得自己过去对市场的几次判断，基本上都是正确的。...",
-      "url": "https://xueqiu.com/3091661735/423044500",
-      "publishedAt": "2026-12-31T11:28:46Z",
+      "title": "#鲨鱼投资者# 2026年的最后一个交易日，回了点血。今年来账户-11.93万，-9.18%。沪深300指数今日+0.89%，今年来涨幅-13.91%。$沪深3…",
+      "summary": "#鲨鱼投资者# 2026年的最后一个交易日，回了点血。今年来账户-11.93万，-9.18%。 沪深300 指数今日+0.89%，今年来涨幅-13.91%。$沪深300(SH000300)$ 今年是魔幻的一年，经历了市场的大风大浪，只能安慰自己：亏得不多，账户跑赢了 沪深300 指数将近5个点，还在牌桌上。刷了下...",
+      "url": "https://xueqiu.com/1910558321/423038985",
+      "publishedAt": "2026-12-31T10:36:47Z",
       "image": ""
     },
     {
@@ -540,10 +573,10 @@
       "source": "雪球热门",
       "language": "zh",
       "category": "business",
-      "title": "$盐湖股份(SZ000792)$ 这两天不想上雪球了，大家都在晒今年的收益，有赚30%的、有赚50%的、还有赚200%的......看了难受。俺主账户今年亏20…",
-      "summary": "$盐湖股份(SZ000792)$ 这两天不想上雪球了，大家都在晒今年的收益，有赚30%的、有赚50%的、还有赚200%的......看了难受。俺主账户今年亏20.5%，副账户赚4%。好在主账户前年赚104%，去年赚34%，三年一轮牛熊里，盈利一倍余，保住了些许颜面。2023年第二次开通信用账户，今年11月注销了信用账户，三...",
-      "url": "https://xueqiu.com/4369719953/423034836",
-      "publishedAt": "2026-12-31T09:57:59Z",
+      "title": "看到一大堆总结的，感觉没啥可说的。对片仔癀长期，还是很有信心，没啥变化。但是对银行和金融机构，感到担忧，这种担忧还在越来越强。内心在告诉我，赶紧撤退，越来越迫切…",
+      "summary": "看到一大堆总结的，感觉没啥可说的。对 片仔癀 长期，还是很有信心，没啥变化。但是对银行和金融机构，感到担忧，这种担忧还在越来越强。内心在告诉我，赶紧撤退，越来越迫切了。如果片仔癀没有合适的机会，那就买黄金etf吧。～～～～看到很多人说，抽流动性的时候...",
+      "url": "https://xueqiu.com/7024454928/423036399",
+      "publishedAt": "2026-12-31T10:10:01Z",
       "image": ""
     },
     {
@@ -556,6 +589,17 @@
       "url": "https://www.wsj.com/world/asia/north-korean-accused-of-scamming-americans-is-arrested-418f2384",
       "publishedAt": "2026-12-31T09:29:00Z",
       "image": "https://images.wsj.net/im-75536967?size=1.501&width=1280"
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "2026年总结：今年是我全职投资第十三年了，上证指数跌幅为9.02％，我的市值亏损是15.4%。落后6个点，上涨时一般比指数多，下跌同样也比上证指数多，因为大盘…",
+      "summary": "2026年总结：今年是我全职投资第十三年了， 上证指数 跌幅为9.02％，我的市值亏损是15.4%。落后6个点，上涨时一般比指数多，下跌同样也比上证指数多，因为大盘权重的问题，所以我的市值波动一般比大盘大。去年平均年化复利为19.58%。今年由于亏损平均年化复利降为16.44％。全职投资第八年时我...",
+      "url": "https://xueqiu.com/8549577003/423031368",
+      "publishedAt": "2026-12-31T09:27:46Z",
+      "image": "https://xqimg.imedao.com/1a2cb70a91e14ac63fdad730.jpeg!thumb.jpg"
     },
     {
       "sourceId": "xiaozhong",
@@ -589,17 +633,6 @@
       "url": "https://www.appinn.com/strata-0-2-47/",
       "publishedAt": "2026-12-31T08:51:00Z",
       "image": "https://www.appinn.com/wp-content/uploads/2026/12/ChatGPT-E59BBEE5838F-2026E5B9B412E69C8831E697A5-16_29_26.jpg"
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "总结一下吧，2026",
-      "summary": "#格雷随记2026# 作为最后一篇随记，2026年稍微捋一捋，十年雪球知己，也算有个交代。2025年大家都兴高采烈，2026年感觉各位球友的总结都有点意兴阑珊。本人也不例外，全年录的-4.5%的收益，严重跑输 标普500 ，19年以来的年化收益也没打赢，所以巴老说，没有能力，还是标普500吧，不寒碜。[捂...",
-      "url": "https://xueqiu.com/5510835117/423023066",
-      "publishedAt": "2026-12-31T08:28:18Z",
-      "image": "https://xqimg.imedao.com/1a2caf86383153433fdc613e.jpg!thumb.jpg"
     },
     {
       "sourceId": "xiaozhong",
@@ -639,33 +672,22 @@
       "source": "雪球热门",
       "language": "zh",
       "category": "business",
-      "title": "$万科A(SZ000002)$ 对于房开来说，这些企业和我们股民一样都是投资人，房开也可能会有误判，可能是过高地依赖了zc、融资；也可能是低估了下跌周期，认为自…",
-      "summary": "$万科A(SZ000002)$ 对于房开来说，这些企业和我们股民一样都是投资人，房开也可能会有误判，可能是过高地依赖了zc、融资；也可能是低估了下跌周期，认为自己能抄到底。这些行为和我们炒股是一样的，有谁资金量很大，却从没头脑发热过、从没有抄底抄在山腰、从没追高、从没因为相信你懂的而误...",
-      "url": "https://xueqiu.com/9804438113/423011116",
-      "publishedAt": "2026-12-31T07:17:14Z",
-      "image": ""
+      "title": "银杏时代2026年投资总结这个冬天有些漫长，早早进入了我个人的垃圾时间，或者摆烂时间，只想尽快逃离2026年，等2027年重开一局。我内心知道，当下的行情，即使…",
+      "summary": "银杏时代2026年投资总结这个冬天有些漫长，早早进入了我个人的垃圾时间，或者摆烂时间，只想尽快逃离2026年，等2027年重开一局。我内心知道，当下的行情，即使重开一局也未必好受，但拥有12个月的期望总好过2个月的阴暗。今年是big牛市，也是big熊市，全程参与了上半年的高歌猛进和...",
+      "url": "https://xueqiu.com/4686466248/423017079",
+      "publishedAt": "2026-12-31T07:47:50Z",
+      "image": "https://xqimg.imedao.com/1a2cb03b5561f3613fe121e0.jpg!thumb.jpg"
     },
     {
       "sourceId": "xueqiu",
       "source": "雪球热门",
       "language": "zh",
       "category": "business",
-      "title": "$中国船舶(SH600150)$ 网页链接{road to 50#} DAY448，完美收官。2026年一路走来确实不容易，大起大落了三四次。今年侥幸靠船舶躲过…",
-      "summary": "$中国船舶(SH600150)$ 网页链接{road to 50#} DAY448，完美收官。2026年一路走来确实不容易，大起大落了三四次。今年侥幸靠船舶躲过了科技的巨型股灾。也做了很多在计划外的交易。交了不少学费。好在在内心的深处，还是要牢牢待在船上的。",
-      "url": "https://xueqiu.com/8762668622/423006454",
-      "publishedAt": "2026-12-31T07:00:07Z",
+      "title": "$藏格矿业(SZ000408)$ $高争民爆(SZ002827)$ $紫金矿业(SH601899)$念经：27年是电网大年，需求是没问题的，这波递进式铜关税会直…",
+      "summary": "$藏格矿业(SZ000408)$ $高争民爆(SZ002827)$ $紫金矿业(SH601899)$念经：27年是电网大年，需求是没问题的，这波递进式铜关税会直接导致美国整年都继续囤铜，之前担心的库存堰塞湖逻辑失败了，这部分囤货相当于额外的需求增量。刚果金和秘鲁矿端的扰动还在继续，供应是非常非常脆弱的，铜比铝...",
+      "url": "https://xueqiu.com/2174519590/422984095",
+      "publishedAt": "2026-12-31T05:03:58Z",
       "image": ""
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "2026年终总结及2027展望",
-      "summary": "$药明康德(SH603259)$ $莱特光电(SH688150)$ $恒瑞医药(SH600276)$ 加入雪球十二年了，投资也十多年了，但2025年是开始写雪球的第一年，主要是因为前面多年牛熊一轮轮，一直在学习，近六七年稳定盈利后才发觉真正想明白价值投资的一些东西和逻辑，所以才开始记录。感谢雪球，也结识了一些有...",
-      "url": "https://xueqiu.com/8652715843/422981096",
-      "publishedAt": "2026-12-31T04:36:16Z",
-      "image": "https://xqimg.imedao.com/1a2ca62205a14d733fed1b1e.png"
     },
     {
       "sourceId": "xiaozhong",
@@ -679,28 +701,6 @@
       "image": "https://www.appinn.com/wp-content/uploads/2026/12/ChatGPT-E59BBEE5838F-2026E5B9B412E69C8831E697A5-11_52_47.jpg"
     },
     {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "$药明康德(SH603259)$ 图片是2026年开年的预测，很快就验证了。现在2027年的预测提前放出来。按照药明康德的经营模式和多肽及小核酸的产能规划，20…",
-      "summary": "$药明康德(SH603259)$ 图片是2026年开年的预测，很快就验证了。现在2027年的预测提前放出来。按照 药明康德 的经营模式和多肽及小核酸的产能规划，2027年，药明康德的TIDES业务收入可以达到350亿的规模，加上合联相关ADC业务，康德的新分子业务会再造一个药明康德。药明康德肯定是...",
-      "url": "https://xueqiu.com/8922483425/422973638",
-      "publishedAt": "2026-12-31T03:39:03Z",
-      "image": "https://xqimg.imedao.com/1a2ca2cf69d14af83fea8654.jpeg!thumb.jpg"
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "$龙溪股份(SH600592)$ 有小伙伴问我为啥看上了龙溪股份，我给大家分享一个数据，大家感受一下~龙溪股份：人形机器人相关产品是各种关节轴承、连杆及组件，主…",
-      "summary": "$龙溪股份(SH600592)$ 有小伙伴问我为啥看上了 龙溪股份 ，我给大家分享一个数据，大家感受一下~ 龙溪股份 ：人形机器人相关产品是各种关节轴承、连杆及组件，主要应用在各个关节，前三季度相关收入7460万元，同比增长455%，占公司营业收入8%（三季报披露）。（单机器人aps约5000元，为机构预...",
-      "url": "https://xueqiu.com/6615553088/422971303",
-      "publishedAt": "2026-12-31T03:27:17Z",
-      "image": ""
-    },
-    {
       "sourceId": "ssp",
       "source": "少数派",
       "language": "zh",
@@ -709,17 +709,6 @@
       "summary": "从大阪到神户离开海游馆，我们折回大阪市区。原本的打算很简单，先把路上缺的东西买齐，再动身去神户。大阪站和梅田连成一片，地上地下层层相接，像一副咬合得很好的齿轮，置办些日用品并不费什么力气。东西拎在手里 ...查看全文",
       "url": "https://sspai.com/post/121822",
       "publishedAt": "2026-12-31T03:04:55Z",
-      "image": ""
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "$深信服(SZ300454)$至此深信服长达几个月的持有 全部结算从三月份 workbuddy 的爆发觉得整个投资应该做国产算力链开始 就很少操作了今年股票没做…",
-      "summary": "$深信服(SZ300454)$至此 深信服 长达几个月的持有 全部结算从三月份 workbuddy 的爆发觉得整个投资应该做国产算力链开始 就很少操作了今年股票没做几个本人观点网络战争本质就是算力战最后还是坚持国产算力跨年前夕深信服200 完美了结此后 深信...",
-      "url": "https://xueqiu.com/5484190373/422963526",
-      "publishedAt": "2026-12-31T02:57:15Z",
       "image": ""
     },
     {
@@ -1531,7 +1520,7 @@
       "language": "zh",
       "category": "technology",
       "title": "求购Deepseek老股份额；求购月之暗面老股份额｜资情留言板第186期",
-      "summary": "资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方���费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。 本文是这个栏目的第186期。如果你对本文提到的相关的交易线索感兴趣，希望接触这些潜在的交易对手，或者如果你手中直接握有希望交易的资金或者资产，欢迎与我们联系。（邮箱：zcjy@36kr.com） 一、本月新增 1、求购Deepseek老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约5000万人民币 交易方式：直接老股交易，可以接受锚定份额和进入结构 联系方式：zcjy@36kr.com 2、求购月之暗面老股份额（…",
+      "summary": "资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。 本文是这个栏目的第186期。如果你对本文提到的相关的交易线索感兴趣，希望接触这些潜在的交易对手，或者如果你手中直接握有希望交易的资金或者资产，欢迎与我们联系。（邮箱：zcjy@36kr.com） 一、本月新增 1、求购Deepseek老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约5000万人民币 交易方式：直接老股交易，可以接受锚定份额和进入结构 联系方式：zcjy@36kr.com 2、求购月之暗面老股份额（预期…",
       "url": "https://36kr.com/p/3989837206338560?f=rss",
       "publishedAt": "2026-12-31 17:03:01  +0800",
       "image": ""
@@ -1552,7 +1541,7 @@
       "source": "36氪",
       "language": "zh",
       "category": "technology",
-      "title": "盒马成了这届年轻人的「仪式感供应商」",
+      "title": "盒马成了这届年轻人的「仪式感供应��」",
       "summary": "撰文｜芋头 当朋友圈被各类“年度报告”刷屏的时候，意味着一年又快要过去了。 不知道你有没有发现：今年刷到的报告变“小”了，少了精确到小数点后两位的统计数字，更多的是一些小事： 深夜三点听到的一首歌、把每天刷的帖子写成一首诗、给自己做出了一顿漂亮饭、给小猫织了一件毛衣、给家里换了新的布置……越来越多具体的“小事”成了年轻人的“年度高光时刻”。 周末的小火锅，在盒马鲜生一站购齐 “大水大睡理论”影响下的年轻人，逐渐脱离那些“看起来很隆重”的里程碑数字，不再纠结于0点0分那一刻的跨年倒计时。 但这并不意味着年轻人缺少仪式感，他们要的是自己制造仪式，他们有自己的“仪式感供应商”。 01 你以为年轻人的跨年夜be like…… 一年前，某地跨…",
       "url": "https://36kr.com/p/4135772565415688?f=rss",
       "publishedAt": "2026-12-31 14:49:01  +0800",
