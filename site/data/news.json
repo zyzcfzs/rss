@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T13:17:38Z",
+  "updatedAt": "2027-01-01T13:23:07Z",
   "sources": [
     {
       "id": "kr",
@@ -8,7 +8,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T13:17:38Z"
+      "lastSuccess": "2027-01-01T13:23:07Z"
     },
     {
       "id": "xiaozhong",
@@ -16,7 +16,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T13:17:38Z"
+      "lastSuccess": "2027-01-01T13:23:07Z"
     },
     {
       "id": "ryf",
@@ -24,7 +24,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T13:17:38Z"
+      "lastSuccess": "2027-01-01T13:23:07Z"
     },
     {
       "id": "ssp",
@@ -32,7 +32,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T13:17:38Z"
+      "lastSuccess": "2027-01-01T13:23:07Z"
     },
     {
       "id": "one",
@@ -47,8 +47,8 @@
       "name": "纽约时报",
       "category": "world",
       "language": "zh",
-      "status": "cached",
-      "lastSuccess": "2027-01-01T08:17:27Z"
+      "status": "ok",
+      "lastSuccess": "2027-01-01T13:23:07Z"
     },
     {
       "id": "zhihu",
@@ -63,8 +63,8 @@
       "name": "雪球热门",
       "category": "business",
       "language": "zh",
-      "status": "cached",
-      "lastSuccess": "2027-01-01T08:17:27Z"
+      "status": "ok",
+      "lastSuccess": "2027-01-01T13:23:07Z"
     },
     {
       "id": "zaobao",
@@ -80,10 +80,54 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T13:17:38Z"
+      "lastSuccess": "2027-01-01T13:23:07Z"
     }
   ],
   "articles": [
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "没有门槛的门槛是最高的门槛",
+      "summary": "",
+      "url": "http://www.xueqiu.com/3045778209/423093816",
+      "publishedAt": "2027-01-01T13:07:39Z",
+      "image": ""
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "这几年投资港股的总结和教训",
+      "summary": "",
+      "url": "http://www.xueqiu.com/6981947864/423086917",
+      "publishedAt": "2027-01-01T13:07:31Z",
+      "image": ""
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "纪念巴菲特第3篇：关于仓位管理",
+      "summary": "",
+      "url": "http://www.xueqiu.com/9363345092/423041201",
+      "publishedAt": "2027-01-01T13:07:23Z",
+      "image": ""
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "朋友们，新年好",
+      "summary": "",
+      "url": "http://www.xueqiu.com/9148433633/423071593",
+      "publishedAt": "2027-01-01T13:07:11Z",
+      "image": ""
+    },
     {
       "sourceId": "xiaozhong",
       "source": "小众软件",
@@ -265,22 +309,44 @@
       "source": "雪球热门",
       "language": "zh",
       "category": "business",
-      "title": "2026年投资总结",
-      "summary": "2026年，市场跌宕起伏，大盘跌幅不大，但个股极度动荡，膝盖斩比比皆是。我的收益率是-2.8%，微亏。我对这个收益很满意，因为这一年我的目的就是：保住前两年的胜利果实，适时布局下一轮行情。这两点基本我都做到了。未来2027年，因为经济工作会议的定调，货币供给继续宽松，国家队长期...",
-      "url": "https://xueqiu.com/3045776970/423100773",
-      "publishedAt": "2027-01-01T06:50:43Z",
-      "image": "https://xqimg.imedao.com/1a2d0032e0815a5c3fe500cd.jpeg"
+      "title": "2026投资总结：先做加法，再做减法",
+      "summary": "",
+      "url": "http://www.xueqiu.com/4381703788/423083103",
+      "publishedAt": "2027-01-01T06:30:40Z",
+      "image": ""
     },
     {
       "sourceId": "xueqiu",
       "source": "雪球热门",
       "language": "zh",
       "category": "business",
-      "title": "2027年锦官上网电价测算",
-      "summary": "2027年江苏年度电力交易结束，官方还没有发布交易公告，但@自由之路007提供了较为详细信息，这是2027年雅砻江送江苏的的落地电价测算的最后一个关键数据，前期已经涉及对雅砻江2027年上网电价相关数据进行收集整理，现对雅砻江送江苏的上网电价进行具体测算。一、测算涉及的主要数据雅砻...",
-      "url": "https://xueqiu.com/6699030100/423099129",
-      "publishedAt": "2027-01-01T06:09:08Z",
-      "image": "https://xqimg.imedao.com/1a2cfdc02c115a283fd88799.png"
+      "title": "油运投资集思录三（20270101）",
+      "summary": "",
+      "url": "http://www.xueqiu.com/4531216350/423089402",
+      "publishedAt": "2027-01-01T06:30:30Z",
+      "image": ""
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "老登小白对于剑桥科技&AI的一些问题！",
+      "summary": "",
+      "url": "http://www.xueqiu.com/7719925111/423080457",
+      "publishedAt": "2027-01-01T06:30:20Z",
+      "image": ""
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "27年第一个机会：北交所？",
+      "summary": "",
+      "url": "http://www.xueqiu.com/1062883669/423092201",
+      "publishedAt": "2027-01-01T06:30:09Z",
+      "image": ""
     },
     {
       "sourceId": "wsjw",
@@ -327,39 +393,6 @@
       "image": "https://wpimg-wscn.awtmt.com/d3c23de6-bbc7-4dd1-aaba-303f1b95f67f.png"
     },
     {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "不管你可能听说过什么，2026年都是人类取得非凡进步的一年。举几个例子：1) 新药 Daraxonrasib 已被证明能使转移性胰腺癌患者的平均预期寿命翻倍。本…",
-      "summary": "不管你可能听说过什么，2026年都是人类取得非凡进步的一年。举几个例子：1) 新药 Daraxonrasib 已被证明能使转移性胰腺癌患者的平均预期寿命翻倍。本·萨斯当时获知自己只剩约3个月可活。一年后，他依然健在。2) 一份新报告发现，自2015年以来，近十亿人——获得了安全饮用水。如今，全...",
-      "url": "https://xueqiu.com/1459805993/423096320",
-      "publishedAt": "2027-01-01T04:55:56Z",
-      "image": ""
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "看了一下同花顺投资账本，发现去年一年日内T做了150多次，成功率接近90%，在一个全年大多数时间下行的趋势里，这个成功率已经不错了，起码解决了家庭开支，哈哈。展…",
-      "summary": "看了一下 同花顺 投资账本，发现去年一年日内T做了150多次，成功率接近90%，在一个全年大多数时间下行的趋势里，这个成功率已经不错了，起码解决了家庭开支，哈哈。展望明年，还是先放低预期，继续做好吃息薅羊毛混日子的准备。如果运气好人品好的话，希望老天爷给一个广汇高位去杠杆的机会，...",
-      "url": "https://xueqiu.com/7722156972/423094234",
-      "publishedAt": "2027-01-01T04:06:55Z",
-      "image": "https://xqimg.imedao.com/1a2cf6c9ec816ccb3fe21d5f.jpeg!thumb.jpg"
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "$万科A(SZ000002)$ 其实情况真的没有市场先生给的价格这么多严重，万科账上可动用的资金确实接近枯竭，但并非没有流水，流水有1000多亿，流水支付了供应…",
-      "summary": "$万科A(SZ000002)$ 其实情况真的没有市场先生给的价格这么多严重， 万科 账上可动用的资金确实接近枯竭，但并非没有流水，流水有1000多亿，流水支付了供应商，发了200亿工资，纳了200一税，而且万科有 普洛斯 这种优质投资性 房地产 ，保守估值300亿，暂时无法变现而已。那么目前最大多担忧就是公...",
-      "url": "https://xueqiu.com/2323632663/423093994",
-      "publishedAt": "2027-01-01T04:01:59Z",
-      "image": ""
-    },
-    {
       "sourceId": "wsjw",
       "source": "华尔街见闻",
       "language": "zh",
@@ -404,17 +437,6 @@
       "image": "https://wpimg-wscn.awtmt.com/084efe3b-d4b6-4881-8be7-c97ab7d48172.png"
     },
     {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "翻了翻最近俩月券商涉军工的深度报告，普遍聊军贸的第二增长曲线。本质上聊的还是热点。这个不能说错，但显然不是军工行业2027年的主线。凡事内因为主，十五五装备的恢…",
-      "summary": "翻了翻最近俩月券商涉军工的深度报告，普遍聊军贸的第二增长曲线。本质上聊的还是热点。这个不能说错，但显然不是军工行业2027年的主线。凡事内因为主，十五五装备的恢复性采购才是刚性基本盘。而为什么说27年是恢复性集中采购，没人愿意拆解分析，因为比较敏感。这就是军工在投资上的壁垒，连话都...",
-      "url": "https://xueqiu.com/3216879181/423089249",
-      "publishedAt": "2027-01-01T02:33:52Z",
-      "image": ""
-    },
-    {
       "sourceId": "wsjw",
       "source": "华尔街见闻",
       "language": "zh",
@@ -424,17 +446,6 @@
       "url": "https://wallstreetcn.com/articles/3789358",
       "publishedAt": "2027-01-01T02:21:52Z",
       "image": "https://wpimg-wscn.awtmt.com/69a6f1aa-96cd-4ee2-8f55-7a869b53fa77.png"
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "【2027】静候新机，再出发",
-      "summary": "2027第一天，还是对过去的一年做个总结吧。2026对于ST选手来说，注定是不平凡的一年，习惯了的5cm涨跌幅突然改成10cm，诸多不适。当初有不少信誓旦旦说5改10是利好的老师，有不少没能坚持到年底就退网了，消失在茫茫人海……今年做得比较好的月份是5月、12月，其中5月创下个人炒股以来最...",
-      "url": "https://xueqiu.com/2882452577/423088177",
-      "publishedAt": "2027-01-01T02:14:51Z",
-      "image": "https://xqimg.imedao.com/1a2cef9eccf15a843fe57190.jpg"
     },
     {
       "sourceId": "wsjw",
@@ -481,17 +492,6 @@
       "image": "https://wpimg-wscn.awtmt.com/e94f4216-6e30-434c-b3b4-06978b4bd91b.jpeg"
     },
     {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "【2026.12】部分红利指数数据跟进",
-      "summary": "大家元旦快乐🎉🎉🎉2026年已经结束，没想到全年表现最好的 红利指数 居然是上红利，全年涨幅接近17%！红利老大哥还是有实力的，不服不行。ETF跟踪偏离表应球友需求又新增了几只指数，本来是有富时现金流的，但富时的全收益数据更新太慢，就删掉了。另外国泰跟踪富时现金流...",
-      "url": "https://xueqiu.com/7828222960/423087375",
-      "publishedAt": "2027-01-01T02:01:41Z",
-      "image": "https://xqimg.imedao.com/1a2ccb87c391553c3fd1cd30.png"
-    },
-    {
       "sourceId": "wsjw",
       "source": "华尔街见闻",
       "language": "zh",
@@ -512,17 +512,6 @@
       "url": "https://wallstreetcn.com/articles/3789364",
       "publishedAt": "2027-01-01T01:15:13Z",
       "image": ""
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "2027年1月27城二手房挂牌总量趋势图",
-      "summary": "1.中国城镇化率仅有68%。2.中国城镇人均居住面积仅有40平。3.中国大量存量老房子正在快速坍塌、废弃，平均设计寿命不到70年。4.上层判断中国房地产以后以存量为主，大幅压减了新房供给。会发生什么，我们交给时间。每月一贴，每周更新一次，每日变化放在评论区。数...",
-      "url": "https://xueqiu.com/1665500619/423083293",
-      "publishedAt": "2027-01-01T00:35:05Z",
-      "image": "https://xqimg.imedao.com/1a2cea76275153253fb0752a.png"
     },
     {
       "sourceId": "xiaozhong",
@@ -701,72 +690,6 @@
       "image": "https://pic1.zhimg.com/v2-0b850fd20ef3b3420065511325c341f1.jpg?source=8673f162"
     },
     {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "新易盛已经跌去了7成，我要开始慢慢捡“烟蒂”。",
-      "summary": "光模块这波行情， 新易盛 算是板块里的龙头之一。最近下跌如此凶猛，已经造成市场的恐慌。从 2026 年 7 月 1 日盘中高点 618.87 元（前复权），到 12 月 31 日收盘 153.70 元，回撤大约 75.2%；就算按 12 月 15 日的 189 元算，也已经回撤了约 69.5% 。曾经站在风口上，人人都在聊 AI、...",
-      "url": "https://xueqiu.com/2732939783/423070249",
-      "publishedAt": "2026-12-31T15:56:45Z",
-      "image": ""
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "$中远海控(SH601919)$岁序更新，感恩中远海控！今年独守海控，获利31%，这份回报源于公司深耕绿色低碳、稳链保供的央企底色。新的一年，愿海控继续乘长风、…",
-      "summary": "$中远海控(SH601919)$岁序更新，感恩 中远海控 ！今年独守海控，获利31%，这份回报源于公司深耕 绿色低碳 、稳链保供的央企底色。新的一年，愿海控继续乘长风、济沧海，业绩长虹，明年更好！新的一年即将开始，海控就迎来了良好的开局，希望不用一直暴涨，高位运行即可，一直...",
-      "url": "https://xueqiu.com/1314058115/423069526",
-      "publishedAt": "2026-12-31T15:45:15Z",
-      "image": "https://xqimg.imedao.com/1a2ccc5ff8f150743fc1d9ff.jpg!thumb.jpg"
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "$复星医药(SH600196)$ 广昌新年致辞，提到今年大湾区复星禅城接待境外患者数同比增长超过170％，去年佛山、广州、深圳、珠海四家禅城医院，合计接待境外患…",
-      "summary": "$复星医药(SH600196)$ 广昌新年致辞，提到今年大湾区复星禅城接待境外患者数同比增长超过170％，去年佛山、广州、深圳、珠海四家禅城医院，合计接待境外患者3万余人，那么今年应该突破8.1万人了，跨境医疗还是非常火爆的，众所周知，跨境业务是优质增量，不说带动复星健康板块扭亏吧，至少有助于大...",
-      "url": "https://xueqiu.com/4156379185/423066037",
-      "publishedAt": "2026-12-31T15:01:10Z",
-      "image": ""
-    },
-    {
-      "sourceId": "nytimes",
-      "source": "纽约时报",
-      "language": "zh",
-      "category": "world",
-      "title": "间谍警告、特朗普的沉默与黄仁勋折戟",
-      "summary": "黄仁勋与黄乐的关系并非轻易瓦解。采访和文件显示，黄仁勋试图保护黄乐并维系英伟达接触中国客户的渠道。特朗普政府内部对此事存在分歧，未就黄乐向黄仁勋提供简报。",
-      "url": "https://cn.nytimes.com/business/20261231/nvidia-jensen-huang-megaspeed-spy-trump/",
-      "publishedAt": "2026-12-31T12:00:00Z",
-      "image": "https://static01.nyt.com/images/2027/01/03/business/30biz-jensen-alice-fall-lead/30biz-jensen-alice-fall-lead-thumbLarge.jpg"
-    },
-    {
-      "sourceId": "nytimes",
-      "source": "纽约时报",
-      "language": "zh",
-      "category": "world",
-      "title": "女律师被指在北京授意下接近美外交官",
-      "summary": "知情人士透露，美国司法部在调查美国顶级律所威凯平和而德的一名中国籍律师，认为她受中国情报机构指使，与美国驻北京外交官发展性关系。这名律师于2024年被解雇。",
-      "url": "https://cn.nytimes.com/china/20261231/china-spying-wilmerhale-lawyer/",
-      "publishedAt": "2026-12-31T12:00:00Z",
-      "image": "https://static01.nyt.com/images/2026/11/25/multimedia/00dc-spying-2-wvhq/00dc-spying-2-wvhq-thumbLarge.jpg"
-    },
-    {
-      "sourceId": "nytimes",
-      "source": "纽约时报",
-      "language": "zh",
-      "category": "world",
-      "title": "黄仁勋、黄乐与中国获取芯片的渠道",
-      "summary": "内部文件显示，Megaspeed高管黄乐在黄仁勋及其他人的协助下，将这家此前不为人熟知的新加坡公司变成了美国人工智能芯片输往中国的一个渠道。",
-      "url": "https://cn.nytimes.com/business/20261231/nvidia-jensen-huang-megaspeed-china-ai-chips/",
-      "publishedAt": "2026-12-31T12:00:00Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-thumbLarge.jpg"
-    },
-    {
       "sourceId": "ssp",
       "source": "少数派",
       "language": "zh",
@@ -782,11 +705,88 @@
       "source": "雪球热门",
       "language": "zh",
       "category": "business",
-      "title": "我把微创医疗买成了 Horsehead",
-      "summary": "先说一句题外话。芒格那句被反复转述的话，我印象里是\"巧克力和粪便掺在一起，最后得到的还是粪便\"。去查了原文，其实是葡萄干，不是巧克力： \"When you mix raisins with turds, you still have turds.\" ——把葡萄干和粪便掺在一起，得到的还是粪便。我是在重读帕伯莱（Moh...",
-      "url": "https://xueqiu.com/1870617651/423036270",
-      "publishedAt": "2026-12-31T10:08:30Z",
-      "image": "https://xqimg.imedao.com/1a2cb91c55f146c43fd8cb3e.jpg!thumb.jpg"
+      "title": "中国经济的转型之路：以日本为镜",
+      "summary": "",
+      "url": "http://www.xueqiu.com/1481565998/422969201",
+      "publishedAt": "2026-12-31T09:57:38Z",
+      "image": ""
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "2026年的红利低波和自由现金流",
+      "summary": "",
+      "url": "http://www.xueqiu.com/3179670287/422997785",
+      "publishedAt": "2026-12-31T09:55:03Z",
+      "image": ""
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "铜价暴涨的底层逻辑",
+      "summary": "",
+      "url": "http://www.xueqiu.com/2146735372/422972633",
+      "publishedAt": "2026-12-31T09:54:58Z",
+      "image": ""
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "2026投资总结（三）：业绩是最后要过的关",
+      "summary": "",
+      "url": "http://www.xueqiu.com/7157351566/423003614",
+      "publishedAt": "2026-12-31T09:54:53Z",
+      "image": ""
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "随想420 2027年的5个问号：AI、地缘扰动、利率及其他",
+      "summary": "",
+      "url": "http://www.xueqiu.com/1438190065/422938223",
+      "publishedAt": "2026-12-31T09:54:49Z",
+      "image": ""
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "2026年投资总结",
+      "summary": "",
+      "url": "http://www.xueqiu.com/3338834427/422978246",
+      "publishedAt": "2026-12-31T09:54:42Z",
+      "image": ""
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "分红率最高7.48%：2026红利ETF分红盘点（12.31）",
+      "summary": "",
+      "url": "http://www.xueqiu.com/9391624441/422948007",
+      "publishedAt": "2026-12-31T09:54:36Z",
+      "image": ""
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "谈谈2027年AI的四大悬念",
+      "summary": "",
+      "url": "http://www.xueqiu.com/5332385101/422933992",
+      "publishedAt": "2026-12-31T09:54:30Z",
+      "image": ""
     },
     {
       "sourceId": "xiaozhong",
@@ -822,17 +822,6 @@
       "image": "https://www.appinn.com/wp-content/uploads/2026/12/ChatGPT-E59BBEE5838F-2026E5B9B412E69C8831E697A5-16_29_26.jpg"
     },
     {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "如何评价软件驾驶的基础能力",
-      "summary": "随着fsd在国内的正式开通，很多对比测试也都有了，但似乎结论是很不一样。一批人赞不绝口，一批人说烂。似乎hsd也遇到了类似评价。正好今天我上个长文的讨论中也涉及到了相关讨论，@听风行乎 说现在看来J6P为代表的HSD能够接近或者达到（或者各有长短）ads的效果就不错了。这里先说一些用词，j6p的...",
-      "url": "https://xueqiu.com/3693556964/423023171",
-      "publishedAt": "2026-12-31T08:29:19Z",
-      "image": ""
-    },
-    {
       "sourceId": "xiaozhong",
       "source": "小众软件",
       "language": "zh",
@@ -853,6 +842,17 @@
       "url": "https://sspai.com/post/121840",
       "publishedAt": "2026-12-31T07:58:46Z",
       "image": ""
+    },
+    {
+      "sourceId": "nytimes",
+      "source": "纽约时报",
+      "language": "zh",
+      "category": "world",
+      "title": "马斯克如何蒸馏Anthropic的人工智能并被“抓包”",
+      "summary": "利用一个人工智能模型的答案来训练另一个模型被称为“蒸馏”，这已成为科技行业的一种普遍做法。但大多数公司的服务条款都禁止这种做法。 Jason Henry for The New York Times 上个月，埃隆·马斯克旗下的SpaceX和特斯拉的工程师们接到通知，他们对Anthropic人工智能模型的使用权限将被“立即禁用”。 据六名现任和前任员工透露，工程师们在日常工作和编写代码时严重依赖Anthropic的Claude及其他人工智能工具。但其中两人表示，SpaceX的工程师还曾秘密利用Anthropic的人工智能来训练其Grok聊天机器人。 使用一个人工智能模型的回答来训练另一个模型的被称为“蒸馏”，这已成为科技行业普遍的做法…",
+      "url": "https://cn.nytimes.com/technology/20261231/ai-elon-musk-spacex-anthropic-openai/?utm_source=RSS",
+      "publishedAt": "2026-12-31T04:54:09Z",
+      "image": "https://static01.nyt.com/images/2026/01/11/multimedia/11biz-anthropic-xai-01-jwzq/11biz-anthropic-xai-01-jwzq-master1050.jpg"
     },
     {
       "sourceId": "xiaozhong",
@@ -877,6 +877,17 @@
       "image": ""
     },
     {
+      "sourceId": "nytimes",
+      "source": "纽约时报",
+      "language": "zh",
+      "category": "world",
+      "title": "间谍美人计？女律师被指在北京授意下接近美驻华外交官",
+      "summary": "威凯平和而德律师事务所代理全球一些最知名的人物和企业。 Andrew Mangum for The New York Times 据知情人士透露，美国司法部一直在调查一名供职于美国顶级律所的律师，以查明她如何在中国情报机构指使下，秘密利用职务之便与驻北京的美国外交官发展性关系，企图使他们陷入困境。 这些知情人士还说，2024年，联邦当局曾就该律师刘婷婷（音）与中国情报部门的联系向威凯平和而德律师事务所(WilmerHale)发出警告，当时美国政府正试图了解她对美国最重要的驻外使团之一美国驻北京大使馆所构成的风险范围。 这一警告在威凯平和而德引发了迅速反应。这家律所代理着全球一些最知名的人物和企业。威凯平和而德开始配合司法部的调查，并…",
+      "url": "https://cn.nytimes.com/china/20261231/china-spying-wilmerhale-lawyer/?utm_source=RSS",
+      "publishedAt": "2026-12-31T02:47:41Z",
+      "image": "https://static01.nyt.com/images/2026/11/25/multimedia/25dc-spying-gwpm/25dc-spying-gwpm-master1050.jpg"
+    },
+    {
       "sourceId": "ssp",
       "source": "少数派",
       "language": "zh",
@@ -886,6 +897,28 @@
       "url": "https://sspai.com/post/121983",
       "publishedAt": "2026-12-31T00:41:56Z",
       "image": ""
+    },
+    {
+      "sourceId": "nytimes",
+      "source": "纽约时报",
+      "language": "zh",
+      "category": "world",
+      "title": "一段婚外情的开始：黄仁勋、黄乐与中国获取芯片的渠道",
+      "summary": "Matt Rota 黄仁勋在一个巨大的奶酪轮里搅拌着烩饭。 当时是2023年的假日季，英伟达首席执行官黄仁勋手持一杯红酒，在新加坡的一家意大利餐厅款待潜在客户。 几周前，华盛顿刚扩大了管制范围，以阻止他公司最强大的芯片流入中国。而此刻，围绕在黄仁勋身边的宾客都与财力雄厚的中国投资者有着千丝万缕的联系。 “放手干吧，”黄仁勋说，呼应着厨师鼓励他继续搅拌的话。“别害怕，”随着在场人士发出一阵轻笑，他又补充说。 在这些亿万富翁和寡头之中，很少有人注意到一位身穿鲜红色短裙、年轻精明的女商人正在用手机拍摄这一幕。那个晚上结束前，英伟达亚洲区销售主管将这位名叫黄乐(Alice Huang)的女子介绍给了这位首席执行官。 一周后，黄乐的公司Meg…",
+      "url": "https://cn.nytimes.com/business/20261231/nvidia-jensen-huang-megaspeed-china-ai-chips/?utm_source=RSS",
+      "publishedAt": "2026-12-31T00:37:16Z",
+      "image": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-jumbo.jpg"
+    },
+    {
+      "sourceId": "nytimes",
+      "source": "纽约时报",
+      "language": "zh",
+      "category": "world",
+      "title": "一段婚外情的终结：间谍警告、特朗普的沉默与黄仁勋折戟",
+      "summary": "Matt Rota 2025年6月24日，黄乐(Alice Huang)从酷暑中步入位于新加坡中央商务区海洋金融中心冷气充足的大堂。在这座已成为亚洲人工智能热潮中心的城邦国家的郊区上空，雷暴正滚滚而来。 大楼内，这位Megaspeed——英伟达芯片最大买家之一——的首席执行官直面了一直在追查她的调查人员。 当天，美国官员和新加坡当局在一间无窗会议室里就Megaspeed的业务讯问了黄乐数小时，重点关注她的公司是否正将英伟达芯片非法走私至中国。 能用英语轻松交谈的黄乐通过翻译以普通话作答。大部分时间由她的律师发言。她常常佯装不知情。 “她告诉他们，很抱歉，由于自己不参与运营，了解得不多，”Megaspeed一份此前未曾被报道的会议内部…",
+      "url": "https://cn.nytimes.com/business/20261231/nvidia-jensen-huang-megaspeed-spy-trump/?utm_source=RSS",
+      "publishedAt": "2026-12-30T17:50:34Z",
+      "image": "https://static01.nyt.com/images/2027/01/03/business/30biz-jensen-alice-fall-lead/30biz-jensen-alice-fall-lead-jumbo.jpg"
     },
     {
       "sourceId": "one",
@@ -932,48 +965,48 @@
       "image": "https://picx.zhimg.com/v2-1f8590dc22328f029e3c2eeb73f7d0c9.jpg?source=8673f162"
     },
     {
-      "sourceId": "nytimes",
-      "source": "纽约时报",
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
       "language": "zh",
-      "category": "world",
-      "title": "打击古巴凸显特朗普外交政策混乱矛盾",
-      "summary": "特朗普指古巴已经成为美国“对手或潜在对手的登陆基地”，但他本人对美国最大的两个对手中俄的态度明显不具有对抗性。这种反差给本已混乱的美国外交政策带来了新风险。",
-      "url": "https://cn.nytimes.com/usa/20261230/cuba-russia-china-trump/",
-      "publishedAt": "2026-12-30T12:00:00Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29dc-cuba-russia-china-mfzk/29dc-cuba-russia-china-mfzk-thumbLarge.jpg"
+      "category": "business",
+      "title": "潮起潮落这一年：AI的2026与2027",
+      "summary": "",
+      "url": "http://www.xueqiu.com/5332385101/422767576",
+      "publishedAt": "2026-12-30T10:02:03Z",
+      "image": ""
     },
     {
-      "sourceId": "nytimes",
-      "source": "纽约时报",
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
       "language": "zh",
-      "category": "world",
-      "title": "梁杰财悲剧发生后，重现的社区裂痕",
-      "summary": "梁杰财的遇害在纽约及网络上点燃了围绕种族的充满恶意的讨论，也撕开了美国黑人与亚裔社区之间的裂痕。这两个社区有着悠久的团结历史，但也有着持续数十年的摩擦史。",
-      "url": "https://cn.nytimes.com/usa/20261230/subway-killing-response-online-in-person/",
-      "publishedAt": "2026-12-30T12:00:00Z",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28met-subway-online-top-01-bfhg/28met-subway-online-top-01-bfhg-thumbLarge.jpg"
+      "category": "business",
+      "title": "2026年末持仓简报：增加筹码博弈的决策权重",
+      "summary": "",
+      "url": "http://www.xueqiu.com/1630191122/422797987",
+      "publishedAt": "2026-12-30T10:01:58Z",
+      "image": ""
     },
     {
-      "sourceId": "nytimes",
-      "source": "纽约时报",
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
       "language": "zh",
-      "category": "world",
-      "title": "美国打击古巴或助推北京对台武力威慑",
-      "summary": "特朗普的做法巩固了中国的理念：大国可以将自身意志强加于邻国。分析认为，超级大国应将世界划分为各自控制区域的想法或为北京加大对台施压提供更多空间。",
-      "url": "https://cn.nytimes.com/world/20261230/trump-cuba-taiwan-china/",
-      "publishedAt": "2026-12-30T12:00:00Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-taiwan-cuba-01-hwvk/29int-taiwan-cuba-01-hwvk-thumbLarge.jpg"
+      "category": "business",
+      "title": "云铝股份的利润测算",
+      "summary": "",
+      "url": "http://www.xueqiu.com/5385800475/422790908",
+      "publishedAt": "2026-12-30T10:01:52Z",
+      "image": ""
     },
     {
-      "sourceId": "nytimes",
-      "source": "纽约时报",
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
       "language": "zh",
-      "category": "world",
-      "title": "习近平党内清洗给中国带来日益严重的风险",
-      "summary": "清洗行动扼杀了基层官员的独立思考和主动性。习近平所灌输的恐惧文化也使潜在的继任者难以建立在他卸任后有效执政所需的地位和人脉。",
-      "url": "https://cn.nytimes.com/opinion/20261230/china-purges-xi-jinping/",
-      "publishedAt": "2026-12-30T12:00:00Z",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30gewirtz-pfqk/30gewirtz-pfqk-thumbLarge-v2.jpg"
+      "category": "business",
+      "title": "长期主义的真正门槛：不是拿得住，而是留得下",
+      "summary": "",
+      "url": "http://www.xueqiu.com/7271353740/422817163",
+      "publishedAt": "2026-12-30T10:01:45Z",
+      "image": ""
     },
     {
       "sourceId": "xiaozhong",
@@ -1031,6 +1064,28 @@
       "image": ""
     },
     {
+      "sourceId": "nytimes",
+      "source": "纽约时报",
+      "language": "zh",
+      "category": "world",
+      "title": "习近平党内清洗给中国带来日益严重的风险",
+      "summary": "Maxim Shemetov/Reuters 陈吉宁似乎注定要在中国的权力巅峰占据一席之地。 他是一名科班出身的科学家，曾任北京市市长和享有盛誉的清华大学的校长。作为一名技术官僚，他的专业知识与习近平主席将中国打造为科技强国的计划完美契合。 2022年，陈吉宁被习近平提拔进中国共产党中央政治局——执掌中国政权的24人核心领导层，并被任命为国家金融中心上海的最高领导人。正如陈吉宁喜欢说的那样，习近平为上海绘制了“宏伟蓝图”，陈吉宁和他的团队则是将其化为现实的“施工队长”。 11月下旬，中共宣布62岁的陈吉宁正在接受调查，使用的措辞通常与腐败案件有关。他的迅速崛起戛然而止。 这种戏剧性的逆转已成为习近平执政时期的一个显著特征。2012年…",
+      "url": "https://cn.nytimes.com/opinion/20261230/china-purges-xi-jinping/?utm_source=RSS",
+      "publishedAt": "2026-12-30T04:02:45Z",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30gewirtz-pfqk/30gewirtz-pfqk-jumbo-v2.jpg"
+    },
+    {
+      "sourceId": "nytimes",
+      "source": "纽约时报",
+      "language": "zh",
+      "category": "world",
+      "title": "梁杰财悲剧发生后，被放大的网络对立与重现的社区裂痕",
+      "summary": "中国移民梁杰财遇害引发了大量同情，但也引来恶意评论。 Ahmed Gaber for The New York Times 一名制造分裂的黑人说唱歌手在网上发表的反亚裔长篇抨击。 一名白人极右翼煽动者在布鲁克林集会上针对黑人文化的长篇激烈抨击。 还有数以万计措辞尖刻的社交媒体帖子，其中许多针对黑人犯罪问题和亚裔移民发表偏执言论。 过去一个月，被人们唤作Jacky的42岁中国移民厨师梁杰财的遇害在全城及网络上点燃了围绕种族的讨论，这些讨论已变得充满恶意。 当局拒绝就与这起命案有关而遭起诉的三名青少年的种族背景置评。但根据袭击视频，网络评论者及其他人士称他们是黑人。检察官尚未寻求以仇恨罪提出指控，也未发现证据表明梁杰财是因族裔身份而成为…",
+      "url": "https://cn.nytimes.com/usa/20261230/subway-killing-response-online-in-person/?utm_source=RSS",
+      "publishedAt": "2026-12-30T03:16:59Z",
+      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28met-subway-online-top-01-bfhg/28met-subway-online-top-01-bfhg-jumbo.jpg"
+    },
+    {
       "sourceId": "ssp",
       "source": "少数派",
       "language": "zh",
@@ -1042,6 +1097,17 @@
       "image": ""
     },
     {
+      "sourceId": "nytimes",
+      "source": "纽约时报",
+      "language": "zh",
+      "category": "world",
+      "title": "特朗普打击古巴或助推北京对台湾武力威慑",
+      "summary": "周一，哈瓦那一处古巴海军基地遭到美国打击后冒起滚滚浓烟。 The New York Times 特朗普总统对古巴的打击可能会助推北京吞并台湾的行动，因为这巩固了中国已在自己的地区运用的一种理念：大国可以将自身意志强加于邻国。 在公开场合，北京谴责了美国对古巴的轰炸，将自己展现为国际法的捍卫者，以及比华盛顿更稳定的全球大国。周二，北京最高外交官员批评了此次袭击，中国和俄罗斯呼吁召开联合国安理会紧急会议。 然而，特朗普为袭击古巴给出的理由或许正合中国领导人习近平的心意，并符合他对台湾——位于中国海岸附近的自治岛屿——的主张。特朗普将此次打击描绘为他所称的“唐罗主义”的一部分——这一主张借鉴了1823年的门罗主义，宣称美国是西半球的霸主。…",
+      "url": "https://cn.nytimes.com/world/20261230/trump-cuba-taiwan-china/?utm_source=RSS",
+      "publishedAt": "2026-12-30T00:40:19Z",
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-taiwan-cuba-01-hwvk/29int-taiwan-cuba-01-hwvk-master1050.jpg"
+    },
+    {
       "sourceId": "ssp",
       "source": "少数派",
       "language": "zh",
@@ -1051,6 +1117,17 @@
       "url": "https://sspai.com/post/121914",
       "publishedAt": "2026-12-29T23:54:14Z",
       "image": ""
+    },
+    {
+      "sourceId": "nytimes",
+      "source": "纽约时报",
+      "language": "zh",
+      "category": "world",
+      "title": "打击古巴为抗衡俄中影响力？特朗普外交政策混乱矛盾",
+      "summary": "上月，特朗普总统与俄罗斯总统弗拉基米尔·V·普京、中国国家主席习近平在中国深圳。 Doug Mills/The New York Times 特朗普总统表示，他打击古巴是因为该国已成为“对手或潜在对手的登陆基地”。 然而，特朗普对他所指的两个最大对手——中国和俄罗斯——的总体态度却明显不具对抗性。 “好消息是，就我们谈论的那些对手而言，我们与世界其他地区相处得还算不错，”特朗普周一说，似乎承认了这种脱节。 特朗普在古巴问题上的好战立场与他对中国国家主席习近平和俄罗斯总统弗拉基米尔·V·普京的友好路线形成鲜明对比，为本已混乱的美国外交政策增添了新的维度，以及风险。 最近几周，特朗普特意对习近平示好，甚至反驳了呼吁对华采取更强硬立场的共…",
+      "url": "https://cn.nytimes.com/usa/20261230/cuba-russia-china-trump/?utm_source=RSS",
+      "publishedAt": "2026-12-29T17:24:23Z",
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29dc-cuba-russia-china-mfzk/29dc-cuba-russia-china-mfzk-master1050.jpg"
     },
     {
       "sourceId": "one",
@@ -1090,66 +1167,22 @@
       "source": "纽约时报",
       "language": "zh",
       "category": "world",
-      "title": "深圳华强北里的中国梦和美国难题",
-      "summary": "华强北被公认为全球最大的电子市场，见证了许多中国劳动者的抱负与坚韧，他们白手起家创造财富。而这里也为俄罗斯提供武器零部件，被批评者视为技术贸易失控的象征。",
-      "url": "https://cn.nytimes.com/china/20261229/china-russia-shenzhen-chips/",
-      "publishedAt": "2026-12-29T12:00:00Z",
-      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-china-dispatch-glzh/10int-china-dispatch-glzh-thumbLarge.jpg"
-    },
-    {
-      "sourceId": "nytimes",
-      "source": "纽约时报",
-      "language": "zh",
-      "category": "world",
       "title": "特朗普涉台言论暗示重大政策转变？",
-      "summary": "特朗普最近几周内两次表示台湾是中国的一部分，这似乎释放出信号，表明他至少正在考虑推翻美国数十年来的对台与对华政策。特朗普的言论也与习近平推动的议程一致。",
-      "url": "https://cn.nytimes.com/usa/20261229/trump-taiwan-china/",
-      "publishedAt": "2026-12-29T12:00:00Z",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-trump-taiwan-tlqj/28dc-trump-taiwan-tlqj-thumbLarge.jpg"
+      "summary": "台北的天际线。特朗普关于台湾的言论及其今年的举动与中国专制领导人习近平所推动的议程一致。 Ann Wang/Reuters 特朗普总统已冻结一项价值140亿美元的美国对台军售。他曾批评这座民主岛屿的总统。如今，他在台湾的未来问题上迈出了迄今最引人注目的一步，站在了北京共产党领导人一边：最近几周，他两次表示台湾是中国的一部分。 特朗普此举似乎释放出信号，表明他至少正在考虑推翻美国数十年来的对台与对华政策。美国的官方立场是，在中国对台湾的领土主张或台湾主权问题上不表态。美国对台政策在是否会抵御中国入侵问题上刻意保持模糊，长期以来一直是美中关系中最大的紧张根源。 周日，特朗普在一篇社交媒体帖子中表示不会签署旨在阻止先进半导体芯片流向中国的…",
+      "url": "https://cn.nytimes.com/usa/20261229/trump-taiwan-china/?utm_source=RSS",
+      "publishedAt": "2026-12-29T04:41:20Z",
+      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-trump-taiwan-tlqj/28dc-trump-taiwan-tlqj-master1050.jpg"
     },
     {
       "sourceId": "nytimes",
       "source": "纽约时报",
       "language": "zh",
       "category": "world",
-      "title": "美国是如何试图推翻古巴政府的",
-      "summary": "美军周一对哈瓦那发动军事打击，标志着特朗普政府推翻古巴政府的企图大幅升级。美国自今年1月以来一直对古巴实施燃料封锁，加剧了该国的人道主义危机。",
-      "url": "https://cn.nytimes.com/world/20261229/us-cuba-blockade/",
-      "publishedAt": "2026-12-29T12:00:00Z",
-      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-Cuba-WTK-bptw/11int-Cuba-WTK-bptw-thumbLarge.jpg"
-    },
-    {
-      "sourceId": "nytimes",
-      "source": "纽约时报",
-      "language": "zh",
-      "category": "world",
-      "title": "关于美国军事打击古巴，你需要了解的",
-      "summary": "特朗普称打击旨在消除古巴“进攻性无人机和导弹项目”，但没有公开证据证明古巴打算利用遇袭的军事设施攻击美国。民主党人强烈反对袭击，大多数世界领导人也表示不赞同。",
-      "url": "https://cn.nytimes.com/world/20261229/cuba-us-attack-strikes/",
-      "publishedAt": "2026-12-29T12:00:00Z",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28cuba-live-wtk-0001/28cuba-live-wtk-0001-thumbLarge.jpg"
-    },
-    {
-      "sourceId": "nytimes",
-      "source": "纽约时报",
-      "language": "zh",
-      "category": "world",
-      "title": "新加坡对Megaspeed提起刑事诉讼",
-      "summary": "检方指控Megaspeed与另一家公司合谋“非法转移”装有英伟达芯片的服务器，涉案金额超1.6亿美元。此举标志着新加坡在打击美国技术转移方面的行动显著升级。",
-      "url": "https://cn.nytimes.com/business/20261229/singapore-megaspeed-charges/",
-      "publishedAt": "2026-12-29T12:00:00Z",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28biz-megaspeed-charges-gflq/28biz-megaspeed-charges-gflq-thumbLarge.jpg"
-    },
-    {
-      "sourceId": "nytimes",
-      "source": "纽约时报",
-      "language": "zh",
-      "category": "world",
-      "title": "台湾称特朗普涉台言论“错误”",
-      "summary": "特朗普在谈及芯片法案时将台湾表述为中国的一部分，台湾外交部予以驳斥，称台湾和北京“互不隶属”，并表示特朗普的言论无助于台北与华盛顿之间的合作。",
-      "url": "https://cn.nytimes.com/world/20261229/taiwan-trump-china-chips/",
-      "publishedAt": "2026-12-29T12:00:00Z",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-taiwan-trump-cmhv/28int-taiwan-trump-cmhv-thumbLarge.jpg"
+      "title": "在深圳华强北，一个中国梦和一个美国难题",
+      "summary": "深圳华强北电子市场见证了许多中国劳动者的抱负与坚韧。而在批评者眼中，这里是敏感技术贸易失控的象征。 Qilai Shen for The New York Times 在中国南方城市深圳一个巨大电子市场里的小摊位上，蒂娜·程（音）正在推销含有美国英伟达和英特尔公司所造强大芯片的产品。 “对我来说，这里是一个普通人可以大展身手、追逐梦想的地方，”蒂娜·程日前在她简陋的摊位上销售高端显卡时说。 这也是许多中国人眼中的华强北，这里是深圳的一个街区，林立着数以千计的摊位，小企业主们在这里兜售电路板、芯片和其他零部件，希望有一天能发家致富。 华强北被公认为全球最大的电子市场，一座专门为它建的博物馆强调了这种白手起家的精神，宣称：“勇者追梦，一…",
+      "url": "https://cn.nytimes.com/china/20261229/china-russia-shenzhen-chips/?utm_source=RSS",
+      "publishedAt": "2026-12-28T22:54:25Z",
+      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-china-dispatch-glzh/10int-china-dispatch-glzh-master1050.jpg"
     },
     {
       "sourceId": "one",
@@ -1183,72 +1216,6 @@
       "url": "https://daily.zhihu.com/story/9795003",
       "publishedAt": "2026-12-28T16:00:00Z",
       "image": "https://picx.zhimg.com/v2-36ccf4dc063140f77356b1d87268d8af.jpg?source=8673f162"
-    },
-    {
-      "sourceId": "nytimes",
-      "source": "纽约时报",
-      "language": "zh",
-      "category": "world",
-      "title": "特朗普称美国已对古巴发动军事打击",
-      "summary": "特朗普称美军摧毁了哈瓦那一处军事设施和海军造船厂。他还警告古巴，若进行报复，美军将发动进一步袭击。这是特朗普政府推翻古巴共产主义政权行动的一次重大升级。",
-      "url": "https://cn.nytimes.com/world/20261228/heres-the-latest/",
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-cuba-live-headerlaunch-fczl/22int-cuba-live-headerlaunch-fczl-thumbLarge.jpg"
-    },
-    {
-      "sourceId": "nytimes",
-      "source": "纽约时报",
-      "language": "zh",
-      "category": "world",
-      "title": "超微电脑如何成为中国芯片走私的后门",
-      "summary": "美国和台湾当局指控超微电脑员工利用接触英伟达技术的便利向中国提供芯片，新加坡另一起相关案件也围绕超微电脑的服务器展开。英伟达与超微的关系面临更多审视和质疑。",
-      "url": "https://cn.nytimes.com/technology/20261228/nvidia-supermicro-chip-smuggling/",
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "image": "https://static01.nyt.com/images/2026/12/23/business/00biz-supermicro-SUB/00biz-supermicro-SUB-thumbLarge.jpg"
-    },
-    {
-      "sourceId": "nytimes",
-      "source": "纽约时报",
-      "language": "zh",
-      "category": "world",
-      "title": "特朗普称不会签署AI芯片管制法案",
-      "summary": "该法案已获两党压倒性多数通过，即使他不签署预计也将生效成为法律。特朗普在社交媒体上发帖称法案没有必要，会严重损害与中国的关系。北京已谴责这项立法并誓言反制。",
-      "url": "https://cn.nytimes.com/usa/20261228/trump-says-he-will-not-sign-ai-chip-bills/",
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27dc-trump-chips-gvwt/27dc-trump-chips-gvwt-thumbLarge.jpg"
-    },
-    {
-      "sourceId": "nytimes",
-      "source": "纽约时报",
-      "language": "zh",
-      "category": "world",
-      "title": "美国加强芯片管制将扩大AI领先优势",
-      "summary": "西方评估显示美国公司最先进的模型领先中国约六个月。据前官员、外部专家以及《纽约时报》的一项分析，强化出口管制预计将使这一优势至少再扩大两个月。",
-      "url": "https://cn.nytimes.com/usa/20261228/chip-crackdown-congress-china/",
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25dc-chips-cfzp/25dc-chips-cfzp-thumbLarge.jpg"
-    },
-    {
-      "sourceId": "nytimes",
-      "source": "纽约时报",
-      "language": "zh",
-      "category": "world",
-      "title": "中国如何窃取台湾芯片制造技术",
-      "summary": "台湾半导体产业成为北京机密行动的主要目标，情报机构和科技企业多管齐下：派遣间谍招募台湾芯片工程师、设立隐匿中资所有权的企业、通过转运或盗窃走私芯片和服务器。",
-      "url": "https://cn.nytimes.com/china/20261228/taiwan-chips-spies-smuggling-china-nvidia/",
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-china-taiwan-chips-01-kczm/25int-china-taiwan-chips-01-kczm-thumbLarge-v2.jpg"
-    },
-    {
-      "sourceId": "nytimes",
-      "source": "纽约时报",
-      "language": "zh",
-      "category": "world",
-      "title": "音乐剧《汉密尔顿》中国巡演未获批",
-      "summary": "该剧制作人表示，原定在上海和北京的演出尚未获批、香港演出被取消、其他三个大陆城市的演出初步许可也被撤回。《汉密尔顿》美国革命的主题可能在中国被视为“问题”。",
-      "url": "https://cn.nytimes.com/culture/20261228/hamilton-china-miranda-seller/",
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "image": "https://static01.nyt.com/images/2026/12/27/arts/27CUL-THEATER-NEWS/27CUL-THEATER-NEWS-thumbLarge.jpg"
     },
     {
       "sourceId": "one",
@@ -1326,17 +1293,6 @@
       "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
       "publishedAt": "2026-12-25T00:21:46Z",
       "image": "https://cdn.beekka.com/blogimg/asset/202612/bg2026122406.webp"
-    },
-    {
-      "sourceId": "nytimes",
-      "source": "纽约时报",
-      "language": "zh",
-      "category": "world",
-      "title": "美国接管委内瑞拉，一项“准殖民”计划",
-      "summary": "马杜罗政权倒台一年后，委内瑞拉实际上已成为美国的附庸国。特朗普边缘化该国民主反对派领导人，将民主过渡搁置一旁，把重心放在石油交易和私下达成的合同上。",
-      "url": "https://cn.nytimes.com/world/20261224/venezuela-trump-maduro-rodriguez-oil/",
-      "publishedAt": "2026-12-24T12:00:00Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00dc-venezuela-TOP1-hjcw/00dc-venezuela-TOP1-hjcw-thumbLarge.jpg"
     },
     {
       "sourceId": "ryf",
@@ -1443,7 +1399,7 @@
       "language": "zh",
       "category": "technology",
       "title": "求购Deepseek老股份额；求购月之暗面老股份额｜资情留言板第186期",
-      "summary": "资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。 本文是这个栏目的第186期。如果你对本文提到的相关的交易线索感兴趣，希望接触这些潜在的交易对手，或者如果你手中直接握有希望交易的资金或者资产，欢迎与我们联系。（邮箱：zcjy@36kr.com） 一、本月新增 1、求购Deepseek老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约5000万人民币 交易方式：直接老股交易，可以接受锚定份额和进入结构 联系方式：zcjy@36kr.com 2、求购月之暗面老股份额（预期…",
+      "summary": "资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。 本文是这个栏目的第186期。如果你对本文提到的相关的交易线索感���趣，希望接触这些潜在的交易对手，或者如果你手中直接握有希望交易的资金或者资产，欢迎与我们联系。（邮箱：zcjy@36kr.com） 一、本月新增 1、求购Deepseek老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约5000万人民币 交易方式：直接老股交易，可以接受锚定份额和进入结构 联系方式：zcjy@36kr.com 2、求购月之暗面老股份额（…",
       "url": "https://36kr.com/p/3989837206338560?f=rss",
       "publishedAt": "2026-12-31 17:03:01  +0800",
       "image": ""
