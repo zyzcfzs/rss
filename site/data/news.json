@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T08:17:27Z",
+  "updatedAt": "2027-01-01T09:17:39Z",
   "sources": [
     {
       "id": "kr",
@@ -8,7 +8,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T08:17:27Z"
+      "lastSuccess": "2027-01-01T09:17:39Z"
     },
     {
       "id": "xiaozhong",
@@ -16,7 +16,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T08:17:27Z"
+      "lastSuccess": "2027-01-01T09:17:39Z"
     },
     {
       "id": "ryf",
@@ -24,7 +24,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T08:17:27Z"
+      "lastSuccess": "2027-01-01T09:17:39Z"
     },
     {
       "id": "ssp",
@@ -32,14 +32,14 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T08:17:27Z"
+      "lastSuccess": "2027-01-01T09:17:39Z"
     },
     {
       "id": "one",
       "name": "ONE · 一个",
       "category": "world",
       "language": "zh",
-      "status": "ok",
+      "status": "cached",
       "lastSuccess": "2027-01-01T08:17:27Z"
     },
     {
@@ -47,7 +47,7 @@
       "name": "纽约时报",
       "category": "world",
       "language": "zh",
-      "status": "ok",
+      "status": "cached",
       "lastSuccess": "2027-01-01T08:17:27Z"
     },
     {
@@ -55,7 +55,7 @@
       "name": "知乎日报",
       "category": "world",
       "language": "zh",
-      "status": "ok",
+      "status": "cached",
       "lastSuccess": "2027-01-01T08:17:27Z"
     },
     {
@@ -63,7 +63,7 @@
       "name": "雪球热门",
       "category": "business",
       "language": "zh",
-      "status": "ok",
+      "status": "cached",
       "lastSuccess": "2027-01-01T08:17:27Z"
     },
     {
@@ -71,7 +71,7 @@
       "name": "联合早报",
       "category": "business",
       "language": "zh",
-      "status": "ok",
+      "status": "cached",
       "lastSuccess": "2027-01-01T08:17:27Z"
     },
     {
@@ -80,10 +80,32 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T08:17:27Z"
+      "lastSuccess": "2027-01-01T09:17:39Z"
     }
   ],
   "articles": [
+    {
+      "sourceId": "wsjw",
+      "source": "华尔街见闻",
+      "language": "zh",
+      "category": "business",
+      "title": "从“开门红”到“关门黑”！AI交易退潮，对冲基金或迎2022年以来最差年份",
+      "summary": "随着近年来主导金融市场的AI交易开始瓦解，对冲基金正走向2022年科技股重挫以来表现最差的一年，行业收益对AI板块的高度依赖随之暴露。 研究机构PivotalPath数据显示，2026年前11个月，对冲基金平均收益率仅为4.7%。2026年下半年，AI相关股票遭遇猛烈抛售，基金经理随之蒙受亏损。对冲基金收益与AI股票指数的相关性目前已升至历史最高水平。 行情在2026年的年中急转。2026年上半年，对冲基金平均上涨7.2%，创下2009年以来最佳上半年表现。7月底，Leopold Aschenbrenner旗下聚焦AI的对冲基金Situational Awareness险些爆仓。10月和11月抛售进一步加剧，多家多策略对冲基金受创。…",
+      "url": "https://wallstreetcn.com/articles/3789372",
+      "publishedAt": "2027-01-01T08:29:22Z",
+      "image": ""
+    },
+    {
+      "sourceId": "wsjw",
+      "source": "华尔街见闻",
+      "language": "zh",
+      "category": "business",
+      "title": "全球主权基金2026年减配美国，加码亚洲市场，对华投资翻四倍",
+      "summary": "全球主权财富基金的投向在2026年明显调整：投向美国的资金大幅回落，对中国的投资增至上年的四倍，亚洲其他市场和人工智能（AI）领域同步升温。 根据Global SWF周五（1月1日）发布的年度报告，主权财富基金及其他国有投资者今年向美国投入1070亿美元，占全部投资额的35%，低于2025年创纪录的1320亿美元和48%。美国仍是这类资金的最大投资目的地。 亚洲市场吸引力上升。对中国（含香港）的投资增至200亿美元，为上年的四倍；亚太发达市场获得的资金较2025年增长42%。包括AI在内的科技投资增至623亿美元，占国有投资者投资总额的五分之一。 整体投资保持活跃。国有投资者全年通过993笔交易投入3080亿美元，为有记录以来第二高…",
+      "url": "https://wallstreetcn.com/articles/3789373",
+      "publishedAt": "2027-01-01T08:25:15Z",
+      "image": ""
+    },
     {
       "sourceId": "zaobao",
       "source": "联合早报",
@@ -556,28 +578,6 @@
       "url": "https://wallstreetcn.com/articles/3789298",
       "publishedAt": "2026-12-31T22:00:39Z",
       "image": "https://wpimg-wscn.awtmt.com/5d46b986-e798-41eb-b6a2-bf6c931e30fd.png"
-    },
-    {
-      "sourceId": "wsjw",
-      "source": "华尔街见闻",
-      "language": "zh",
-      "category": "business",
-      "title": "哈塞特：特朗普相信沃什能“驾驭美联储内部各方”，2027年美国经济有望延续近3%增长",
-      "summary": "尽管特朗普刚刚将美联储称为美国“最危险的敌人”，但据白宫首席经济顾问透露，他对亲自选定的美联储主席沃什依然信心十足。 美东时间12月31日，美国白宫国家经济委员会主任凯文·哈塞特在接受CNBC采访时表示，特朗普相信沃什有能力协调美联储内部的政策分歧，即便总统未必认同美联储的每一项决定，美联储犯下重大错误的可能性也微乎其微。 面对美联储持续加息以及油价、铜价上涨带来的通胀压力，哈塞特依然看好2027年美国经济前景。他预计，随着大批新建工厂投入运营，以及企业赶在税收优惠到期前加快投资，美国经济有望延续今年前三季度接近3%的增长表现。 哈塞特还谈及近期备受市场关注的AI网络安全风险。他认为，随着政府和企业大举投入网络安全建设，当前风险已经…",
-      "url": "https://wallstreetcn.com/articles/3789346",
-      "publishedAt": "2026-12-31T21:29:20Z",
-      "image": "https://wpimg-wscn.awtmt.com/2d7ff823-7401-4d1c-8993-da8ae1816875.png"
-    },
-    {
-      "sourceId": "wsjw",
-      "source": "华尔街见闻",
-      "language": "zh",
-      "category": "business",
-      "title": "通胀担忧扼杀“圣诞行情”！美股年末四连跌，险创1996年以来最差收官日",
-      "summary": "2026年最后一个交易日，美股仍未能摆脱抛售压力，早盘三大股指的日内跌幅扩大至1%以上，盘中创1996年来最差年度收官日表现，午盘收窄部分跌幅，收盘时标普和纳指跌不足1%，道指跌近0.9%，均连续四个交易日收跌。此前市场期待的“圣诞行情”迟迟未能兑现，反而在年末最后几个交易日遭遇连续打击，截至收盘，年末收官日表现为创2015年来最差。 这轮回落并非单纯的年末获利了结。AI投资回报的不确定性、美联储释放的进一步加息信号、美国国债收益率走高，以及美伊紧张局势推升油价，共同削弱了投资者的风险偏好。尤其值得注意的是，2026年美股虽然仍有望录得年度上涨，但三大指数的年度涨幅均为四年来最低，标普500更面临自1957年以来首次四个月连跌。 主…",
-      "url": "https://wallstreetcn.com/articles/3789343",
-      "publishedAt": "2026-12-31T21:05:55Z",
-      "image": "https://wpimg-wscn.awtmt.com/a3409762-095a-43c6-be1d-5b336572c8f9.jpeg"
     },
     {
       "sourceId": "one",
