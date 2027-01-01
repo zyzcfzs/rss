@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T04:30:11Z",
+  "updatedAt": "2027-01-01T04:33:07Z",
   "sources": [
     {
       "id": "kr",
@@ -8,7 +8,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T04:30:11Z"
+      "lastSuccess": "2027-01-01T04:33:07Z"
     },
     {
       "id": "xiaozhong",
@@ -16,7 +16,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T04:30:11Z"
+      "lastSuccess": "2027-01-01T04:33:07Z"
     },
     {
       "id": "ryf",
@@ -24,7 +24,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T04:30:11Z"
+      "lastSuccess": "2027-01-01T04:33:07Z"
     },
     {
       "id": "ssp",
@@ -32,7 +32,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T04:30:11Z"
+      "lastSuccess": "2027-01-01T04:33:07Z"
     },
     {
       "id": "one",
@@ -40,7 +40,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T04:30:11Z"
+      "lastSuccess": "2027-01-01T04:33:07Z"
     },
     {
       "id": "nytimes",
@@ -48,7 +48,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T04:30:11Z"
+      "lastSuccess": "2027-01-01T04:33:07Z"
     },
     {
       "id": "zhihu",
@@ -56,7 +56,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T04:30:11Z"
+      "lastSuccess": "2027-01-01T04:33:07Z"
     },
     {
       "id": "xueqiu",
@@ -64,7 +64,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T04:30:11Z"
+      "lastSuccess": "2027-01-01T04:33:07Z"
     },
     {
       "id": "zaobao",
@@ -72,15 +72,15 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T04:30:11Z"
+      "lastSuccess": "2027-01-01T04:33:07Z"
     },
     {
-      "id": "ft",
-      "name": "华尔街日报",
+      "id": "wsjw",
+      "name": "华尔街见闻",
       "category": "business",
-      "language": "en",
+      "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T04:30:11Z"
+      "lastSuccess": "2027-01-01T04:33:07Z"
     }
   ],
   "articles": [
@@ -129,6 +129,17 @@
       "image": "https://dss0.zbstatic5.com/image/zaobao/63c0501cd0829023d0443ada6206ceb23c989393e942c7f0e8cd0fbc0606e44a.jpg?o=zbimg&oloc=se"
     },
     {
+      "sourceId": "wsjw",
+      "source": "华尔街见闻",
+      "language": "zh",
+      "category": "business",
+      "title": "Anthropic工程主管道歉：承认隐私处理失误，正在审查数据收集做法",
+      "summary": "Anthropic工程主管Rahul Patil就公司隐私处理失误公开道歉，并承诺发布隐私原则、审查供应商和自身数据收集。与此同时，公司正面对数据误传和隐藏设备扫描两方面的争议，后者已进入司法程序。 Anthropic 1月1日在社交平台X上发帖称，Patil表示，团队过去几天深入排查了用户隐私与反欺诈系统，发现了一些错误。Anthropic过去一周披露了两起隐私事件，他承认用户很可能先从别处得知消息，公司的沟通太慢。 Claude官网披露，聊天、项目和Artifact标题被意外发送给反欺诈供应商Sift，少数情况下还涉及移动端位置数据。部分产品受影响的时间最早可追溯至2024年6月。Anthropic称不应发送这些数据，正在修复问…",
+      "url": "https://wallstreetcn.com/articles/3789367",
+      "publishedAt": "2027-01-01T03:36:22Z",
+      "image": "https://wpimg-wscn.awtmt.com/3326210a-7b11-493c-8e04-511c5e64cae2.png"
+    },
+    {
       "sourceId": "zaobao",
       "source": "联合早报",
       "language": "zh",
@@ -140,6 +151,39 @@
       "image": "https://dss0.zbstatic5.com/image/zaobao/43e42cfad96fa0471670216e0725f8dc28e21a8c64c3b576c4619721fb7aeb57.jpg?o=zbimg&oloc=se"
     },
     {
+      "sourceId": "wsjw",
+      "source": "华尔街见闻",
+      "language": "zh",
+      "category": "business",
+      "title": "特斯拉亮出第三代“擎天柱”，全程自主无遥控、手部灵巧丝滑，网友：“真实得像在骗人”",
+      "summary": "2026年的最后一天，马斯克在社交媒体上放出了特斯拉迄今从未公开亮相的第三代人形机器人擎天柱（Optimus Gen 3）。 没有繁琐的发布会预热，特斯拉官方账号直接用一段实机演示视频刷屏了全球科技圈与资本市场。 画面中，这台新一代人形机器人不仅在绿茵场上踢起足球。 可以协作抬起笨重的沙发。 还能把杂货准确地分拣进箱子里。 随视频一同发布的官方声明特别强调没有远程操控： 你看到的一切都是完全自主的，没有远程操控（no teleop），完全依靠机器人自身的摄像头和机载AI算力运行。 如果说过去几年，外界对人形机器人的印象还停留在“概念玩具”阶段，那么Optimus Gen 3的跨年首秀，则正式拉开了特斯拉将“具身智能”推向大规模商业化…",
+      "url": "https://wallstreetcn.com/articles/3789360",
+      "publishedAt": "2027-01-01T03:25:20Z",
+      "image": "https://wpimg-wscn.awtmt.com/5f228ca2-bbc9-466a-b68d-e8d9305376c4.png"
+    },
+    {
+      "sourceId": "wsjw",
+      "source": "华尔街见闻",
+      "language": "zh",
+      "category": "business",
+      "title": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！",
+      "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
+      "url": "https://wallstreetcn.com/articles/3782813",
+      "publishedAt": "2027-01-01T03:19:17Z",
+      "image": "https://wdl-wscn.awtmt.com/07aeb3e7-f4ca-4207-befb-c987b3dc7011"
+    },
+    {
+      "sourceId": "wsjw",
+      "source": "华尔街见闻",
+      "language": "zh",
+      "category": "business",
+      "title": "“手机式改款”失灵，2027车企重回长周期",
+      "summary": "过去五年，中国汽车业跑得太快，快到我们几乎习惯了“一年改三回”的节奏、年年降价的硬件，以及装船出海就能赚回的毛利。 可走到2026年底，熟悉的剧本同时失灵了：前11个月国内乘用车少卖近500万辆，全行业利润率压到3.1%；车规内存一年暴涨超5倍，AI开始向汽车业“收税”；出口首破千万辆当口，欧盟封死混动配额，国内退税同步退坡。 曾经并肩狂奔的新势力座次碎裂，车企间的合纵连横带上了求生的紧迫；安全强标、L3权责与保险精算师把狂热拉回敬畏，增程、方盒子、豪华车与新能源重卡等战场也接连换庄。 告别把汽车当手机卖的五年后，留在牌桌上的每个人都得重新算账，回到造车最朴素的常识里。2027年不会更轻松，但穿过这场阵痛活下来的，才是中国汽车真正能…",
+      "url": "https://wallstreetcn.com/articles/3789366",
+      "publishedAt": "2027-01-01T03:17:51Z",
+      "image": "https://wpimg-wscn.awtmt.com/084efe3b-d4b6-4881-8be7-c97ab7d48172.png"
+    },
+    {
       "sourceId": "zaobao",
       "source": "联合早报",
       "language": "zh",
@@ -149,17 +193,6 @@
       "url": "https://www.zaobao.com/news/china/story20270101-10233041",
       "publishedAt": "2027-01-01T03:16:51Z",
       "image": "https://dss0.zbstatic5.com/image/zaobao/58716789a80b78c3c9891861649d00be6014b93488579b06645435196e2cbcc1.jpg?o=zbimg&oloc=se"
-    },
-    {
-      "sourceId": "ft",
-      "source": "华尔街日报",
-      "language": "en",
-      "category": "business",
-      "title": "The Toll of China’s Real-Estate Crisis, Told by Homeowners on the Ground",
-      "summary": "Five years in, property slump leaves deep scars on economy; ‘ordinary people pay the price’",
-      "url": "https://www.wsj.com/world/china/the-toll-of-chinas-real-estate-crisis-told-by-homeowners-on-the-ground-acea5c85",
-      "publishedAt": "2027-01-01T03:00:00Z",
-      "image": "https://images.wsj.net/im-44793993?size=1.333&width=1280"
     },
     {
       "sourceId": "zaobao",
@@ -195,6 +228,17 @@
       "image": ""
     },
     {
+      "sourceId": "wsjw",
+      "source": "华尔街见闻",
+      "language": "zh",
+      "category": "business",
+      "title": "四连涨强势收官！美元2026年涨超9%，创2015年来最强年度表现",
+      "summary": "美元以逾十年来最佳年度表现结束2026年。鹰派美联储、流入AI投资的资本和阶段性避险需求共同推高美元，市场正在评估这轮涨势能否延续至2027年。 周四是2026年最后一个交易日，彭博美元现货指数上涨0.2%，连续第四个交易日走高，创2025年3月以来新高，12月累计涨幅超过2%。衡量美元兑一篮子货币的美元指数全年累涨9.32%，为2015年以来最佳。 油价急升是周四当天的主要推手。油价上涨加剧通胀担忧，推高美债收益率，并巩固了美联储继续加息的预期。美联储最新会议纪要显示，明显多数决策者认为2027年需要进一步加息。非美货币普遍承压，欧元全年下跌10.23%，美元/日元升至163，市场对日本当局干预保持警惕。 展望2027年，部分投资…",
+      "url": "https://wallstreetcn.com/articles/3789358",
+      "publishedAt": "2027-01-01T02:21:52Z",
+      "image": "https://wpimg-wscn.awtmt.com/69a6f1aa-96cd-4ee2-8f55-7a869b53fa77.png"
+    },
+    {
       "sourceId": "zaobao",
       "source": "联合早报",
       "language": "zh",
@@ -204,6 +248,28 @@
       "url": "https://www.zaobao.com/news/china/story20270101-10232842",
       "publishedAt": "2027-01-01T02:15:01Z",
       "image": "https://dss0.zbstatic5.com/image/zaobao/858045713564b4385d6456c6c08a1dac0abe17fa57f4b0c728691650aa54e9d5.jpg?o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "wsjw",
+      "source": "华尔街见闻",
+      "language": "zh",
+      "category": "business",
+      "title": "存储“年末翻车”：DDR5合约价跌近10%，NAND两个月挫逾20%",
+      "summary": "受人工智能热潮推动而持续走高的内存芯片价格已经刹车，通用型DRAM停涨、主力产品DDR5转跌、NAND跌幅扩大，PC端需求疲软与库存高企正在传导至价格。 据韩国媒体《首尔经济日报》1月1日报道，市场研究机构DRAMeXchange数据显示，12月DDR5 16Gb芯片平均固定合约价为46美元，环比下跌9.8%。通用型DDR4合约价与上月持平，结束此前连续八个月的上涨。 NAND闪存跌势更急。通用型MLC NAND产品12月合约价环比下跌13.92%，较10月累计下跌20.8%。该品类价格在11月的时候刚刚出现23个月来首次下跌。 市场预期同步降温。DRAMeXchange母公司TrendForce下调了2027年第一季度PC DRA…",
+      "url": "https://wallstreetcn.com/articles/3789363",
+      "publishedAt": "2027-01-01T02:09:45Z",
+      "image": ""
+    },
+    {
+      "sourceId": "wsjw",
+      "source": "华尔街见闻",
+      "language": "zh",
+      "category": "business",
+      "title": "断返佣、堵黑市，电车八年旧账集中到期",
+      "summary": "作者 | 周智宇 2026年入冬以来，小红书和微博上密集冒出一类对比晒单。一张是二手车商发来的两三万元收车估价，另一张则是售后工位开出的五六万乃至十四万元动力电池维修报价。评论区点赞最高的一句自嘲写着，“当年省下的油钱，全攒着给电池当嫁妆了”。 发帖的大多是2018年前后购入第一批纯电车的老车主，或是刚跑满16万公里质保线的高里程用户。有人面对购买两台旧车的换包报价进退两难，也有人翻出当年签下的“终身保养”协议想讨说法，导航过去却发现展厅玻璃门上早已贴了退网停业告示。 2026年年底最后一周，监管与渠道的几条新动态把这笔账摊到了台面上。2026年12月25日至26日，全国工业和信息化工作会议明确，2027年将实施新能源汽车动力电池数…",
+      "url": "https://wallstreetcn.com/articles/3789359",
+      "publishedAt": "2027-01-01T02:06:44Z",
+      "image": ""
     },
     {
       "sourceId": "xueqiu",
@@ -217,59 +283,26 @@
       "image": "https://xqimg.imedao.com/1a2ceff262316a653fc70f44.jpg!thumb.jpg"
     },
     {
-      "sourceId": "ft",
-      "source": "华尔街日报",
-      "language": "en",
+      "sourceId": "wsjw",
+      "source": "华尔街见闻",
+      "language": "zh",
       "category": "business",
-      "title": "The Bar for American Military Intervention Has Been Slipping for Decades",
-      "summary": "Legal experts say the Cuba strike flouts even the loose standards used by past presidents to justify interventions without congressional approval.",
-      "url": "https://www.wsj.com/politics/national-security/cuba-strike-trump-war-powers-c5966cea",
-      "publishedAt": "2027-01-01T02:00:00Z",
-      "image": "https://images.wsj.net/im-96510939?size=1.501&width=1280"
+      "title": "广州中院裁定：恒大地产集团破产",
+      "summary": "2026年12月31日，据全国企业破产重整案件信息网消息，广州中级人民法院发布的公告显示，法院于2026年8月21日裁定受理恒大地产集团有限公司破产清算一案，并指定清算组担任管理人。经专项审计及实际清查，恒大地产不能清偿到期债务，且资产不足以清偿全部债务，无人提出重整或和解申请。依照《中华人民共和国企业破产法》相关规定，广州中院于2026年12月31日裁定，宣告恒大地产集团有限公司破产。 2026年8月20日，广东省深圳市中级人民法院对被告单位恒大集团有限公司（恒大集团）、被告单位恒大地产集团有限公司（恒大地产）、被告人许家印案进行一审公开宣判：对恒大集团数罪并罚，判处罚金人民币88.2亿元；对恒大地产判处罚金人民币70亿元；对许家…",
+      "url": "https://wallstreetcn.com/articles/3789362",
+      "publishedAt": "2027-01-01T02:04:51Z",
+      "image": "https://wpimg-wscn.awtmt.com/48c5c703-0120-4852-9d62-83298078f98f.jpeg"
     },
     {
-      "sourceId": "ft",
-      "source": "华尔街日报",
-      "language": "en",
+      "sourceId": "wsjw",
+      "source": "华尔街见闻",
+      "language": "zh",
       "category": "business",
-      "title": "How the Global Economy Powered Right Through a Historic Oil Shock",
-      "summary": "Decades of efficiency gains have cushioned companies and consumers from history’s biggest oil shock",
-      "url": "https://www.wsj.com/business/energy-oil/how-the-global-economy-powered-right-through-a-historic-oil-shock-3108f10b",
-      "publishedAt": "2027-01-01T02:00:00Z",
-      "image": "https://images.wsj.net/im-39763773?size=1.499&width=1280"
-    },
-    {
-      "sourceId": "ft",
-      "source": "华尔街日报",
-      "language": "en",
-      "category": "business",
-      "title": "Why Miami Is the Epicenter of Medicaid’s Autism Spending Explosion",
-      "summary": "Nearly 1 in 10 Medicaid patients getting autism treatment in the U.S. are in Miami-Dade County. Fraud and ‘babysitting’ contribute to ‘total anomaly.’",
-      "url": "https://www.wsj.com/health/healthcare/autism-therapy-florida-miami-medicaid-24d48e2c",
-      "publishedAt": "2027-01-01T02:00:00Z",
-      "image": "https://images.wsj.net/im-04403888?size=0.750&width=1280"
-    },
-    {
-      "sourceId": "ft",
-      "source": "华尔街日报",
-      "language": "en",
-      "category": "business",
-      "title": "They Got Hooked on Farming in Videogames. Now They’re Trying to Do It for Real.",
-      "summary": "Super-realistic games have budding agriculture enthusiasts thinking they can do it for a living. ‘Good luck,’ say actual farmers.",
-      "url": "https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474",
-      "publishedAt": "2027-01-01T02:00:00Z",
-      "image": "https://images.wsj.net/im-97252952?size=1.000&width=1280"
-    },
-    {
-      "sourceId": "ft",
-      "source": "华尔街日报",
-      "language": "en",
-      "category": "business",
-      "title": "The Biggest U.S. Public Companies Have Become Job Destroyers",
-      "summary": "Even without a much-feared tsunami of AI-driven layoffs, it was a year of major upheaval for American office workers",
-      "url": "https://www.wsj.com/economy/jobs/the-biggest-u-s-public-companies-have-become-job-destroyers-cca673e6",
-      "publishedAt": "2027-01-01T02:00:00Z",
-      "image": ""
+      "title": "生活终将追上科技的速度",
+      "summary": "作者 | 松壑 回顾2026年的中国科技，几乎每个月都有登上头条的理由。 机器人在春晚舞台上打醉拳，大模型公司接连发布新模型，新能源汽车的出口比2025年翻了一倍多。11月，全国高技术制造业增加值增长18.3%。 普通人的生活走得似乎慢得多，2026年11月，社会消费品零售总额只增长了0.5%。 科技与生活之间还有多远，深圳的保洁员龙开柳有切身的体会。 50岁的湖南人龙开柳，在深圳做了3年平台保洁员。2026年3月起，她有时会和一台机器人搭档上门，由工程师随行照看。她清理厨房和卫生间，机器人在客厅收拾玩具和鞋子。刚开始，它叠被子还掌握不好重心，一个多月以后，她拎起被角一抖，它已经能夹住另一头。 图：家政服务中，机器人与保洁员一同作业…",
+      "url": "https://wallstreetcn.com/articles/3789361",
+      "publishedAt": "2027-01-01T02:03:33Z",
+      "image": "https://wpimg-wscn.awtmt.com/e94f4216-6e30-434c-b3b4-06978b4bd91b.jpeg"
     },
     {
       "sourceId": "xueqiu",
@@ -305,6 +338,28 @@
       "image": ""
     },
     {
+      "sourceId": "wsjw",
+      "source": "华尔街见闻",
+      "language": "zh",
+      "category": "business",
+      "title": "美债年末大抛售，10年期收益率逼近5.2%，创1999年来最高年终水平",
+      "summary": "2026年最后一个交易日，美国国债遭遇集中抛售，短期与长期收益率同步大幅上行。 12月31日，2年期至30年期所有主要美债收益率至少上行10个基点。10年期美债收益率大幅上行11基点，逼近5.2%，创下1999年以来的最高年终水平。 WisdomTree指出，10年期美债今年停留在5%上方的时间已创下2006年以来之最。 两年期美债收益率当日则跳升13个基点，报4.996%，创2024年5月以来新高，并逼近5%的强技术阻力位。 此前，美国政府宣布自1月1日起对精炼铜产品进口加征15%的关税，刺激铜价飙升；同时，报道称特朗普正考虑对伊朗发动新一轮重大军事打击，推动国际油价和黄金走高。 通胀预期升温之际，加之年末最后一个交易日市场流动性…",
+      "url": "https://wallstreetcn.com/articles/3789356",
+      "publishedAt": "2027-01-01T01:36:05Z",
+      "image": "https://wpimg-wscn.awtmt.com/5797940b-031b-41bf-ba36-fc32b52182d0.png"
+    },
+    {
+      "sourceId": "wsjw",
+      "source": "华尔街见闻",
+      "language": "zh",
+      "category": "business",
+      "title": "博道基金董事长莫泰山：A股权益投资将重回阿尔法时代",
+      "summary": "每年年初，博道基金董事长莫泰山都会发文总结过去，展望未来。这篇文章也成为了业内的一个阅读习惯。2027年元旦，莫泰山的新年展望再次如期而至。这次他对宏观经济、产业动向、投资前瞻和AI对人类社会的影响，都做了独到的分析总结，值得关注。全文如下： 2026年，A股市场跌宕起伏，上半年科技板块一枝独秀，气势如虹，下半年却迅速降温。受此影响，沪深300指数全年下跌了13.9%，市场参与者再次对“市场先生”的变化无常，多了一份切身体验。 宏观经济：稳中求进，负重前行 对于2027年，刚刚结束的中央经济工作会议提出，“坚持稳中求进工作总基调”，“把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策，主动适应引领新一轮科技革命和产…",
+      "url": "https://wallstreetcn.com/articles/3789364",
+      "publishedAt": "2027-01-01T01:15:13Z",
+      "image": ""
+    },
+    {
       "sourceId": "xueqiu",
       "source": "雪球热门",
       "language": "zh",
@@ -325,28 +380,6 @@
       "url": "https://xueqiu.com/2548054263/423084575",
       "publishedAt": "2027-01-01T01:05:03Z",
       "image": "https://xqimg.imedao.com/1a2cec6d04d15e253fefbec0.png!thumb.jpg"
-    },
-    {
-      "sourceId": "ft",
-      "source": "华尔街日报",
-      "language": "en",
-      "category": "business",
-      "title": "How Warren Buffett Learned to Face Death in His Final Years",
-      "summary": "‘It was a life lesson’ says a close friend, who was comforted by the famed investor’s evolution",
-      "url": "https://www.wsj.com/business/how-warren-buffett-learned-to-face-death-in-his-final-years-c881f20d",
-      "publishedAt": "2027-01-01T01:00:00Z",
-      "image": "https://images.wsj.net/im-04676956?size=0.800&width=1280"
-    },
-    {
-      "sourceId": "ft",
-      "source": "华尔街日报",
-      "language": "en",
-      "category": "business",
-      "title": "In Ukraine’s Kill Zone, a Soldier’s Medic Is Whoever Happens to Be Next to Him",
-      "summary": "The war’s sprawling no man’s land has transformed battlefield medicine, with medics using drones and phones to carry out procedures remotely",
-      "url": "https://www.wsj.com/world/europe/in-ukraines-kill-zone-a-soldiers-medic-is-whoever-happens-to-be-next-to-him-5b36f6f8",
-      "publishedAt": "2027-01-01T01:00:00Z",
-      "image": "https://images.wsj.net/im-20830513?size=1.333&width=1280"
     },
     {
       "sourceId": "xueqiu",
@@ -393,81 +426,70 @@
       "image": "https://xqimg.imedao.com/1a2cc9c605814f1d3fba51a3.png"
     },
     {
-      "sourceId": "ft",
-      "source": "华尔街日报",
-      "language": "en",
+      "sourceId": "wsjw",
+      "source": "华尔街见闻",
+      "language": "zh",
       "category": "business",
-      "title": "Before the U.S. Strike, Cuba’s Tourism Industry Was Already in Free Fall",
-      "summary": "A lifeline for Cubans and a key source of cash for the regime, tourism had fallen nearly 90% from its 2018 peak",
-      "url": "https://www.wsj.com/world/americas/before-the-u-s-strike-cubas-tourism-industry-was-already-in-free-fall-48d1ce60",
-      "publishedAt": "2027-01-01T00:00:00Z",
-      "image": "https://images.wsj.net/im-73235237?size=1.501&width=1280"
+      "title": "美股四连跌收官2026、标普全年仍涨6%，油价与美铜暴涨，通胀预期重挫美债，美元全年涨超9%",
+      "summary": "美国总统特朗普宣布对进口精炼铜加征阶梯关税，叠加媒体曝光其正考虑恢复对伊朗大规模军事打击，2026年最后一个交易日通胀预期再度升温。 国际油价与铜价大幅飙升，美债遭遇抛售、收益率跳升，美元走强；年末清淡成交放大了股市跌幅，美股以连续第四个交易日下跌结束全年。 周四截至收盘，标普500报7,265.61点，跌0.90%；纳斯达克综合指数报24,493.17点，跌0.96%；道琼斯工业平均指数报49,520.78点，跌0.88%。标普500十一大板块十跌一涨，工业板块跌1.48%、房地产板块跌1.45%领跌，能源板块涨0.31%为唯一上涨板块。 2026年最后一个美股交易日，市场同时面对中东军事升级风险与贸易关税加码。两条消息都指向更高…",
+      "url": "https://wallstreetcn.com/articles/3789302",
+      "publishedAt": "2026-12-31T23:30:41Z",
+      "image": "https://wpimg-wscn.awtmt.com/9c98d8f2-8dda-4423-984c-362aab9bf839.png"
     },
     {
-      "sourceId": "ft",
-      "source": "华尔街日报",
-      "language": "en",
+      "sourceId": "wsjw",
+      "source": "华尔街见闻",
+      "language": "zh",
       "category": "business",
-      "title": "The Unexpected Pleasures of a Terrible Hangover",
-      "summary": "Why the physical pain and emotional reckoning of the morning after offer a rare, brutally honest window into who we really are",
-      "url": "https://www.wsj.com/lifestyle/new-years-hangover-pleasure-5b3111b9",
-      "publishedAt": "2027-01-01T00:00:00Z",
-      "image": "https://images.wsj.net/im-67234436?size=1.231&width=1280"
+      "title": "长江证券：黄金牛市尚未终结，2027年一季度或筑底，布局不必等美联储降息",
+      "summary": "经历了从历史高点回撤逾三成的剧烈调整后，黄金牛市结束了吗？长江证券认为，黄金新周期正在进入下半场，而下一轮行情的启动，可能早于美联储首次降息。 12月31日，长江证券王鹤涛、赵超、叶如祯团队发布贵金属行业2027年度投资策略报告《新周期下半场：黄金的压力测试与路径选择》，指出2026年金价深度回撤主要源于高实际利率、强美元与黄金ETF资金流出的共同冲击，支撑本轮黄金牛市的央行购金趋势依然稳固。 长江证券将美国经济弱衰退视为2027年的基准情景，预计金价有望在一季度震荡筑底，二季度迎来首轮修复。若美国10年期实际利率与美元同步回落、黄金ETF资金重新流入，年末金价基准区间约为3990至4600美元/盎司，中心情景约为4340美元/盎司…",
+      "url": "https://wallstreetcn.com/articles/3789355",
+      "publishedAt": "2026-12-31T23:30:20Z",
+      "image": "https://wpimg-wscn.awtmt.com/a8961e95-feba-4699-a426-30e31748897b.png"
     },
     {
-      "sourceId": "ft",
-      "source": "华尔街日报",
-      "language": "en",
+      "sourceId": "wsjw",
+      "source": "华尔街见闻",
+      "language": "zh",
       "category": "business",
-      "title": "Another Wild Week in AI",
-      "summary": "‘Humans are so stupid,’ says a Meta executive. Let’s stop this runaway train and prove him wrong.",
-      "url": "https://www.wsj.com/opinion/another-wild-week-in-ai-8367fc06",
-      "publishedAt": "2026-12-31T23:56:00Z",
-      "image": "https://opinion-images.wsj.net/im-88522651/?size=1.5005861664712778&width=1280"
+      "title": "华尔街见闻早餐FM-Radio | 2027年1月1日",
+      "summary": "华见早安之声 市场概述 美国精炼铜关税落地引发铜价飙升，美伊动武预期与霍尔木兹海峡油轮爆炸推动国际油价大涨6%至7%，能源成本上升叠加美联储鹰派预期推高美债收益率和美元，美股三大指数四连跌收官，盘中创1996年以来最差收官日；A股在网络安全与有色板块带动下收涨并守住3600点，港股半日市小幅收高，黄金白银反弹周四反弹、但全年大跌。 美股：道指跌0.88%报49520.78点，标普500跌0.90%报7265.61点，纳指跌0.96%报24493.17点，均四连跌收官。 A股：沪指涨0.76%报3610.97点，深成指涨1.68%报10497.77点，创业板指涨1.45%报2227.20点；成交1.32万亿元。 港股：半日市恒指涨0.…",
+      "url": "https://wallstreetcn.com/articles/3789352",
+      "publishedAt": "2026-12-31T23:13:11Z",
+      "image": "https://wdl-wscn.awtmt.com/2ed0c8c8-fb82-499d-b81c-3fd1de114eae"
     },
     {
-      "sourceId": "ft",
-      "source": "华尔街日报",
-      "language": "en",
+      "sourceId": "wsjw",
+      "source": "华尔街见闻",
+      "language": "zh",
       "category": "business",
-      "title": "Trump Plays With Fire on Taiwan",
-      "summary": "His recent comments suggest he is changing U.S. policy to favor China.",
-      "url": "https://www.wsj.com/opinion/donald-trump-taiwan-china-xi-jinping-683bfd71",
-      "publishedAt": "2026-12-31T23:34:00Z",
-      "image": "https://opinion-images.wsj.net/im-48608744/?size=1.4545454545454546&width=1280"
+      "title": "ChatGPT桌面版被曝偷传本地代码！OpenAI致歉并紧急修复，网友：为何还没被告破产？",
+      "summary": "即使开发者关闭了全部模型训练和分析选项，OpenAI旗下的ChatGPT桌面版仍会在本地Git仓库对话中，静默上传约1MB的明文代码改动。 12月31日，据安全研究机构Mooth的研究员Clark Holton披露，通过静态逆向工程与隔离虚拟机抓包测试，其确认macOS arm64平台上的ChatGPT桌面版（版本26.1218.102019）存在隐私开关失效问题。 即使开发者关闭了全部模型训练与本地分析选项，ChatGPT桌面版仍会在本地Git仓库对话中静默上传未提交的明文代码改动。 通过静态逆向工程与隔离虚拟机抓包测试，用户在关闭账户模型训练与本地遥测分析后，仅向聊天窗口发送一句“hi”，客户端便通过后台事件上传了未提交的源代码…",
+      "url": "https://wallstreetcn.com/articles/3789349",
+      "publishedAt": "2026-12-31T23:03:14Z",
+      "image": "https://wpimg-wscn.awtmt.com/7957959d-3986-4570-9d2f-7e64852f6e4c.png"
     },
     {
-      "sourceId": "ft",
-      "source": "华尔街日报",
-      "language": "en",
+      "sourceId": "wsjw",
+      "source": "华尔街见闻",
+      "language": "zh",
       "category": "business",
-      "title": "Why Colombia Sees Cuba Clearly",
-      "summary": "Terrorists allied with Havana killed the ambassador’s father.",
-      "url": "https://www.wsj.com/opinion/colombia-u-n-ambassador-mauricio-gaona-cuba-7c9c0a83",
-      "publishedAt": "2026-12-31T23:32:00Z",
-      "image": "https://opinion-images.wsj.net/im-92504725/?size=1.5005861664712778&width=1280"
+      "title": "2026年美股赢家输家大洗牌，能源股狂飙40%领跑，AI交易退烧、价值股逆袭",
+      "summary": "2026年的美股可谓跌宕起伏。 受伊朗战争影响，四大股指在3月下旬几乎同时触底（纳斯达克100指数下跌9%，标普500指数下跌7%），随后一路飙升。 罗素2000指数率先见顶，在8月中旬上涨24%，纳斯达克100指数在10月6日与标普500指数创下历史新高后也紧随其后，但随后人工智能的冲击使其在11月20日之前回落至接近平局。 最终收盘时，涨幅最高和最低的指数之间的差距仅为5点：纳斯达克100指数上涨7.8%，标普500指数上涨6.0%，罗素2000指数上涨5.6%，道琼斯指数上涨2.9%。 板块方面，伊朗战事冲击全球能源供应，推动能源股成为全年最大赢家，能源板块累涨约40%；医疗保健、必需消费品这类防御型板块两位数大涨。与之形成鲜…",
+      "url": "https://wallstreetcn.com/articles/3789347",
+      "publishedAt": "2026-12-31T23:02:53Z",
+      "image": "https://wpimg-wscn.awtmt.com/9da3b60f-86cc-47a0-af86-7b9f547f26b2.jpeg"
     },
     {
-      "sourceId": "ft",
-      "source": "华尔街日报",
-      "language": "en",
+      "sourceId": "wsjw",
+      "source": "华尔街见闻",
+      "language": "zh",
       "category": "business",
-      "title": "Chief Justice Urges ‘Mutual Respect’ Between Political Branches and Courts",
-      "summary": "In year-end report, John Roberts laments rise in threats against judges",
-      "url": "https://www.wsj.com/us-news/law/chief-justice-urges-mutual-respect-between-political-branches-and-courts-8afb5453",
-      "publishedAt": "2026-12-31T23:00:00Z",
-      "image": "https://images.wsj.net/im-28108498?size=1.000&width=1280"
-    },
-    {
-      "sourceId": "ft",
-      "source": "华尔街日报",
-      "language": "en",
-      "category": "business",
-      "title": "Trump Raises Tariffs on Canadian Autos to 35%",
-      "summary": "The move, while a step back from earlier threats, nevertheless risks major disruption for the sector and price increases for consumers",
-      "url": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754",
-      "publishedAt": "2026-12-31T22:54:00Z",
-      "image": "https://images.wsj.net/im-27823021?size=1.501&width=1280"
+      "title": "特朗普将加拿大汽车关税提高至35%，赴美扩产可享10%优惠税率",
+      "summary": "在新年到来之际，特朗普对汽车行业祭出关税“大棒”和投资“胡萝卜”。 当地时间12月31日，美国白宫发布两份由特朗普签署的总统公告，宣布将加拿大乘用车及核心汽车零部件的关税提高至35%，同时推出新的投资激励计划，鼓励汽车制造商扩大美国本土汽车及发动机产能。 根据新规，承诺扩大美国本土产能并获得批准的企业可享受关税减免，包括将部分进口产品的综合关税税率降至10%，或对符合美墨加协定（USMCA）条件的汽车，仅就其非美国含量部分征收20%的关税。优惠期限与美国本土新增产能的建设及形成周期挂钩，具体由美国商务部长确定。 特朗普还在公告中透露，美国与加拿大正接近达成一项贸易协议，但强调维持关税是确保加拿大留在谈判桌前的必要手段。 周四截至发稿…",
+      "url": "https://wallstreetcn.com/articles/3789351",
+      "publishedAt": "2026-12-31T22:21:18Z",
+      "image": "https://wpimg-wscn.awtmt.com/bea1d0cd-144e-4088-bb34-3ea9fbe501fe.png"
     },
     {
       "sourceId": "xueqiu",
@@ -481,17 +503,6 @@
       "image": ""
     },
     {
-      "sourceId": "ft",
-      "source": "华尔街日报",
-      "language": "en",
-      "category": "business",
-      "title": "Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.",
-      "summary": "Dollars in circulation surged after Ottawa advised keeping cash in case of AI-assisted cyberattacks on financial firms",
-      "url": "https://www.wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8",
-      "publishedAt": "2026-12-31T22:14:00Z",
-      "image": "https://images.wsj.net/im-50698695?size=1.578&width=1280"
-    },
-    {
       "sourceId": "xueqiu",
       "source": "雪球热门",
       "language": "zh",
@@ -503,37 +514,70 @@
       "image": ""
     },
     {
-      "sourceId": "ft",
-      "source": "华尔街日报",
-      "language": "en",
+      "sourceId": "wsjw",
+      "source": "华尔街见闻",
+      "language": "zh",
       "category": "business",
-      "title": "Steve Scalise’s Reflections for a GOP Minority",
-      "summary": "The first Trump term taught him to make the most of a majority while his party had it. Under Biden, he learned to prepare for the next shot.",
-      "url": "https://www.wsj.com/opinion/steve-scalises-reflections-for-a-gop-minority-bc19fdbb",
-      "publishedAt": "2026-12-31T18:35:00Z",
-      "image": "https://opinion-images.wsj.net/im-38995543/?size=1.5005861664712778&width=1280"
+      "title": "布油盘中涨超7%！特朗普被曝考虑再次大规模打击伊朗，后称尚未决定动武",
+      "summary": "美伊战事再现升级风险，油价在年末清淡交投中急升。 据媒体12月31日报道，美国和以色列官员透露，美国总统特朗普正考虑对伊朗发动新一轮大规模军事打击。特朗普政府官员已开会讨论相关选项，以色列军方处于高度戒备状态，但最终决定尚未作出，行动的时间和规模仍不明确。消息传出后，国际原油周四大反弹，布伦特原油盘中涨幅扩大到3.5%、后继续走高，黄金同步上涨。 报道称，以色列方面已收到美方可能发动大规模袭击的通报。特朗普的顾问们对恢复大规模作战是否有用意见不一，财政部长贝森特担心能源价格，副总统万斯则顾虑政治代价。另环球网此前报道，美国Axios新闻网12月29日援引两名美国消息人士报道，特朗普仍在考虑未来几周内恢复对伊朗的大规模军事行动。 油价…",
+      "url": "https://wallstreetcn.com/articles/3789298",
+      "publishedAt": "2026-12-31T22:00:39Z",
+      "image": "https://wpimg-wscn.awtmt.com/5d46b986-e798-41eb-b6a2-bf6c931e30fd.png"
     },
     {
-      "sourceId": "ft",
-      "source": "华尔街日报",
-      "language": "en",
+      "sourceId": "wsjw",
+      "source": "华尔街见闻",
+      "language": "zh",
       "category": "business",
-      "title": "What to Watch Out for in 2027",
-      "summary": "The AI boom, a French election and other known unknowns.",
-      "url": "https://www.wsj.com/opinion/what-to-watch-out-for-in-2027-80d77719",
-      "publishedAt": "2026-12-31T18:34:00Z",
-      "image": "https://opinion-images.wsj.net/im-83563291/?size=1.5005861664712778&width=1280"
+      "title": "哈塞特：特朗普相信沃什能“驾驭美联储内部各方”，2027年美国经济有望延续近3%增长",
+      "summary": "尽管特朗普刚刚将美联储称为美国“最危险的敌人”，但据白宫首席经济顾问透露，他对亲自选定的美联储主席沃什依然信心十足。 美东时间12月31日，美国白宫国家经济委员会主任凯文·哈塞特在接受CNBC采访时表示，特朗普相信沃什有能力协调美联储内部的政策分歧，即便总统未必认同美联储的每一项决定，美联储犯下重大错误的可能性也微乎其微。 面对美联储持续加息以及油价、铜价上涨带来的通胀压力，哈塞特依然看好2027年美国经济前景。他预计，随着大批新建工厂投入运营，以及企业赶在税收优惠到期前加快投资，美国经济有望延续今年前三季度接近3%的增长表现。 哈塞特还谈及近期备受市场关注的AI网络安全风险。他认为，随着政府和企业大举投入网络安全建设，当前风险已经…",
+      "url": "https://wallstreetcn.com/articles/3789346",
+      "publishedAt": "2026-12-31T21:29:20Z",
+      "image": "https://wpimg-wscn.awtmt.com/2d7ff823-7401-4d1c-8993-da8ae1816875.png"
     },
     {
-      "sourceId": "ft",
-      "source": "华尔街日报",
-      "language": "en",
+      "sourceId": "wsjw",
+      "source": "华尔街见闻",
+      "language": "zh",
       "category": "business",
-      "title": "How Jihadists Understand the Quran",
-      "summary": "The men who murdered churchgoers in Mozambique weren’t ‘extremists.’ They were literalists.",
-      "url": "https://www.wsj.com/opinion/how-jihadists-misuse-the-quran-to-justify-killing-0133a075",
-      "publishedAt": "2026-12-31T18:34:00Z",
-      "image": "https://opinion-images.wsj.net/im-17025809/?size=1.4988290398126465&width=1280"
+      "title": "通胀担忧扼杀“圣诞行情”！美股年末四连跌，险创1996年以来最差收官日",
+      "summary": "2026年最后一个交易日，美股仍未能摆脱抛售压力，早盘三大股指的日内跌幅扩大至1%以上，盘中创1996年来最差年度收官日表现，午盘收窄部分跌幅，收盘时标普和纳指跌不足1%，道指跌近0.9%，均连续四个交易日收跌。此前市场期待的“圣诞行情”迟迟未能兑现，反而在年末最后几个交易日遭遇连续打击，截至收盘，年末收官日表现为创2015年来最差。 这轮回落并非单纯的年末获利了结。AI投资回报的不确定性、美联储释放的进一步加息信号、美国国债收益率走高，以及美伊紧张局势推升油价，共同削弱了投资者的风险偏好。尤其值得注意的是，2026年美股虽然仍有望录得年度上涨，但三大指数的年度涨幅均为四年来最低，标普500更面临自1957年以来首次四个月连跌。 主…",
+      "url": "https://wallstreetcn.com/articles/3789343",
+      "publishedAt": "2026-12-31T21:05:55Z",
+      "image": "https://wpimg-wscn.awtmt.com/a3409762-095a-43c6-be1d-5b336572c8f9.jpeg"
+    },
+    {
+      "sourceId": "wsjw",
+      "source": "华尔街见闻",
+      "language": "zh",
+      "category": "business",
+      "title": "2026收官日油价狂飙！布油单日飙升7%，美油大涨近6%，双创五年最大年度涨幅",
+      "summary": "受美国总统特朗普被曝正权衡对伊朗发动新一轮大规模军事打击的消息刺激，全球原油基准价格在2026年全年创下五年来最大年度涨幅。 12月31日截至收盘，WTI 2月原油期货收涨4.51美元，涨幅5.91%，报80.87美元/桶；布伦特原油日内涨幅一度达7.0%，报90.23美元/桶。 与此同时，欧洲天然气期货价格周四上涨逾4%，全年价格水平接近去年同期的两倍。 据报道，特朗普在周四与以色列记者Barak Ravid的简短通话中表示，尚未决定是否再次对伊朗动武，称“我不能告诉你。我们还没有作出决定。目前还没有决定。” 伊朗外交部长Abbas Araghchi则强硬回应，称伊朗已“做好战争准备”，警告美方不要发出威胁。 在2026年最后一个…",
+      "url": "https://wallstreetcn.com/articles/3789348",
+      "publishedAt": "2026-12-31T20:46:04Z",
+      "image": "https://wpimg-wscn.awtmt.com/e861775c-63e1-4f85-91e5-42ab34b9da0e.png"
+    },
+    {
+      "sourceId": "wsjw",
+      "source": "华尔街见闻",
+      "language": "zh",
+      "category": "business",
+      "title": "比特币年内重挫42%，2027年恐难翻身？美联储加息、量子计算威胁挥之不去，渣打将目标价砍半",
+      "summary": "经历了四年来最惨淡的一年后，比特币在2027年可能仍难摆脱低迷走势，美联储加息和量子计算技术的快速突破正成为压制其价格的两大风险。 据路透社12月18日报道，多位分析师和加密货币行业高管预计，宏观经济和网络安全风险将在2027年持续拖累比特币表现。受美联储加息、AI交易剧烈波动以及量子计算威胁日益加剧等因素影响，比特币2026年以来已累计下跌约42%，势将创下2022年以来最差年度表现。 尽管多位分析师仍预计比特币将在2027年迎来复苏，但华尔街机构已大幅下调此前的乐观预期。渣打银行将2027年底比特币目标价直接砍半至10万美元，TD Cowen也将同期目标价下调逾三分之一，均明显低于2025年创下的12.6万美元以上的历史高点。…",
+      "url": "https://wallstreetcn.com/articles/3789345",
+      "publishedAt": "2026-12-31T20:45:59Z",
+      "image": "https://wpimg-wscn.awtmt.com/b6d74f1e-db34-48ed-b054-b6383fe1d39e.png"
+    },
+    {
+      "sourceId": "wsjw",
+      "source": "华尔街见闻",
+      "language": "zh",
+      "category": "business",
+      "title": "Gamma“缓冲垫”消失，美股直面宏观风险，标普跌破7300点或引发年末抛售",
+      "summary": "美股迎来2026年最后一个交易日，恰逢期权市场的“减震器”失灵，地缘政治和通胀风险却再度升温。 12月31日，彭博分析师Michael Ball撰文指出，随着负Gamma敞口扩大，美股对宏观风险的敏感性正在上升，年末最后一个交易日或将迎来剧烈震荡。 一方面，美国铜关税政策落地引发铜价飙升，美联储会议纪要进一步强化鹰派立场，叠加美国可能再次军事打击伊朗的担忧，市场风险偏好面临多重考验。另一方面，标普500指数净Gamma敞口已于周三转负，做市商的对冲行为正从抑制波动转向放大波动。 眼下，7300点成为标普500指数的关键防线。一旦有效跌破这一水平并向7250点靠拢，美股可能面临一场更为无序的年末抛售。 不过，随着周四一批期权合约到期，…",
+      "url": "https://wallstreetcn.com/articles/3789342",
+      "publishedAt": "2026-12-31T18:45:29Z",
+      "image": "https://wpimg-wscn.awtmt.com/3a0f1363-5f87-49a8-82ca-4561143ac239.png"
     },
     {
       "sourceId": "one",
@@ -635,15 +679,15 @@
       "image": "https://pic1.zhimg.com/v2-0b850fd20ef3b3420065511325c341f1.jpg?source=8673f162"
     },
     {
-      "sourceId": "ft",
-      "source": "华尔街日报",
-      "language": "en",
+      "sourceId": "wsjw",
+      "source": "华尔街见闻",
+      "language": "zh",
       "category": "business",
-      "title": "The U.S. Has Banned Chinese Cars. Here Are Five Things to Know",
-      "summary": "The ban, which Trump signed into law, blocks sales in the U.S. for 15 years for national-security reasons; many car buyers wanted imports to lower prices",
-      "url": "https://www.wsj.com/business/autos/the-u-s-has-banned-chinese-cars-here-are-five-things-to-know-264102bd",
-      "publishedAt": "2026-12-31T15:34:00Z",
-      "image": "https://images.wsj.net/im-97798924?size=1.559&width=1280"
+      "title": "报道：英伟达拟投68亿美元支持三星电机建厂，加码AI芯片先进封装基板产能",
+      "summary": "AI算力竞赛持续升温，英伟达正将巨额资金投向芯片供应链上游，以确保关键零部件的供应。 12月31日，据《韩国经济日报》报道，英伟达计划投资约9万亿韩元（约合68亿美元），支持三星电机（Samsung Electro-Mechanics）扩大先进半导体封装基板产能。 据报道，这笔资金将用于支持三星电机在韩国世宗和釜山建设新工厂，生产用于AI芯片的先进封装基板。 若消息属实，这将是英伟达首次被披露向三星电机两座工厂提供资金支持的具体规模。 此前，双方已于11月宣布扩大合作，但并未公布投资金额。 《韩国经济日报》未披露消息来源，也未说明这笔资金将以何种形式提供。截至目前，英伟达和三星电机均未证实上述投资金额。 三年内将封装基板产能提升至2…",
+      "url": "https://wallstreetcn.com/articles/3789339",
+      "publishedAt": "2026-12-31T15:55:17Z",
+      "image": ""
     },
     {
       "sourceId": "xueqiu",
