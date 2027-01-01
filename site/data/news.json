@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T12:17:39Z",
+  "updatedAt": "2027-01-01T13:17:38Z",
   "sources": [
     {
       "id": "kr",
@@ -8,7 +8,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T12:17:39Z"
+      "lastSuccess": "2027-01-01T13:17:38Z"
     },
     {
       "id": "xiaozhong",
@@ -16,7 +16,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T12:17:39Z"
+      "lastSuccess": "2027-01-01T13:17:38Z"
     },
     {
       "id": "ryf",
@@ -24,7 +24,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T12:17:39Z"
+      "lastSuccess": "2027-01-01T13:17:38Z"
     },
     {
       "id": "ssp",
@@ -32,7 +32,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T12:17:39Z"
+      "lastSuccess": "2027-01-01T13:17:38Z"
     },
     {
       "id": "one",
@@ -80,7 +80,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T12:17:39Z"
+      "lastSuccess": "2027-01-01T13:17:38Z"
     }
   ],
   "articles": [
