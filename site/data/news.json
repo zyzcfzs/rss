@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T13:23:07Z",
+  "updatedAt": "2027-01-01T14:10:17Z",
   "sources": [
     {
       "id": "kr",
@@ -8,7 +8,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T13:23:07Z"
+      "lastSuccess": "2027-01-01T14:10:17Z"
     },
     {
       "id": "xiaozhong",
@@ -16,7 +16,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T13:23:07Z"
+      "lastSuccess": "2027-01-01T14:10:17Z"
     },
     {
       "id": "ryf",
@@ -24,7 +24,23 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T13:23:07Z"
+      "lastSuccess": "2027-01-01T14:10:17Z"
+    },
+    {
+      "id": "afe",
+      "name": "爱范儿",
+      "category": "technology",
+      "language": "zh",
+      "status": "ok",
+      "lastSuccess": "2027-01-01T14:10:17Z"
+    },
+    {
+      "id": "git",
+      "name": "Hello Github月刊",
+      "category": "technology",
+      "language": "zh",
+      "status": "ok",
+      "lastSuccess": "2027-01-01T14:10:17Z"
     },
     {
       "id": "ssp",
@@ -32,31 +48,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T13:23:07Z"
-    },
-    {
-      "id": "one",
-      "name": "ONE · 一个",
-      "category": "world",
-      "language": "zh",
-      "status": "cached",
-      "lastSuccess": "2027-01-01T08:17:27Z"
-    },
-    {
-      "id": "nytimes",
-      "name": "纽约时报",
-      "category": "world",
-      "language": "zh",
-      "status": "ok",
-      "lastSuccess": "2027-01-01T13:23:07Z"
-    },
-    {
-      "id": "zhihu",
-      "name": "知乎日报",
-      "category": "world",
-      "language": "zh",
-      "status": "cached",
-      "lastSuccess": "2027-01-01T08:17:27Z"
+      "lastSuccess": "2027-01-01T14:10:17Z"
     },
     {
       "id": "xueqiu",
@@ -64,15 +56,15 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T13:23:07Z"
+      "lastSuccess": "2027-01-01T14:10:17Z"
     },
     {
       "id": "zaobao",
       "name": "联合早报",
       "category": "business",
       "language": "zh",
-      "status": "cached",
-      "lastSuccess": "2027-01-01T08:17:27Z"
+      "status": "ok",
+      "lastSuccess": "2027-01-01T14:10:17Z"
     },
     {
       "id": "wsjw",
@@ -80,7 +72,31 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T13:23:07Z"
+      "lastSuccess": "2027-01-01T14:10:17Z"
+    },
+    {
+      "id": "zhihu",
+      "name": "知乎日报",
+      "category": "business",
+      "language": "zh",
+      "status": "ok",
+      "lastSuccess": "2027-01-01T14:10:17Z"
+    },
+    {
+      "id": "nytime",
+      "name": "纽约时报",
+      "category": "business",
+      "language": "zh",
+      "status": "ok",
+      "lastSuccess": "2027-01-01T14:10:17Z"
+    },
+    {
+      "id": "return",
+      "name": "Abnormal Returns",
+      "category": "business",
+      "language": "en",
+      "status": "ok",
+      "lastSuccess": "2027-01-01T14:10:17Z"
     }
   ],
   "articles": [
@@ -129,6 +145,61 @@
       "image": ""
     },
     {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "打造“无烟一代” 英国禁2009年或之后出生者买烟草",
+      "summary": "（伦敦法新电）英国旨在打造“无烟一代”的新法案正式生效。从星期五（1月1日）起，凡在2009年1月1日及之后出生者，都将无法在英国合法购买烟草。 这项于2026年4月通过的法案也禁止销售草本吸烟制品、手卷烟丝和卷烟纸，但不会处罚吸烟行为本身。 违规零售商将被当场罚款200英镑（约330新元）或面临起诉。替他人购买香烟的人也将面临罚款。 英国是欧洲首个落实此类措施的国家，也是继马尔代夫之后全球第二个推行“世代禁烟”的国家。英国卫生部长库珀形容这是具历史意义的里程碑。 由于英国合法烟草价格高昂，许多烟民转而购买走私烟、假烟，或自行卷烟。英国每年有7万5000人死于吸烟相关疾病，多数烟民从青少年时期就开始吸烟。 英国国家统计局（ONS）的…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270101-10234313",
+      "publishedAt": "2027-01-01T13:00:42Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/00ab0da23bd9a41c888206c24438064a87458f51d63bb5a4f5773b28f279d183?f=webp&o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "特朗普称海湖庄园受威胁 美情报机构未见古巴导弹",
+      "summary": "（华盛顿/哈瓦那综合电）美国总统特朗普称，曾接获以色列情报，指古巴无人机可能瞄准他位于佛罗里达州的海湖庄园。不过，美国情报机构尚未发现证据，支持特朗普有关古巴正研发可攻击美国本土导弹的说法，令美军空袭古巴的理据再受质疑。 特朗普星期四（12月31日）接受美国全国广播公司（NBC）访问时，证实早前有关以色列向美方提供情报的报道。他说，美方事先掌握情资，且具备强大防御能力，因此并未构成危险。但特朗普没有透露听取情报汇报的详情。 路透社此前引述三名知情人士报道，以色列情报显示，伊朗向古巴提供可能用于攻击美国的无人机；其中两人透露，海湖庄园或是潜在目标之一。 伊朗外交部发言人巴加埃星期四驳斥伊朗向古巴提供无人机及进攻性武器的说法，斥之为“彻…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270101-10234383",
+      "publishedAt": "2027-01-01T12:47:47Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/493569350174d6975ab21254f1db1c63475ee7d59ca2637c3f2ab0c5a5dec666?f=webp&o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "美国打击古巴凸显墨西哥湾航运风险",
+      "summary": "（阿灵顿讯）美伊冲突持续影响霍尔木兹海峡航运之际，美国对古巴的袭击暴露了又一关键航道墨西哥湾的脆弱性，进一步放大航运风险。 美国总统特朗普12月28日宣布美军对邻国古巴发动精准袭击，此举加剧美古关系紧张。 政治新闻网站Politico星期四（12月31日）报道，美国发动打击后，美国墨西哥湾沿岸地区作为全球能源供应方的地位日益重要；外界也因此担忧，源自当地的能源供应可能会对美国盟友变得更加昂贵。 律师事务所霍兰德奈特的石油行业律师诺伊说，无论是实际袭击还是市场对危机的担忧，只要关键航道面临威胁，都可能引发市场动荡，导致欧洲和亚洲等地的天然气成本飙升。 伊朗战争持续近一年来，供应商绕过处于冲突核心的霍尔木兹海峡，选择新航线。这虽然大幅拉…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270101-10234280",
+      "publishedAt": "2027-01-01T12:42:44Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/03aa4fbae641af3d02d051df8a29d7411f6e986a62a9f85113e51d62f0d7f9d9?f=webp&o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "土耳其数万人元旦集会 声援加沙吁结束暴力",
+      "summary": "土耳其数以万计的民众元旦清晨在伊斯坦布尔举行一年一度的声援加沙集会，呼吁结束加沙地带的暴力冲突。 法新社报道，这场星期五（1月1日）举行的集会，以“我们不会保持沉默，我们在加拉塔为巴勒斯坦发声”为口号。 据土耳其媒体报道，主办方、亲政府的保守派青年组织土耳其青年基金会称，集会吸引67万人参加。不过，从加拉塔大桥的无人机航拍画面来看，参与人数约为数万人。 示威者在完成晨祷后游行至加拉塔大桥，桥上悬挂着巨幅土耳其和巴勒斯坦旗帜。附近码头还竖立着一个高18米的充气卡通人物“汉达拉”（Handala），这个赤脚的巴勒斯坦难民儿童形象，经常出现在政治街头艺术作品中。 示威者高喊“世界保持沉默，加沙正在消亡”及“从河流到海洋，巴勒斯坦将获得自由…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270101-10235074",
+      "publishedAt": "2027-01-01T12:37:45Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/6f3ea8df06fe17ad0203336540be2c5815610cbb1c6a614a27a976f237089483?f=webp&o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "特朗普称暂无“迫在眉睫”打击伊朗计划 伊外长警告已备战",
+      "summary": "（华盛顿综合电）美国总统特朗普星期四（12月31日）晚称，伊朗“确实不守规矩”，但目前没有“迫在眉睫”的对伊打击计划。 特朗普在佛州海湖庄园参加新年聚会前，对记者说：“如果我准备采取行动，我是不会提前告诉你们的……目前没有什么迫在眉睫的行动，但伊朗的行为确实不规矩。” 当问及是否能在不派地面部队的情况下结束战争，特朗普说，他还没有作出任何承诺，拒绝透露后续行动计划。 此前美媒报道称，特朗普星期三与国安团队在海湖庄园商讨对伊发动新一轮空袭；国际油价隔天应声上涨超过5%。 阿拉格齐：伊朗已做好应战准备 未见美方诚意 伊朗外长阿拉格齐星期四警告美国，伊朗已在备战，而且有着充分的准备。 针对达成协议结束战争的可能性，阿拉格齐说，他并未看到美…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270101-10234000",
+      "publishedAt": "2027-01-01T11:31:53Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/ba89f916c37eb35e3c3fd1430e18e8a9015a0c79a79d130170196ecd8c6c3544?f=webp&o=zbimg&oloc=se"
+    },
+    {
       "sourceId": "xiaozhong",
       "source": "小众软件",
       "language": "zh",
@@ -138,6 +209,17 @@
       "url": "https://www.appinn.com/qbasically/",
       "publishedAt": "2027-01-01T11:26:34Z",
       "image": "https://eucf.appinn.net/wp-content/uploads/2027/01/qbasically-1991.jpg"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "美国再度动武威胁未消 伊朗下周主办区域外长会议",
+      "summary": "在美国可能对伊朗发动新一轮军事打击之际，伊朗宣布下周主办区域六国外长会议，推动区域内部对话，共商安全威胁及挑战。 伊朗官方通讯社星期五（1月1日）引述伊朗外交部发言人巴加埃说，伊朗一直积极推动区域国家增进互信及扩大合作，并将主办六国外长会议。 巴基斯坦、土耳其、埃及、沙特阿拉伯及卡塔尔的外长预计将前往德黑兰出席会议。其中，卡塔尔和巴基斯坦一直参与斡旋伊朗战事。会议的具体日期尚未公布。 美国总统特朗普星期四（12月31日）晚指责伊朗“行为不当”，但暗示美国暂时不会对伊朗发动新一轮袭击。美国多家媒体此前报道，特朗普正考虑再次对伊朗实施军事打击。 针对美国可能再次发动袭击的报道，伊朗外交部长阿拉格齐星期四警告，伊朗已做好应战准备。 他强调…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270101-10235010",
+      "publishedAt": "2027-01-01T11:07:50Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/c013814b37db95f0702b211d8f7f930762dd9a4e8823576abd947131f1c7e27f?f=webp&o=zbimg&oloc=se"
     },
     {
       "sourceId": "wsjw",
@@ -151,6 +233,50 @@
       "image": ""
     },
     {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "伊朗否认向古巴提供军事援助 驳斥美国空袭理由",
+      "summary": "伊朗坚决否认向古巴提供军事援助，驳斥美国有关伊朗向古巴提供无人机及派遣军事顾问的说法。美国此前援引相关指控，为空袭古巴辩护。 法新社报道，伊朗外交部发言人巴加埃星期四（12月31日）晚接受电视台访问时说：“他们声称古巴从伊朗获得无人机及所谓的进攻性武器。这完全是谎言。” 美军星期一（28日）空袭古巴首都哈瓦那一座海军造船厂。美国总统特朗普声称，这座造船厂内存放着威胁美国安全的无人机及鱼雷。 特朗普在空袭后说：“其中一些采用了新技术，我们正在调查这些技术的来源，可能来自伊朗。” 白宫也发表声明，援引相关报道，指伊朗可能提供攻击型无人机及派遣军事顾问，协助古巴发展无人机作战能力，引发美方担忧。 巴加埃断然否认伊朗参与其中，但强调任何国家…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270101-10234863",
+      "publishedAt": "2027-01-01T10:30:45Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/4d7e7bfa55e5b49cd87da63400fad3bddc76242a9e588e0ee9d76a6a1afdf74b?f=webp&o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "韩国选票短缺风波扩大 全球选举设备供应商遭调查",
+      "summary": "韩国去年6月地方选举因选票短缺引发争议，当局随后对中央选举管理委员会展开调查。媒体调查发现，业务遍及全球的韩国主要选举设备供应商Miru Systems也卷入调查，涉嫌行贿及违反采购合约。 三名知情人士向法新社证实，Miru是特别检察组调查的企业之一，韩国去年6月地方选举提前投票环节使用的选票打印机，正是由这家公司提供的。 检方告诉法新社，涉事企业的首席执行官星期四（12月31日）因涉嫌向中央选举管理委员会前秘书长金容熙行贿而接受调查。据称，金容熙2016年底卸任后，收到价值75万美元（约98万新元）的现金及贵重物品。 Miru尚未面对任何刑事指控，也未回应媒体有关调查的询问。 法新社通过比对检方披露的信息及大量采购合约，确认Mir…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270101-10234716",
+      "publishedAt": "2027-01-01T10:09:27Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/9f927ac416f42b2e715faeea77b04cff0e1018b380c6ef3e340955401c8d22b0?f=webp&o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "特朗普重启冷战反共法 查亲古巴势力掀言论自由担忧",
+      "summary": "（华盛顿综合电）美国总统特朗普下令联邦机构重启冷战时期的反共法令，调查与古巴共产主义政权有关联的个人及组织。此举引发外界担忧，认为白宫可能借机打压国内左翼异议人士，进一步压缩言论自由空间。 白宫星期四（12月31日）发布总统备忘录，要求司法部长与其他高级官员协商，评估涉及古巴政权的个人和组织是否须依据《共产党控制法》承担法律责任。备忘录也指示有关部门对相关对象优先执法，以维护国家安全。 《共产党控制法》由美国前总统艾森豪威尔于1954年冷战初期“红色恐慌”时期签署，旨在取缔美国共产党，并将加入从事共产主义活动的组织定为犯罪，违者最高可面临五年监禁及1万美元（约1万3000新元）罚款。 特朗普在社交媒体发文称，签署备忘录是为了防范美国…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270101-10233968",
+      "publishedAt": "2027-01-01T10:02:46Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/f8532288e733d06fc78f3509329ce95334ffe0f8c53a4d11cf4fdbe9ea967572?f=webp&o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "朝鲜新年展示导弹拦截能力 韩媒：金正恩去年公开活动次数创新高",
+      "summary": "朝鲜新年伊始便公开领导人金正恩视察重要军需工厂和造船厂的消息，宣称已在弹道导弹拦截技术上取得重大突破。专家分析，平壤此举意在展示自主国防技术及武器量产能力，并向美国释放威慑信号，表明朝鲜具备抵御空袭的能力，不同于古巴。 朝中社星期五（1月1日）报道，金正恩星期三（12月30日）视察一处重要军需工厂时说，该工厂研发生产的防空导弹系统于12月16日成功拦截多种型号的弹道导弹，命中率很高。 他还说，尽管拦截弹道导弹是一项技术难题，但朝鲜已取得关键突破，达到相当先进的军事技术水平。 朝中社也公开导弹生产线及数十枚导弹整齐排列的照片。 韩国统一研究院高级研究员洪珉分析，朝鲜详细公开导弹生产流程，意在凸显其已建立能够大规模生产防空导弹的现代化体…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270101-10233864",
+      "publishedAt": "2027-01-01T09:37:08Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/3b0c9f1b06ea33c0e9c935ca66dcd5a765fa7872540a8c55eb00cec0f201e138?f=webp&o=zbimg&oloc=se"
+    },
+    {
       "sourceId": "ssp",
       "source": "少数派",
       "language": "zh",
@@ -160,6 +286,17 @@
       "url": "https://sspai.com/post/122079",
       "publishedAt": "2027-01-01T09:00:00Z",
       "image": ""
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "乌克兰指俄军违反新年停火协议 已致六名平民死亡",
+      "summary": "俄乌双方互指对方违反新年停火协议。乌克兰军方称，自新年停火协议生效以来，俄罗斯军队发动的袭击已造成六名平民死亡、15人受伤。 路透社报道，乌克兰武装部队总参谋部星期五（1月1日）发文说，自2026年12月30日停火协议生效以来，截至星期五格林尼治标准时间上午6时（新加坡时间下午2时），乌军共记录到4681次无人机袭击、990次炮击及55次进攻行动。 乌军说：“乌克兰守军遵守停火协议，同时击退继续攻击我方阵地的敌军。” 俄罗斯星期四（12月31日）则称，俄方一直遵守停火协议，并指责乌克兰在停火期间发动了无人机和火炮袭击，称“已记录到共计420起违反停火的行为”。 迄今为止，俄乌双方在美国斡旋下举行谈判所取得的实质成果，仅限于冬季节庆期…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270101-10234386",
+      "publishedAt": "2027-01-01T08:46:14Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/0e505d19e386f3c32d627a0b0c010e7a63b696c3105b68b4b22178f7a3e323be?f=webp&o=zbimg&oloc=se"
     },
     {
       "sourceId": "wsjw",
@@ -188,55 +325,11 @@
       "source": "联合早报",
       "language": "zh",
       "category": "business",
-      "title": "中国大陆2026年电影总票房逾341亿人民币 同比下降逾三成",
-      "summary": "中国官方公布数据显示，2026年中国大陆电影总票房为341.1亿元（人民币，下同，65.2亿新元），城市院线观影人次为8.69亿，相比2025年分别下降34%和30%。",
-      "url": "https://www.zaobao.com/news/china/story20270101-10234217",
-      "publishedAt": "2027-01-01T08:05:34Z",
-      "image": ""
-    },
-    {
-      "sourceId": "zaobao",
-      "source": "联合早报",
-      "language": "zh",
-      "category": "business",
       "title": "金正恩观看新年演出 女儿亮相观礼席中央",
-      "summary": "朝鲜在平壤五一体育场举行大型新年庆祝活动，最高领导人金正恩与妻女出席活动，女儿金珠爱亮相观礼席中央，备受外界关注。",
-      "url": "https://www.zaobao.com/news/world/story20270101-10234098",
+      "summary": "朝鲜在平壤五一体育场举行大型新年庆祝活动，最高领导人金正恩与妻女出席活动，女儿金珠爱亮相观礼席中央，备受外界关注。 韩联社引述朝鲜媒体星期五（1月1日）报道，金正恩夫妇、金珠爱、朝鲜劳动党中央领导机构干部、平壤市民以及驻朝外交使团等昨晚出席了上述活动。 金正恩在活动致辞中说，面对摆在眼前的困难，我们勇敢无畏，对既定斗争目标坚定不移，取得了来之不易的成果，为这一年画上圆满句号。我们的尊严和国力进一步提升，在革新与创造的激流中，朝鲜式社会主义的前途更加广阔。 金正恩发表讲话的主席台上，金珠爱也一同亮相，身穿与金正恩款式相同的皮大衣。在庆祝演出的主席台观礼席上，金珠爱坐在金正恩与李雪主中间的位置。 金正恩去年公开活动次数创12年新高 女儿…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270101-10234098",
       "publishedAt": "2027-01-01T08:02:06Z",
-      "image": "https://dss0.zbstatic5.com/image/zaobao/fcc303cd19ef4634b86561628952d5199c15900d3261f632098fc90b6a1c9c2f.jpg?o=zbimg&oloc=se"
-    },
-    {
-      "sourceId": "zaobao",
-      "source": "联合早报",
-      "language": "zh",
-      "category": "business",
-      "title": "唐城坊羊年纪念币发售 财神机器人边跳舞边卖金币",
-      "summary": "2027新加坡羊年纪念币元旦日发售，吸引不少许多钱币收藏者，现场也首次引入互动型“小财神爷”机器人，可爱舞姿娱乐大众之余也为买家解疑答惑。",
-      "url": "https://www.zaobao.com/news/singapore/story20270101-10233789",
-      "publishedAt": "2027-01-01T08:00:47Z",
-      "image": "https://dss0.zbstatic5.com/image/zaobao/4b1fe75894174a2a721fe8cefc1063b159e13215b0301624223c0fc37597fddf.jpg?o=zbimg&oloc=se"
-    },
-    {
-      "sourceId": "zaobao",
-      "source": "联合早报",
-      "language": "zh",
-      "category": "business",
-      "title": "跑马埔路组屋走廊火患烧毁20衣物",
-      "summary": "组屋走廊的天花板和外墙被严重熏黑，空气中也有烧焦味（庄耿闻摄） 跑马埔路组屋发生火患，20件在走廊晾晒的衣服离奇烧毁，警方介入调查。 这起火患是于12月29日晚上约11时发生，地点在跑马埔路第681座组屋。 屋主胡赛（59岁，旅行业者）说，他在事发前半小时回到家，当时太太正在吃饭，不久后就看到外面走廊的灯开始闪烁并灭掉，过后太太看到外面突然起火而尖叫起来。他指当时火势不小，挂在外面的大约20件衣服都全部被烧毁。“警方一直调查至凌晨2点，市镇会人员隔天早上也有过来。” 延伸阅读 菜市路组屋火患 一人自行逃出后拒绝送院 疑用水晶油应急 神龛点灯杯突起火 胡赛透露，警方有询问他是否曾和邻居结怨，但他们在该处居住20年，邻居也是年长者，彼此…",
-      "url": "https://www.zaobao.com/news/singapore/story20270101-10233810",
-      "publishedAt": "2027-01-01T07:58:05Z",
-      "image": "https://dss0.zbstatic5.com/image/zaobao/b8a6ad2594b0a7e0bb1d8eb897c27e3fbe9cfcf1b027d4e6731581b0b6b9fafc.jpg?o=zbimg&oloc=se"
-    },
-    {
-      "sourceId": "zaobao",
-      "source": "联合早报",
-      "language": "zh",
-      "category": "business",
-      "title": "榜鹅组屋窗外晾衣架摆六盆栽 居民忧坠落砸人",
-      "summary": "男子申诉，有居民将数个盆栽放在窗外晾衣架上，担心一旦刮风下雨，盆栽掉落砸人。",
-      "url": "https://www.zaobao.com/news/singapore/story20270101-10233824",
-      "publishedAt": "2027-01-01T07:55:26Z",
-      "image": "https://dss0.zbstatic5.com/image/zaobao/024d09988c7031079b37f13e7d97aea5064ed094cef80f48b09227ffd94f9180.jpg?o=zbimg&oloc=se"
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/fcc303cd19ef4634b86561628952d5199c15900d3261f632098fc90b6a1c9c2f?f=webp&o=zbimg&oloc=se"
     },
     {
       "sourceId": "zaobao",
@@ -244,32 +337,10 @@
       "language": "zh",
       "category": "business",
       "title": "胡塞武装媒体称沙特空袭也门致10人死亡",
-      "summary": "也门媒体报道称，沙特阿拉伯在元旦当天对也门北部阿姆兰省发动空袭，造成10人死亡。",
-      "url": "https://www.zaobao.com/news/world/story20270101-10233958",
+      "summary": "也门媒体报道称，沙特阿拉伯在元旦当天对也门北部阿姆兰省发动空袭，造成10人死亡。 新华社引述马西拉电视台星期五（1月1日）报道，阿姆兰省的阿姆兰水泥厂附近一处住宅区被击中，已造成至少10人死亡、15人受伤。这个住宅区居住着水泥厂12户工人家庭。 2014年，胡塞武装夺取首都萨那，也门政府被迫迁至南部城市亚丁。2015年，沙特主导的多国联军介入也门冲突，支持也门政府打击胡塞武装。近期，沙特与胡塞武装互袭力度增强。",
+      "url": "https://www.zaobao.com.sg/news/world/story20270101-10233958",
       "publishedAt": "2027-01-01T07:35:20Z",
-      "image": ""
-    },
-    {
-      "sourceId": "zaobao",
-      "source": "联合早报",
-      "language": "zh",
-      "category": "business",
-      "title": "重庆汽车坠崖致二死三伤",
-      "summary": "中国重庆市官方通报，当地发生一起汽车坠崖事故，造成两人遇难、三人受伤。",
-      "url": "https://www.zaobao.com/news/china/story20270101-10233993",
-      "publishedAt": "2027-01-01T07:29:06Z",
-      "image": ""
-    },
-    {
-      "sourceId": "zaobao",
-      "source": "联合早报",
-      "language": "zh",
-      "category": "business",
-      "title": "元旦升旗典礼与赖清德零互动 郑丽文：愿再伸友善橄榄枝",
-      "summary": "台湾总统赖清德星期五（1月1日）出席在总统府举行的元旦升旗典礼，期间与在野的中国国民党主席郑丽文零互动。郑丽文则说，自上任以来多次公开向赖清德传达意愿盼能对话，她并愿再次伸出最友善的橄榄枝，张开双手，共同承担起台湾的未来。",
-      "url": "https://www.zaobao.com/news/china/story20270101-10233961",
-      "publishedAt": "2027-01-01T07:22:06Z",
-      "image": "https://dss0.zbstatic5.com/image/zaobao/368a7b05e118da07be85ae0b881b5b80f12cd83af7905af27e9074105f8bb0a9.jpg?o=zbimg&oloc=se"
+      "image": "https://www.zaobao.com.sg/_web2/assets/social-share.png"
     },
     {
       "sourceId": "wsjw",
@@ -287,22 +358,11 @@
       "source": "联合早报",
       "language": "zh",
       "category": "business",
-      "title": "Plaud部分用户云端资料遭未经授权访问 公司称暂未发现数据遭滥用",
-      "summary": "人工智能（AI）笔记公司Plaud有部分用户的云端工作区的特定文件遭网络入侵，成为近期一系列网络安全事件的最新受害者。",
-      "url": "https://www.zaobao.com/news/singapore/story20270101-10233879",
-      "publishedAt": "2027-01-01T07:15:54Z",
-      "image": "https://dss0.zbstatic5.com/image/zaobao/1c0ef875aa6eddfcb94f81c83c185076990d57b758c2fe10a1193ce98c91696c.jpg?o=zbimg&oloc=se"
-    },
-    {
-      "sourceId": "zaobao",
-      "source": "联合早报",
-      "language": "zh",
-      "category": "business",
       "title": "2027年元旦日 日本多地火患至少7人死",
-      "summary": "新华社引述日本媒体综合报道，2027年元旦日开始，日本多地发生住宅火灾，造成至少七人死亡。",
-      "url": "https://www.zaobao.com/news/world/story20270101-10233882",
+      "summary": "新华社引述日本媒体综合报道，2027年元旦日开始，日本多地发生住宅火灾，造成至少七人死亡。 据日本放送协会（NHK）援引消防部门消息报道，东京以南的横滨市（Yokohama）在元旦清晨发生祸患，有三人遇难。消防部门在当地时间清晨6时接到报警，称横滨南区一处住宅冒出火焰和浓烟。约30辆消防车及其他车辆赶赴现场，大火在一个半小时后基本被扑灭。 在日本中部的长野市（Nagano），凌晨1时左右，一名路人报警称一栋建筑起火。过后，消防人员在一栋两层住宅烧毁后的残骸中发现两具遗体，这个住宅原为一家三口居住。 警方表明，一名79岁的住户因烧伤被送往医院，另外两名家庭成员仍下落不明。警方正在确认遗体身份，并调查起火原因。 在日本东北部福岛县(Fu…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270101-10233882",
       "publishedAt": "2027-01-01T07:06:06Z",
-      "image": ""
+      "image": "https://www.zaobao.com.sg/_web2/assets/social-share.png"
     },
     {
       "sourceId": "xueqiu",
@@ -349,6 +409,28 @@
       "image": ""
     },
     {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "印度克什米尔地区村落上周日雪崩30死26人仍受困",
+      "summary": "印度政府星期五透露，在印度控制的克什米尔地区一个村庄在上周日（2026年12月27日）遭遇雪崩，紧急救援队连夜作业，已找到30具遗体，至少仍有26名当地居民被困。 风景如画的喜马拉雅地区正遭遇半个多世纪以来最严重的冬季风暴，自上周起，全区普降大雪和大雨。 星期日日深夜，一场大规模雪崩掩埋了偏远的谢赫村（GG Sheikh Village）。这个村靠近印度与巴基斯坦存在争议的边界，雪崩切断了它与外界的联系，导致灾情消息数天后才传到当局。 印度陆军星期五（2027年1月1日）在一份声明中说：“据初步评估，事发区域约有163人，其中107人已获救，已找到30具遗体，仍有26人失踪。” 印度国防部说，空军、陆军和当地救援人员已部署至现场，“…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270101-10233642",
+      "publishedAt": "2027-01-01T06:19:27Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/744e3a393da847864b52aa8bf3c137cc0b77588d8f244237985d339cf192b03f?f=webp&o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "特朗普委环保署长泽尔丁兼任驻联合国代理大使",
+      "summary": "美国总统特朗普委任环境保护署署长泽尔丁（Lee Zeldin）出任美国驻联合国代理大使，并继续兼任原有职位。 特朗普于星期四（2026年12月31日）在自家社媒Truth Social上宣布泽尔丁将接替沃尔兹（Michael Waltz）的职务；后者早前获特朗普委任，接过悬空已久的白宫新闻秘书一职。 特朗普做出宣布后，泽尔丁在社媒X平台发文称：“我们将毫不含糊地捍卫美国主权，强化同盟关系，直面对手，并追究联合国的责任，确保美国纳税人的每一分钱都得到交代。” 泽尔丁获任命之际，联合国正遭遇创立以来最严峻的危机之一，秘书长古特雷斯离任时没有继任者，这在联合国历史上是头一遭。负责决定继任人选的联合国安理会常任理事国美国、英国、法国、中国和…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270101-10233568",
+      "publishedAt": "2027-01-01T05:57:02Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/bc0eea88887fb1cd3f8bb13ab73f2a665539617ccf0bfeff9758a9bf3599c631?f=webp&o=zbimg&oloc=se"
+    },
+    {
       "sourceId": "wsjw",
       "source": "华尔街见闻",
       "language": "zh",
@@ -393,6 +475,50 @@
       "image": "https://wpimg-wscn.awtmt.com/d3c23de6-bbc7-4dd1-aaba-303f1b95f67f.png"
     },
     {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "特朗普：伊朗胡作非为 但美近期不会出手打击",
+      "summary": "美国总统特朗普称，伊朗一直在“胡作非为”，但美国近期不会再次发动袭击。 他星期四（2026年12月31日）抵达佛罗里达州海湖庄园参加跨年派对时对记者说：“我不会告诉你们我打算这么做。” 当被问及有关伊朗霍尔木兹海峡附近在当天早前发生爆炸的报道时，特朗普表示不知情。 他说：“他们在胡作非为”，但随后又重申“近期不会有行动”。 在特朗普表态前数小时，一名美国官员回应法新社，在全球迎接新年之际，美国并未在12月31日夜间对伊朗发动袭击。 《纽约时报》、Axios和《华尔街日报》此前报道，特朗普正考虑对伊朗发动新一轮大规模空袭，并于12月30日在海湖庄园召集国家安全团队开会讨论伊朗问题。 另据《纽约邮报》报道，特朗普在海湖庄园度过新年周末并…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270101-10233488",
+      "publishedAt": "2027-01-01T05:11:06Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/263ba9246162a5b3182e712b005e81808f496ace78c3f5e53595a1f127097dd3?f=webp&o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "纽森为加州死刑重犯减刑请求 遭州最高法院驳回",
+      "summary": "美国加利福尼亚州州长纽森要为该州所有死刑重犯减刑的请求，被加州最高法院驳回。 法新社星期五（2027年1月1日）报道，加州最高法院首席大法官格雷罗（Patricia Guerrero）已致函纽森，驳回了后者的请求。 纽森是在2026年11月宣称，将把加州所有死刑判决减为终身监禁，这使死刑问题再度成为美国舆论焦点。美国是少数仍保留死刑的富裕国家之一。纽森则指出，死刑与美国人口最多的这个州的价值观“不相容”。 不过，纽森的请求只获得加州高院三名法官的支持，比所需的四票少一票。 信函称，最高法院通常有七名大法官，但目前一个席位空缺，另有一名大法官回避此案。 首席大法官格雷罗写道：“对于请求中所列的二度被判重罪者，按加州宪法所要求，本院不接…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270101-10233433",
+      "publishedAt": "2027-01-01T05:08:27Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/18ec9540bda0fdea99c554d730ab4e60d946d10f28d3e38fe482ab6b43013cb1?f=webp&o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "“愚蠢”人类中的精英：Meta汪滔为何挨批？",
+      "summary": "“我们都得承认，人工智能（AI）在赚钱这件事上显然会比我们更强。我们简直就是蠢货，人类太笨了。” 脸书母公司Meta的首席AI官汪滔（Alexandr Wang）在2026年夏季一场科技初创公司领袖闭门会议上，将全人类痛骂了一番。 道歉同时辩解 网民并不买账 《纽约时报》近日披露此事后，汪滔迅速遭舆论批评。他12月30日在X平台发文承认失言，为此表示歉意，同时指责《纽约时报》的报道断章取义。 他辩称：“ 我当时是在一个小型私人场合，受邀探讨关于AI未来的‘挑衅性’设想，想要挑战与会者的思维。” Hey everyone, I apologize for language I used at a private event last…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270101-10230988",
+      "publishedAt": "2027-01-01T05:04:11Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/782c1cb6bfa173d535c58168cb551e3a9f3a01d458b5ec80e5c3789392d09d51?f=webp&o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "法国跨年营火爆炸20人受伤",
+      "summary": "路透社星期五（1月1日）报道，法国北部在新年前夕一场新年营火活动发生爆炸，造成20人受伤，其中六人伤势严重。 法国瓦兹（Oise）省政府表示，爆炸发生在巴黎以北约70公里的蒙塔泰尔，震碎了运动场周边建筑物的窗户。“为营火堆放的物料留下了大量碎片”，伤势由“飞溅的玻璃或耳膜破裂”造成。 当局称，六名伤者因烧伤或创伤在里尔（Lille）和巴黎的医院接受治疗，“情况危急”，另有14人受轻伤。 当地政治人物瓦贝尔（Oualid Ouabel ）告诉法新社，这场“极其猛烈的爆炸”使一些人“被火焰吞没”，并震碎了建筑物和车辆的窗户。 约120名消防员、100名警察包括防暴警察，以及医务人员赶赴现场。",
+      "url": "https://www.zaobao.com.sg/news/world/story20270101-10233380",
+      "publishedAt": "2027-01-01T04:50:18Z",
+      "image": "https://www.zaobao.com.sg/_web2/assets/social-share.png"
+    },
+    {
       "sourceId": "wsjw",
       "source": "华尔街见闻",
       "language": "zh",
@@ -402,6 +528,17 @@
       "url": "https://wallstreetcn.com/articles/3789367",
       "publishedAt": "2027-01-01T03:36:22Z",
       "image": "https://wpimg-wscn.awtmt.com/3326210a-7b11-493c-8e04-511c5e64cae2.png"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "特朗普：卡斯特罗家族成员应该会离开古巴",
+      "summary": "美国总统特朗普预计长期主导古巴政府的卡斯特罗家族将离开古巴。 特朗普在星期四（2026年12月31日）晚间步入佛罗里达州海湖庄园参加跨年派对、回答记者提问时这么说。 美国在星期一（12月28日）对哈瓦那展开空袭，特朗普过后宣称，国务卿鲁比奥正在与古巴官员进行”极好的对话“，提出美方对古巴的条件。不过古巴否认这个说法。消息指，鲁比奥正在与前国家主席劳尔·卡斯特罗（Raul Castro）的孙子劳尔利托（Raulito）对话。 针对这场危机的最新发展，特朗普在星期四说：“我想他们（卡斯特罗家族成员）会离开的。” 另一方面，针对美国正在考虑重新出手打击伊朗的报道，特朗普说，在伊朗问题上“没有即将采取”的行动。 美媒Axios与《纽约时报》…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270101-10233057",
+      "publishedAt": "2027-01-01T03:29:13Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/43e42cfad96fa0471670216e0725f8dc28e21a8c64c3b576c4619721fb7aeb57?f=webp&o=zbimg&oloc=se"
     },
     {
       "sourceId": "wsjw",
@@ -437,6 +574,17 @@
       "image": "https://wpimg-wscn.awtmt.com/084efe3b-d4b6-4881-8be7-c97ab7d48172.png"
     },
     {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "美国加利福尼亚州暴风雨中迎新年",
+      "summary": "受厄尔尼诺影响的一连串风暴在2026年最后一日导致美国加利福尼亚州暴雨成灾，甚至催生了一场龙卷风。气象预报警告，最恶劣的天气将在当地时间周四夜间至2027年最初几个小时内到来。 由于极端风暴已在整个地区造成严重破坏，当地标志性的新年玫瑰花车游行（Rose Parade ）已被主办方宣布取消，是137年来首次；其他多项重大节庆活动也被取消。 加州中部和南部地区已发布山洪预警并进行疏散，内华达山脉部分地区持续被积雪覆盖，预计还将再降下多达1.8米的雪。 气象学家称，一场小型龙卷风横扫洛杉矶地区的阿尔塔迪纳社区（Altadena），将一辆拖车撕成两半，并把一棵大树连根拔起。 美国国家气象局表示，“这场重大而危险的风暴”，“主戏”要到夜间至…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270101-10232931",
+      "publishedAt": "2027-01-01T02:46:31Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/60b61ab8b0bcfed55e1dfded2168dcf93032a871d98033d358d191aaee51a0c3?f=webp&o=zbimg&oloc=se"
+    },
+    {
       "sourceId": "wsjw",
       "source": "华尔街见闻",
       "language": "zh",
@@ -446,6 +594,28 @@
       "url": "https://wallstreetcn.com/articles/3789358",
       "publishedAt": "2027-01-01T02:21:52Z",
       "image": "https://wpimg-wscn.awtmt.com/69a6f1aa-96cd-4ee2-8f55-7a869b53fa77.png"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "人工智能投资带动 韩国2026年出口创53年来最佳",
+      "summary": "受人工智能（AI）投资推动晶片出口增长创记录，韩国12月出口同比增长逾一倍，超出市场预期，推动全年以53年来最佳表现为2026年画下句点。 首尔星期五（2027年1月1日）公布的贸易数据显示，作为全球贸易风向标的亚洲第四大经济体在12月出口同比增长103.3%，达到1413亿美元（约1836亿新元），创下单月历史新高。 这是韩国出口连续第19个月取得同比增长，也是自1974年1月以来的最大增幅，进一步超越11月的100.3%增幅，也超越路透社此前调查经济师的增长87.9%中位数预测。 韩国2026年全年出口增长68.2%，至1.19万亿美元，为1973年以来的最大增幅，远超2025年的3.8%。韩国贸易部说，这有望使韩国在2026年…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270101-10232801",
+      "publishedAt": "2027-01-01T02:11:22Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/0d854c56d4e175f20fa5d377d228386ed8489f6c27084ffe0b2a3fbc11f4c76b?f=webp&o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "特朗普政府重启1950年代反共法令对付古巴政府支持者",
+      "summary": "特朗普政府重新启用上世纪50年代美国“红色恐慌”（Red Scare）时期一部已有70年历史的反共立法，可能借此对付美国境内的古巴政府支持者。 法新社报道，白宫于星期四（2026年12月31日）公布的总统备忘录称，司法部长应与其他高级官员协商，“确定参与共产主义古巴政权活动的个人和组织是否可能依据《共产党控制法》（Communist Control Act）承担责任”。 备忘录并未具体说明哪些人可能成为打击对象，但最新动作可能加剧外界担忧，他或出于政治动机利用法令起诉反对他的左翼分子。 《共产党控制法》于1954年冷战初期通过，宣布美国共产党为非法组织，并将加入“共产主义行动”组织的行为定为犯罪。有关法令的处罚机制与1950年《内安…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270101-10232678",
+      "publishedAt": "2027-01-01T02:10:37Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/b811a39d5f5daf12ab9b98e25cacb8cec49cb6178ba98be64dc93b7113b280de?f=webp&o=zbimg&oloc=se"
     },
     {
       "sourceId": "wsjw",
@@ -514,6 +684,17 @@
       "image": ""
     },
     {
+      "sourceId": "afe",
+      "source": "爱范儿",
+      "language": "zh",
+      "category": "technology",
+      "title": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
+      "summary": "· 飞书 CEO 谢欣将转岗，继续兼任飞书首席顾问 · 腾讯新年全员信：每一个成熟业务都应该成为新的创业阵地 · 英伟达公布 CES 2027 日程，将与 SpaceX 探讨在轨计算",
+      "url": "https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2027-01-01T00:35:20Z",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2027/01/JpXesoAshXV6PrhkTUvQxc-scaled.jpg"
+    },
+    {
       "sourceId": "xiaozhong",
       "source": "小众软件",
       "language": "zh",
@@ -523,6 +704,17 @@
       "url": "https://www.appinn.com/eggs-christmas-2026/",
       "publishedAt": "2027-01-01T00:14:56Z",
       "image": "https://www.appinn.com/wp-content/uploads/2026/12/eggs-christmas-2026-frog-body.avif"
+    },
+    {
+      "sourceId": "afe",
+      "source": "爱范儿",
+      "language": "zh",
+      "category": "technology",
+      "title": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
+      "summary": "2027 年刚开年，马斯克就在大模型和人形机器人领域接连放出两个大招。 就在刚刚，Grok 5 Beta 正式发布。据官方介绍，新模型拥有 1.8 万亿参数，使用 100 万亿 Token 进行训练，动用 22 万张 NVIDIA GPU，仅耗时 11 天便完成基础模型的预训练。 就在昨天，还有媒体曝出 SpaceX 工程师秘密利用 Claude 训练 Grok，引发访问权限纠纷。马斯克随后回应称，是自己主动暂停了 SpaceX 和特斯拉对 Claude 的使用，双方很快便解决了争议。 如今，Grok 5 在部分工程评测中已经超过 Claude Opus 5.6，完成部分任务的成本甚至不到其他旗舰模型的一半。 马斯克还透露，另一款拥…",
+      "url": "https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-31T23:50:41Z",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2027/01/112.jpg"
     },
     {
       "sourceId": "wsjw",
@@ -580,6 +772,17 @@
       "image": "https://wpimg-wscn.awtmt.com/9da3b60f-86cc-47a0-af86-7b9f547f26b2.jpeg"
     },
     {
+      "sourceId": "afe",
+      "source": "爱范儿",
+      "language": "zh",
+      "category": "technology",
+      "title": "实测微信云备份：128GB iPhone 有救了？ | 附微信瘦身指南",
+      "summary": "最近，微信一项迟迟未能上线、却备受期待的功能，意外地出现在了大家面前——聊天记录云备份。 在 iOS 版微信 8.0.81 中，微信设置页面新增了一个独立的「云备份」入口。开启后，用户可以将聊天记录加密备份至云端，既可以备份全部聊天记录，也可以指定联系人、群聊和时间范围，并支持联网后每天自动备份。 首次使用时，用户需要保存一份专属密码，可以自行保管，也可以存入 iCloud 钥匙串。日后在其他设备上开启云备份，需要输入这份密码。 除了备份和恢复聊天记录，微信还提供了一个类似 iCloud 照片的功能——「优化微信使用的空间」。当手机空间不足时，微信会用体积更小的版本替换聊天记录中的图片、视频和文件，将原始内容保存在云端，需要时再重新…",
+      "url": "https://www.ifanr.com/1705951?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-31T23:00:30Z",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1798712320820-1.jpg"
+    },
+    {
       "sourceId": "wsjw",
       "source": "华尔街见闻",
       "language": "zh",
@@ -591,32 +794,21 @@
       "image": "https://wpimg-wscn.awtmt.com/bea1d0cd-144e-4088-bb34-3ea9fbe501fe.png"
     },
     {
-      "sourceId": "one",
-      "source": "ONE · 一个",
-      "language": "zh",
-      "category": "world",
-      "title": "VOL.5200 新年寄语：捍卫好奇心，保持活人感",
-      "summary": "VOL.5200 · 2027-01-01 · 摄影 ｜ 每日一图：但愿在新的一年里，我们能远离一切古怪的事，大家都能做个健全的人。 ｜ 每日一文《新年寄语：捍卫好奇心，保持活人感》 作者/「一个」作者 ｜ 一个问题：一周的心情｜本周小记精选",
-      "url": "https://www.wufazhuce.com/article/7425",
-      "publishedAt": "2026-12-31T16:00:00Z",
-      "image": "https://image.wufazhuce.com/FgNYJy4h1Hk-v04PqCiAuENhzcg5"
+      "sourceId": "return",
+      "source": "Abnormal Returns",
+      "language": "en",
+      "category": "business",
+      "title": "Thursday links: a chronic debt crisis",
+      "summary": "Markets We are actually getting an average year in the stock market in 2026. (awealthofcommonsense.com) The stock market is more leveraged to AI than just tech stocks. (larryswedroe.substack.com) The IPO market was dominated by SpaceX ($SPCX) and Anthropic ($ANT). (axios.com) Crypto Bitcoin had a tough 2026. (wsj.com)…",
+      "url": "https://abnormalreturns.com/2026/12/31/thursday-links-a-chronic-debt-crisis/",
+      "publishedAt": "2026-12-31T18:05:45Z",
+      "image": ""
     },
     {
       "sourceId": "zhihu",
       "source": "知乎日报",
       "language": "zh",
-      "category": "world",
-      "title": "网友称可用「蟑螂粉」作为蛋白粉平替，商家还强调「野生蟑螂」，先抛开味道，这「蟑螂粉」有可能安全有效吗？",
-      "summary": "咱先甭管啥营养学， 先从解剖学掏心掏肺的认识下你强哥。 一般现在人工养殖的主要是美洲大蠊（Periplaneta americana）， 就是咱俗称的南方大蟑螂。[1] 美洲大蠊原产于非洲和中东地区， 属于蜚蠊科大蠊属成员， 17 世纪随着大洋贸易带到美洲大陆，随后扩散到全世界， 也算是美洲棉花产业的土特产， 成虫体长约 27-32mm，前胸背板有标志性黑褐色蝶形斑，翅较为发达， 胸部有三对足，顶上不少几丁质倒刺， 腿极易自切脱落， 介于不少朋友比较怕虫子，对长得丑部分打码处理，放心观看。 所以你会发现成品蟑螂干普遍都没腿。 当然这些腿子也不会浪费，一般会也顺便打成蟑螂粉， 毕竟作为饲料添加剂，牲禽们也不会写差评小作文。 我们再看大…",
-      "url": "https://daily.zhihu.com/story/9795134",
-      "publishedAt": "2026-12-31T16:00:00Z",
-      "image": "https://pic1.zhimg.com/v2-b3334a5ae031a8864540c789aa9e1bc8.jpg?source=8673f162"
-    },
-    {
-      "sourceId": "zhihu",
-      "source": "知乎日报",
-      "language": "zh",
-      "category": "world",
+      "category": "business",
       "title": "有网友发现 2027 年日历和 2021 年一模一样，为啥会出现这种情况？有多罕见？",
       "summary": "这事情，一点都不罕见！ 恭喜网友们，你们又又又又又又一次发现了这个日历的规律…… 这个问题怎么感觉每年都会遇到……来来来这次我就完整把这里边的原因给大家算一遍。 对，是算一遍，这其实就是一个简单的算术问题，甚至只涉及到乘除法的层面，还是整数的乘除法……小学四年级，不能在多了。 先问大家一个问题，如果不考虑农历、节气、节假日以及我国特有的调休制度，那么全世界的公历日历，一共有多少种？ 答案是 14 种。 也就是说，理论上你这辈子只需要买 14 本日历，就够你用一辈子了，甚至还可以作为传家宝，留给你的子孙后代。 为什么只有 14 种日历？ 我们先来做一道小学数学题。 一年有多少天？ 平年 365 天，闰年 366 天。 那么，每年的第一…",
       "url": "https://daily.zhihu.com/story/9795083",
@@ -627,67 +819,78 @@
       "sourceId": "zhihu",
       "source": "知乎日报",
       "language": "zh",
-      "category": "world",
-      "title": "目前有正在发生生殖隔离的某个物种吗？",
-      "summary": "上面两只鸟现在是同一物种——Pseudeos fuscata，它们是一种生活在新几内亚的烟色吸蜜鹦鹉属鹦鹉，但是用不了多少年，它们就会变成两个亚种，因为找对象时橙色条纹的看不上黄色条纹的，黄色条纹的也看不上橙色条纹的。 这种因为身上一些颜色不同产生了一定生殖隔离，并最终创造出不同物种，在鸟类世界非常普遍。 比如上面这个，它们是黑喉草雀的两个亚种，黄色喙和橙色喙是同一亚种，而红色喙的是单独亚种，最初估计就是彼此看不上，才隔离出来的。 虽然颜色不同会让鸟类产生生殖隔离有点出乎意料，但我想说的是，鸟类改变自己颜色非常非常容易，这更加出人意料。 鸟类是动物界应用色彩的天才，它们拥有五颜六色的羽毛，以及喙，许多颜色甚至是我们的眼睛看不到的。…",
-      "url": "https://daily.zhihu.com/story/9795042",
-      "publishedAt": "2026-12-31T16:00:00Z",
-      "image": "https://pic1.zhimg.com/v2-8b9089580f3886575583a045ec2f1217.jpg?source=8673f162"
-    },
-    {
-      "sourceId": "zhihu",
-      "source": "知乎日报",
-      "language": "zh",
-      "category": "world",
-      "title": "上海一大学生吐槽同学花200美金买AI会员一天做完8周作业，导致老师拉高评分标准，真的是AI的锅吗？",
-      "summary": "我前两天刷到了这个截图了。 可能很多人把这个问题当做一个坊间谈资，但实际上它背后牵扯着当下一个巨大的深刻的社会矛盾。 怎么说呢，看完以后，我的第一反应是，这些年大家的政治课是不是都白上了…… 生产力决定生产关系，生产关系反作用于生产力。以及一个更加重要的问题，生产资料究竟掌握在谁的手里？ 其实这个事情，早在一百多年前，马克思就在《资本论》第一卷第十三章《机器和大工业》里讨论过了。 因为机器就其本身来说缩短劳动时间，而它的资本主义应用延长工作日；因为机器本身减轻劳动，而它的资本主义应用提高劳动强度。[1] 你把这段话里的机器换成 AI，再读一遍，是不是突然觉得马哲这个东西还挺有意思的？ 我们先把这个事情从学校里拿出来，放到大家上班的公…",
-      "url": "https://daily.zhihu.com/story/9795016",
-      "publishedAt": "2026-12-31T16:00:00Z",
-      "image": "https://picx.zhimg.com/v2-3d7644835976f98f1c89872076496138.jpg?source=8673f162"
-    },
-    {
-      "sourceId": "zhihu",
-      "source": "知乎日报",
-      "language": "zh",
-      "category": "world",
-      "title": "电影中人仰马翻的镜头是如何拍摄的，为此造成真马伤亡的可能性大不大？",
-      "summary": "这可真是说来话长。 好莱坞的西部片大明星约翰·韦恩有个御用替身，叫查克·罗伯森（Chuck Roberson），前前后后为他效力了三十年。 这件事很多人都知道，但鲜有人知的是，就连约翰·韦恩胯下的那匹马，也有自己的替身… 而且，这匹马就是罗伯森自己家养的，大名叫 Cocaine，翻译过来就是：可卡因… 这一人一马在好莱坞干了许多年，专门替别人栽跟头。2024 年，美国作家卡罗尔·布拉德利还专门为这匹马写了一本传记，叫 Twisting in Air，副标题是——一匹好莱坞特技马的传奇。 在美国电影工业里，这类马有一个专门的称谓，叫作 Falling Horse，中文里大概没有对应的名词，姑且译作“倒地马”吧。 “倒地马”的工作和人类…",
-      "url": "https://daily.zhihu.com/story/9794988",
-      "publishedAt": "2026-12-31T16:00:00Z",
-      "image": "https://pic1.zhimg.com/v2-5014b50ba5a74df23c9b1ec6809c1dea.jpg?source=8673f162"
-    },
-    {
-      "sourceId": "zhihu",
-      "source": "知乎日报",
-      "language": "zh",
-      "category": "world",
+      "category": "business",
       "title": "人类是怎么确定从0℃到1℃的那一度，和从99℃到100℃的那一度是相等的？",
       "summary": "这个属于那种“第一眼觉得理所当然，细想一下冷汗直冒”的灵魂拷问。 我脑子里蹦出来的第一反应是初中物理课教的那套：把水银温度计插进冰水混合物里划一道线叫 0℃，插进开水里划一道线叫 100℃，然后拿尺子把中间均匀切成 100 份，每份不就是 1℃ 吗？ 听起来天衣无缝，但你稍微较个真就会发现一个巨大的逻辑漏洞：你凭什么觉得水银热胀冷缩是“绝对均匀”的？ 万一水银是个“慢热型选手”，在 0℃ 到 1℃ 只懒洋洋地胀 0.8 毫米，到了 99℃ 到 100℃ 突然亢奋起来胀了 1.2 毫米呢？如果你直接拿尺子等分玻璃管，那所谓的 0℃ 到 1℃ 和 99℃ 到 100℃，根本就不是同一回事！ 别觉得这是抬杠，18 世纪的科学家真就被这事儿…",
       "url": "https://daily.zhihu.com/story/9795069",
       "publishedAt": "2026-12-31T16:00:00Z",
-      "image": "https://pica.zhimg.com/v2-a7e96b74bf0965414a62adaf3a90d88c.jpg?source=8673f162"
+      "image": "https://picx.zhimg.com/v2-3395736c7b814c60d725d6e0b144bb7d.jpg?source=8673f162"
     },
     {
       "sourceId": "zhihu",
       "source": "知乎日报",
       "language": "zh",
-      "category": "world",
+      "category": "business",
       "title": "生物圈内，有灭绝的生态位吗？",
       "summary": "其实有一个曾经在中生代乃至新生代早期生态圈中相当繁盛和独特的生态位在进入全新世的今天已经彻底消失了，那就是——巨型飞行脊椎动物所占据的天空顶级掠食者角色。 「消失的生态位：巨型飞行掠食者」 与霸王龙和现代科莫多巨蜥相似，风神翼龙在成长发育的不同阶段分别占据着不同的生态位，成年个体和亚成体的觅食习性差异也很大。图：见水印 以神龙翼龙超科为代表的巨型翼龙类在晚白垩纪强势崛起开启了波澜壮阔的辐射演化，这些个头堪比现代长颈鹿的飞行巨兽腾空而起成为了当时地球天空中当之无愧的主宰。 而随着突如其来的 K-Pg（白垩纪 - 古近纪）大灭绝打断了这个原本生机勃勃的世界，这些大型翼龙以及被它们一度占据的这独特生态位就此不复存在，后续的“继任者”中几乎…",
       "url": "https://daily.zhihu.com/story/9795071",
       "publishedAt": "2026-12-31T16:00:00Z",
-      "image": "https://picx.zhimg.com/v2-285ab484862800c71b32aa4bace9773e.jpg?source=8673f162"
+      "image": "https://pic1.zhimg.com/v2-a1e918759e7c85e8ed4940bc1489d999.jpg?source=8673f162"
     },
     {
       "sourceId": "zhihu",
       "source": "知乎日报",
       "language": "zh",
-      "category": "world",
+      "category": "business",
       "title": "有哪些看似微不足道的科学发现，却挽救了数千万人的生命？",
       "summary": "过去中国农村有一种病，叫七日风，上了年纪的老人应该都知道。 孩子生下来的时候好好的，能哭，能吃奶，过了几天，突然就张不开嘴了，继而全身僵硬，四肢抽搐，很快便夭折了。 所以老人们常说，新生儿的头七天是一道鬼门关。 所谓七日风，实际上就是新生儿破伤风。过去农村接生条件简陋，一把没有消过毒的剪刀，在剪断脐带的时候，就可能要了一个孩子的命。 而新生儿出生以后再去接种疫苗，已经来不及了。人体产生足够的抗体需要时间，孩子等不了那么久。 后来人们想出了一个办法，给怀孕的母亲接种破伤风疫苗。母亲体内产生的抗体，可以通过胎盘传递给尚在腹中的孩子。 如今的年轻父母，大概已经很少听说七日风这个词了。然而七日风成为历史，却跟一位法国兽医有关。 法国兽医加斯…",
       "url": "https://daily.zhihu.com/story/9795078",
       "publishedAt": "2026-12-31T16:00:00Z",
-      "image": "https://pic1.zhimg.com/v2-0b850fd20ef3b3420065511325c341f1.jpg?source=8673f162"
+      "image": "https://picx.zhimg.com/v2-ecdea836d9d0483c542ff7ada34783ed.jpg?source=8673f162"
+    },
+    {
+      "sourceId": "return",
+      "source": "Abnormal Returns",
+      "language": "en",
+      "category": "business",
+      "title": "Longform links: nutritional math",
+      "summary": "Thursdays are all about longform links on Abnormal Returns. Wherever possible, free links for premium sites are used. You can check out...",
+      "url": "https://abnormalreturns.com/2026/12/31/longform-links-nutritional-math/",
+      "publishedAt": "2026-12-31T15:47:13Z",
+      "image": ""
+    },
+    {
+      "sourceId": "afe",
+      "source": "爱范儿",
+      "language": "zh",
+      "category": "technology",
+      "title": "AI 时代最靠谱的离线备份，藏在 100 年前的老胶片里",
+      "summary": "广东省立中山图书馆里，保存着一批特殊的历史档案：解放前的旧报纸、民国期刊，以及古籍善本。 早在 1986 年，为了抢救这些日渐脆弱的文献，馆方采用「缩微摄影」技术——用专门的设备将纸质文献逐页缩小，用微缩胶片 (microform) 感光保存。 你可以理解为，用摄影胶片洗出照片是「放大」，而用微缩胶片保存文献则是「缩小」，而且方向是反过来的。 按馆方公布的数据，这批缩微文献累计超过 3500 种、225 万张胶片。后来即便馆方陆续将这些胶片数字化，让读者可以通过电脑检索、阅读这些历史资料，那些承载着数百万幅历史影像的胶片，依然没有「用后即弃」，而是妥善保存了下来。 图｜广东省立中山图书馆，缩微文献全文数据库首页 时间回到本月，柯达宣…",
+      "url": "https://www.ifanr.com/1706048?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-31T11:20:30Z",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1798715807682-1.jpg"
+    },
+    {
+      "sourceId": "afe",
+      "source": "爱范儿",
+      "language": "zh",
+      "category": "technology",
+      "title": "荷兰拒绝 AI 眼镜",
+      "summary": "一副好的智能眼镜，该让戴着它的人感到自在，也该让坐在他对面的人感到自在",
+      "url": "https://www.ifanr.com/1706014?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-31T11:10:08Z",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1798715299478-1.jpg"
+    },
+    {
+      "sourceId": "afe",
+      "source": "爱范儿",
+      "language": "zh",
+      "category": "technology",
+      "title": "实测 Codex 应用预览：不用 Mac，我在 iPhone Duo 上复刻了 iPod",
+      "summary": "Vibe Coding 流行了快两年，我发现，AI 编程最容易劝退普通人的环节，可能恰恰跟编程没什么关系。 当你兴致勃勃地把一个想法告诉 AI，看着它在几分钟内洋洋洒洒写完几千行代码，满心期待着验收成果时，它告诉你，接下来，请打开终端，安装以下依赖。 对于程序员来说，这可能只是几分钟的准备工作。对于一个连终端在哪里打开都不知道的人来说，麻烦才刚刚开始。 如果你恰好想要开发的是一款 iPhone 应用，除了配置开发环境，你可能还得先花上万元，买一台 Mac。 不过，就在 12 月 28 日，OpenAI 为 Codex Cloud 上线了新功能。现在，用户可以直接用自然语言描述自己想要的 iPhone 或 iPad 应用，并在对话中获…",
+      "url": "https://www.ifanr.com/1705974?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-31T11:05:04Z",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-paste-1798714809843-1.jpg"
     },
     {
       "sourceId": "ssp",
@@ -822,6 +1025,17 @@
       "image": "https://www.appinn.com/wp-content/uploads/2026/12/ChatGPT-E59BBEE5838F-2026E5B9B412E69C8831E697A5-16_29_26.jpg"
     },
     {
+      "sourceId": "afe",
+      "source": "爱范儿",
+      "language": "zh",
+      "category": "technology",
+      "title": "天价「泡水事故车」！舒马赫亲选的 32 岁绝版布加迪即将上拍，估价超 5000 万",
+      "summary": "买二手车的人最怕听到两个词：一个是「事故车」，另一个是「泡水车」。 任何一台车只要同时沾上这两条，在普通二手市场里基本就丢了半条命。 但在最近，有一台 32 岁的旧跑车，出过事故，泡过洪水，依然被拍卖行开出了天价。 近日，RM 苏富比宣布将于 2027 年 2 月 3 日在巴黎卢浮宫卡鲁塞尔厅拍卖一台 1994 款布加迪 EB110 Super Sport，拍前估价高达 700 万至 800 万欧元，约合人民币 5000 万至 5700 万元。 在此前，EB110 Super Sport 在公开拍卖中的历史最高成交纪录，也不过是 2022 年圆石滩拍出的 316.75 万美元，而且那台车的行驶里程只有约 991 公里。而苏富比这一次…",
+      "url": "https://www.ifanr.com/1705841?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-31T08:41:45Z",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1798706194030-1.jpg"
+    },
+    {
       "sourceId": "xiaozhong",
       "source": "小众软件",
       "language": "zh",
@@ -844,15 +1058,37 @@
       "image": ""
     },
     {
-      "sourceId": "nytimes",
+      "sourceId": "afe",
+      "source": "爱范儿",
+      "language": "zh",
+      "category": "technology",
+      "title": "实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画",
+      "summary": "赶在 2026 年结束之前，Sand.ai 正式发布了 MAGI-2.5，这大概也是我们今年体验到的最后一个新视频生成模型。 距离上一代 MAGI-2 发布，其实才过去一个多月。凭借最长 30 秒的原生有声视频生成、较强的指令遵循能力，以及相当有竞争力的价格，MAGI-2 在不少 AI 视频创作者中收获了好评。 就在前天，Sand.ai 还正式开源了 MAGI-2 基础模型的权重和推理代码。而这次发布的 MAGI-2.5，主打的就是「加量不加价」。 高速运动时的画面更加稳定，人物近景中的皮肤质感更加自然，声音的层次、人物表演的细腻程度也有了进一步提升。 模型还进一步强化了对复杂指令的遵循能力，以便更好地配合 Agent 完成视频创作…",
+      "url": "https://www.ifanr.com/1705670?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-31T06:27:24Z",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/PixPin_2026-12-31_13-40-21-scaled.jpg"
+    },
+    {
+      "sourceId": "nytime",
       "source": "纽约时报",
       "language": "zh",
-      "category": "world",
+      "category": "business",
       "title": "马斯克如何蒸馏Anthropic的人工智能并被“抓包”",
-      "summary": "利用一个人工智能模型的答案来训练另一个模型被称为“蒸馏”，这已成为科技行业的一种普遍做法。但大多数公司的服务条款都禁止这种做法。 Jason Henry for The New York Times 上个月，埃隆·马斯克旗下的SpaceX和特斯拉的工程师们接到通知，他们对Anthropic人工智能模型的使用权限将被“立即禁用”。 据六名现任和前任员工透露，工程师们在日常工作和编写代码时严重依赖Anthropic的Claude及其他人工智能工具。但其中两人表示，SpaceX的工程师还曾秘密利用Anthropic的人工智能来训练其Grok聊天机器人。 使用一个人工智能模型的回答来训练另一个模型的被称为“蒸馏”，这已成为科技行业普遍的做法…",
+      "summary": "知情人士透露，马斯克旗下SpaceX的工程师曾秘密利用Anthropic的人工智能来训练其Grok聊天机器人。Anthropic察觉此事后，SpaceX和特斯拉员工都失去了访问权限。 Jason Henry for The New York Times 利用一个人工智能模型的答案来训练另一个模型被称为“蒸馏”，这已成为科技行业的一种普遍做法。但大多数公司的服务条款都禁止这种做法。",
       "url": "https://cn.nytimes.com/technology/20261231/ai-elon-musk-spacex-anthropic-openai/?utm_source=RSS",
       "publishedAt": "2026-12-31T04:54:09Z",
-      "image": "https://static01.nyt.com/images/2026/01/11/multimedia/11biz-anthropic-xai-01-jwzq/11biz-anthropic-xai-01-jwzq-master1050.jpg"
+      "image": "https://static01.nyt.com/images/2026/01/11/multimedia/11biz-anthropic-xai-01-jwzq/11biz-anthropic-xai-01-jwzq-articleLarge.jpg"
+    },
+    {
+      "sourceId": "afe",
+      "source": "爱范儿",
+      "language": "zh",
+      "category": "technology",
+      "title": "2027 年，这可能是你最该为 iPhone 做的第一件事",
+      "summary": "用 iPhone 刷个新闻，手机就有可能中毒。 不需要点击来路不明的链接，不需要下载任何文件，甚至不需要你在网页上进行任何操作。可能就在你打开一篇新闻，还没来得及读完第一段的时候，你的手机就已经中招了。 而从头到尾，你可能都毫无察觉。 图｜iPhone 窃密软件调查配图｜iVerify 这听起来有些危言耸听，却是今年真实发生在全球各地的网络攻击，尤其是针对那些还停留在旧版 iOS 上的 iPhone。 昨天（12 月 30 日），网络安全机构 ReconX 公布了一份调查报告，全球已有超过 2000 个网站被发现存在针对 iPhone 的恶意代码，或是能够加载这些代码的脚本。 图｜ReconX 记录的多轮网站感染时间分布｜Recon…",
+      "url": "https://www.ifanr.com/1705642?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-31T04:11:31Z",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1798690103057-1.jpg"
     },
     {
       "sourceId": "xiaozhong",
@@ -877,15 +1113,59 @@
       "image": ""
     },
     {
-      "sourceId": "nytimes",
+      "sourceId": "nytime",
       "source": "纽约时报",
       "language": "zh",
-      "category": "world",
+      "category": "business",
       "title": "间谍美人计？女律师被指在北京授意下接近美驻华外交官",
-      "summary": "威凯平和而德律师事务所代理全球一些最知名的人物和企业。 Andrew Mangum for The New York Times 据知情人士透露，美国司法部一直在调查一名供职于美国顶级律所的律师，以查明她如何在中国情报机构指使下，秘密利用职务之便与驻北京的美国外交官发展性关系，企图使他们陷入困境。 这些知情人士还说，2024年，联邦当局曾就该律师刘婷婷（音）与中国情报部门的联系向威凯平和而德律师事务所(WilmerHale)发出警告，当时美国政府正试图了解她对美国最重要的驻外使团之一美国驻北京大使馆所构成的风险范围。 这一警告在威凯平和而德引发了迅速反应。这家律所代理着全球一些最知名的人物和企业。威凯平和而德开始配合司法部的调查，并…",
+      "summary": "知情人士透露，美国司法部在调查美国顶级律所威凯平和而德的一名中国籍律师，认为她受中国情报机构指使，与美国驻北京外交官发展性关系。这名律师于2024年被解雇。 Andrew Mangum for The New York Times 威凯平和而德律师事务所代理全球一些最知名的人物和企业。",
       "url": "https://cn.nytimes.com/china/20261231/china-spying-wilmerhale-lawyer/?utm_source=RSS",
       "publishedAt": "2026-12-31T02:47:41Z",
-      "image": "https://static01.nyt.com/images/2026/11/25/multimedia/25dc-spying-gwpm/25dc-spying-gwpm-master1050.jpg"
+      "image": "https://static01.nyt.com/images/2026/11/25/multimedia/25dc-spying-gwpm/25dc-spying-gwpm-articleLarge.jpg"
+    },
+    {
+      "sourceId": "afe",
+      "source": "爱范儿",
+      "language": "zh",
+      "category": "technology",
+      "title": "影石的第一台微单来了，它能成为中国的富士理光吗？",
+      "summary": "今年年初，影石创始人刘靖康在微博上发了一张照片。 照片里的设备带着翻转屏、双拨轮，以及独立的照片和视频切换按键，屏幕上还显示着光圈、快门、感光度和测光模式。 图｜刘靖康微博，翻转屏上的拍摄界面 无论怎么看，它都和我们熟悉的影石运动相机或者全景相机不太一样。 这款预热了将近一年的新品，伴随着各路渠道的爆料，终于在前些天等来了答案。 12 月 28 日晚，影石创新发布公告，计划投入约 1.05 亿元超募资金，用于新一代影像硬件平台的研发。其中提到了两款大家都比较关心的产品—— 一款是 Luna 系列的入门款，另一款则是更值得关注的、影石旗下首款可换镜头微单相机。 图｜影石创新《关于使用超募资金投资建设新项目的公告》第 5 页 在这份面向…",
+      "url": "https://www.ifanr.com/1705584?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-31T02:30:46Z",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-paste-1798684160631-1.jpg"
+    },
+    {
+      "sourceId": "afe",
+      "source": "爱范儿",
+      "language": "zh",
+      "category": "technology",
+      "title": "2027 汽车国补全解读！最高补 2 万元，第一次买车也能享受",
+      "summary": "这两天，买手机怕买晚了，买车怕买早了。 12 月 29 日，国家发改委、财政部正式公布了 2027 年的国补政策。过去两年里，几乎每场手机发布会都要提上一嘴的「国补价」，明年恐怕要从各大厂商的 PPT 里消失了。 除了手机、平板、电脑等数码产品，像是冰箱、洗衣机、电视、空调这样的大家电，也都将退出明年的全国统一补贴清单。 不过，在一众消费电子产品告别国补的同时，新能源汽车却迎来了近三年来力度最大的补贴。 从明年开始，哪怕你名下从来没有过汽车，购买新能源汽车也能享受最高 1.3 万元的国家补贴。按照一辆售价 20 万元的新能源车来算，过两天买车省下来的钱，足够把刚刚错过国补的手机和电脑一起买回来。 但如果你打算买油车，那就不一样了。…",
+      "url": "https://www.ifanr.com/1705562?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-31T02:26:45Z",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/dgac.jpg"
+    },
+    {
+      "sourceId": "afe",
+      "source": "爱范儿",
+      "language": "zh",
+      "category": "technology",
+      "title": "匿名上传 1800 万行代码，数学界等了 60 年的「大一统」，要来了？",
+      "summary": "回顾今年，关于数学的一切，显得既令人困惑，又无比震撼——又或者，其实并没有那么震撼。",
+      "url": "https://www.ifanr.com/1705713?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-31T02:22:32Z",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1798701531778-1.jpg"
+    },
+    {
+      "sourceId": "afe",
+      "source": "爱范儿",
+      "language": "zh",
+      "category": "technology",
+      "title": "比亚迪给 300 万车主免单，但智驾「按月收费」才是更健康的生意",
+      "summary": "12 月 27 日，比亚迪给 300 多万老车主发了一份很实在的年终礼物。 比亚迪宣布，旗下搭载「天神之眼 C」的 34 款车型将分批推送无图城市领航（视觉版），软件及功能终身免费。 过去几年，城市领航是不少相对高端的车型主打的核心卖点，而比亚迪靠 100TOPS 左右的纯视觉硬件和 MoE-B6 基座模型，把这项能力塞进了 10 万～20 万级的家用车，而比亚迪的车主们一觉醒来白捡了一套城市智驾。 但与此同时，也有不少人把枪口对准了还在对智驾进行收费的车企。 就在同一个月，特斯拉 FSD 在国内以 6.4 万元一次性买断的方式开启分批推送。小鹏也早早放话，图灵 AI 智驾将在 2027 年第二季度起对全球新购车用户开启付费订阅。…",
+      "url": "https://www.ifanr.com/1705551?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-31T01:48:48Z",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1798681189890-1.jpg"
     },
     {
       "sourceId": "ssp",
@@ -899,70 +1179,59 @@
       "image": ""
     },
     {
-      "sourceId": "nytimes",
+      "sourceId": "nytime",
       "source": "纽约时报",
       "language": "zh",
-      "category": "world",
+      "category": "business",
       "title": "一段婚外情的开始：黄仁勋、黄乐与中国获取芯片的渠道",
-      "summary": "Matt Rota 黄仁勋在一个巨大的奶酪轮里搅拌着烩饭。 当时是2023年的假日季，英伟达首席执行官黄仁勋手持一杯红酒，在新加坡的一家意大利餐厅款待潜在客户。 几周前，华盛顿刚扩大了管制范围，以阻止他公司最强大的芯片流入中国。而此刻，围绕在黄仁勋身边的宾客都与财力雄厚的中国投资者有着千丝万缕的联系。 “放手干吧，”黄仁勋说，呼应着厨师鼓励他继续搅拌的话。“别害怕，”随着在场人士发出一阵轻笑，他又补充说。 在这些亿万富翁和寡头之中，很少有人注意到一位身穿鲜红色短裙、年轻精明的女商人正在用手机拍摄这一幕。那个晚上结束前，英伟达亚洲区销售主管将这位名叫黄乐(Alice Huang)的女子介绍给了这位首席执行官。 一周后，黄乐的公司Meg…",
+      "summary": "内部文件显示，Megaspeed高管黄乐在黄仁勋及其他人的协助下，将这家此前不为人熟知的新加坡公司变成了美国人工智能芯片输往中国的一个渠道。 Matt Rota",
       "url": "https://cn.nytimes.com/business/20261231/nvidia-jensen-huang-megaspeed-china-ai-chips/?utm_source=RSS",
       "publishedAt": "2026-12-31T00:37:16Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-jumbo.jpg"
+      "image": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-videoLarge.jpg"
     },
     {
-      "sourceId": "nytimes",
+      "sourceId": "afe",
+      "source": "爱范儿",
+      "language": "zh",
+      "category": "technology",
+      "title": "早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可",
+      "summary": "· 曝 Anthropic 拦下多次入侵尝试，未发现模型权重被盗 · Counterpoint 预计 2035 年全球物理 AI 设备出货量将突破 3500 万台 · 高盛预计，AI 相关安全支出年增速或达 45% 至 50%",
+      "url": "https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-31T00:13:44Z",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/wx.jpg"
+    },
+    {
+      "sourceId": "nytime",
       "source": "纽约时报",
       "language": "zh",
-      "category": "world",
+      "category": "business",
       "title": "一段婚外情的终结：间谍警告、特朗普的沉默与黄仁勋折戟",
-      "summary": "Matt Rota 2025年6月24日，黄乐(Alice Huang)从酷暑中步入位于新加坡中央商务区海洋金融中心冷气充足的大堂。在这座已成为亚洲人工智能热潮中心的城邦国家的郊区上空，雷暴正滚滚而来。 大楼内，这位Megaspeed——英伟达芯片最大买家之一——的首席执行官直面了一直在追查她的调查人员。 当天，美国官员和新加坡当局在一间无窗会议室里就Megaspeed的业务讯问了黄乐数小时，重点关注她的公司是否正将英伟达芯片非法走私至中国。 能用英语轻松交谈的黄乐通过翻译以普通话作答。大部分时间由她的律师发言。她常常佯装不知情。 “她告诉他们，很抱歉，由于自己不参与运营，了解得不多，”Megaspeed一份此前未曾被报道的会议内部…",
+      "summary": "黄仁勋与黄乐的关系并非轻易瓦解。采访和文件显示，黄仁勋试图保护黄乐并维系英伟达接触中国客户的渠道。特朗普政府内部对此事存在分歧，未就黄乐向黄仁勋提供简报。 Matt Rota",
       "url": "https://cn.nytimes.com/business/20261231/nvidia-jensen-huang-megaspeed-spy-trump/?utm_source=RSS",
       "publishedAt": "2026-12-30T17:50:34Z",
-      "image": "https://static01.nyt.com/images/2027/01/03/business/30biz-jensen-alice-fall-lead/30biz-jensen-alice-fall-lead-jumbo.jpg"
+      "image": "https://static01.nyt.com/images/2027/01/03/business/30biz-jensen-alice-fall-lead/30biz-jensen-alice-fall-lead-videoLarge.jpg"
     },
     {
-      "sourceId": "one",
-      "source": "ONE · 一个",
+      "sourceId": "afe",
+      "source": "爱范儿",
       "language": "zh",
-      "category": "world",
-      "title": "VOL.5199 食为天",
-      "summary": "VOL.5199 · 2026-12-31 · 摄影 ｜ 每日一图：居麻说，差不多每年的十二月下旬到一月中旬总会是冬天里最难熬的日子，无可躲避。再往后，随着白昼的变长，气温总会渐渐缓过来。一切总会过去的。是的，“一切总会过去”。 ｜ 每日一文《食为天》 作者/蔡淼 ｜ 一个问题：聊一聊你的年度回顾",
-      "url": "https://www.wufazhuce.com/article/7421",
-      "publishedAt": "2026-12-30T16:00:00Z",
-      "image": "https://image.wufazhuce.com/FnmSUPAj1s3KHlptMOcLfaFIysuj"
+      "category": "technology",
+      "title": "生活没有那么多大事，但每一件小事都值得好好拍",
+      "summary": "一年里的几件大事决定了人生的履历，散落在三百多天里的小事，才决定了这一年的质地。",
+      "url": "https://www.ifanr.com/1705455?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-30T14:59:33Z",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/cover-5-scaled.jpg"
     },
     {
-      "sourceId": "zhihu",
-      "source": "知乎日报",
-      "language": "zh",
-      "category": "world",
-      "title": "我有一个疑问，人类连太阳系都没有飞出，是如何绘制出银河系的全貌的？",
-      "summary": "我们在教科书、纪录片里见过的那些壮丽的银河系全景图，其实全是“假”的，准确地说，那是艺术家的想象图，或者是基于数据的模拟重建图。 直到今天，人类最远的探测器“旅行者 1 号”才刚刚勉强飞出太阳系的日球层，距离我们只有 20 多光时，而银河系的直径至少有 10 万光年，要想飞到银河系上方拍一张“证件照”，我们需要以光速垂直向上飞 1 万年，这在物理上是不可能的。 那么问题来了： 既然我们被死死地困在银河系内部，科学家到底是用什么黑科技，把银河系的形状画得如此有鼻子有眼？甚至还能精确地指出太阳系位于哪条旋臂上？ 今天，我们就来揭秘这场长达 200 年的、人类历史上最宏大的“盲人摸象”。 早在 1785 年，著名天文学家威廉·赫歇尔就试图…",
-      "url": "https://daily.zhihu.com/story/9795046",
-      "publishedAt": "2026-12-30T16:00:00Z",
-      "image": "https://pic1.zhimg.com/v2-4a9eaed8458eae45093ca6a2f71678c1.jpg?source=8673f162"
-    },
-    {
-      "sourceId": "zhihu",
-      "source": "知乎日报",
-      "language": "zh",
-      "category": "world",
-      "title": "有哪些文字正在逐渐消失？",
-      "summary": "其实消失最彻底的，是异体字。 现在大多是键盘敲击打字，这些字都是预设好了的字库里的字，上世纪的时候国家就整理过文字，因为无论是现在的电脑输入，还是之前的铅活字铜活字排版印刷，乃至编辑校稿，规范字的效率都是最高的，因此文字越来越像流水线上的工业品，规规矩矩。 但在古代并不是这样，古代的字都得是手写，哪怕是印刷，也需要先手写再刻板，而且不是所有人都有刻板印刷的本钱，有时候为了保存一本书，最快的方式还真就是抄一遍，手抄本这种东西哪怕到了民国了都是很常见的东西。 既然是手写，就一定存在抄写者个人的写字特色，所以我们现在能在古籍里看到各种各样的字体，哪怕书是用雕版印刷方式制作的。 正楷： 行楷： 隶书： 行书： 行草： 篆书： 宋体： 我甚至…",
-      "url": "https://daily.zhihu.com/story/9795051",
-      "publishedAt": "2026-12-30T16:00:00Z",
-      "image": "https://pic1.zhimg.com/v2-7fda310d245ea1d969789ee27ee03d20.jpg?source=8673f162"
-    },
-    {
-      "sourceId": "zhihu",
-      "source": "知乎日报",
-      "language": "zh",
-      "category": "world",
-      "title": "瞎扯 · 如何正确地吐槽",
-      "summary": "Q：你能容忍小朋友跪在地上玩吗？ @双龙阿修罗 ：在天安门广场非要趴着给她的小熊找角度拍照。 Q：你发现哪些角色竟是同一个演员扮演的？ @西苑兰溪 ：安乐公 詹王爷 102 Q：你见过的最有笑点的图片是什么？ @天空之城 ：当我为了看小说进入盗版网站，眼前看到的...... Q：为什么国家要严打改装车？ @热心市民草先生 ：两百吨王闯上高速在服务区被截停，这玩意儿坦克横那都拦不住 Q：河北省的最大特色是什么？ @王俞 ：是全国乃至世界上唯一一个可以利用教育助推不锈钢产业发展的省份 ✨恭喜你发现了（即将成为）知乎最好笑的地方，加入「扯点好笑的」圈子，每天看点段子梗图神回复，一起一本正经地胡说八道吧！ 扯点好笑的",
-      "url": "https://daily.zhihu.com/story/9795056",
-      "publishedAt": "2026-12-30T16:00:00Z",
-      "image": "https://picx.zhimg.com/v2-1f8590dc22328f029e3c2eeb73f7d0c9.jpg?source=8673f162"
+      "sourceId": "return",
+      "source": "Abnormal Returns",
+      "language": "en",
+      "category": "business",
+      "title": "Personal finance links: who you wish you were",
+      "summary": "Wednesdays are all about personal finance here at Abnormal Returns. You can check out last week’s links including a look at questions...",
+      "url": "https://abnormalreturns.com/2026/12/30/personal-finance-links-who-you-wish-you-were/",
+      "publishedAt": "2026-12-30T12:15:08Z",
+      "image": ""
     },
     {
       "sourceId": "xueqiu",
@@ -1009,6 +1278,17 @@
       "image": ""
     },
     {
+      "sourceId": "afe",
+      "source": "爱范儿",
+      "language": "zh",
+      "category": "technology",
+      "title": "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5",
+      "summary": "如果把 OpenAI 最新发布的 Skydive 和 GPT-Live-1.2 合在一起，再装进一部手机里，会是什么体验？ 我们可以像给朋友打视频电话一样，随时和 AI 分享眼前看到的东西。聊到感兴趣的话题，顺口让它查查资料，做个网页，甚至安排几个不同的 Agent 分头干活。 面壁智能刚刚开源发布的 MiniCPM-o 5.5，就朝着这个方向迈出了一大步。 图｜视频来自 SGLang-Omni 在面壁智能的技术博客里提到，这是全球首个原生全双工全模态智能体模型，在上一代「边看、边听、边说」的基础上，又学会了「边想、边干」。 更有意思的是，这样一个总参数规模为 35B、激活参数仅为 3B 的模型，已经可以在一台 iPad 上实现本地…",
+      "url": "https://www.ifanr.com/1705424?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-30T09:41:53Z",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/mianbi.jpg"
+    },
+    {
       "sourceId": "xiaozhong",
       "source": "小众软件",
       "language": "zh",
@@ -1042,6 +1322,17 @@
       "image": "https://www.appinn.com/wp-content/uploads/2026/12/E8818AE5A4A9E8BAABE4BBBDE4B880E4B880E698A0E5B084.jpg"
     },
     {
+      "sourceId": "afe",
+      "source": "爱范儿",
+      "language": "zh",
+      "category": "technology",
+      "title": "AI 学术打假时代来了，连诺奖得主都被公开处刑",
+      "summary": "「AI 现在就像是一个童言无忌、不懂人情世故的小孩，不断地指出这个世界上裸奔的皇帝。」",
+      "url": "https://www.ifanr.com/1705723?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-30T07:32:19Z",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1798702098215-1.png"
+    },
+    {
       "sourceId": "ssp",
       "source": "少数派",
       "language": "zh",
@@ -1064,26 +1355,26 @@
       "image": ""
     },
     {
-      "sourceId": "nytimes",
+      "sourceId": "nytime",
       "source": "纽约时报",
       "language": "zh",
-      "category": "world",
+      "category": "business",
       "title": "习近平党内清洗给中国带来日益严重的风险",
-      "summary": "Maxim Shemetov/Reuters 陈吉宁似乎注定要在中国的权力巅峰占据一席之地。 他是一名科班出身的科学家，曾任北京市市长和享有盛誉的清华大学的校长。作为一名技术官僚，他的专业知识与习近平主席将中国打造为科技强国的计划完美契合。 2022年，陈吉宁被习近平提拔进中国共产党中央政治局——执掌中国政权的24人核心领导层，并被任命为国家金融中心上海的最高领导人。正如陈吉宁喜欢说的那样，习近平为上海绘制了“宏伟蓝图”，陈吉宁和他的团队则是将其化为现实的“施工队长”。 11月下旬，中共宣布62岁的陈吉宁正在接受调查，使用的措辞通常与腐败案件有关。他的迅速崛起戛然而止。 这种戏剧性的逆转已成为习近平执政时期的一个显著特征。2012年…",
+      "summary": "清洗行动扼杀了基层官员的独立思考和主动性。习近平所灌输的恐惧文化也使潜在的继任者难以建立在他卸任后有效执政所需的地位和人脉。 Maxim Shemetov/Reuters",
       "url": "https://cn.nytimes.com/opinion/20261230/china-purges-xi-jinping/?utm_source=RSS",
       "publishedAt": "2026-12-30T04:02:45Z",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30gewirtz-pfqk/30gewirtz-pfqk-jumbo-v2.jpg"
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30gewirtz-pfqk/30gewirtz-pfqk-videoLarge-v2.jpg"
     },
     {
-      "sourceId": "nytimes",
+      "sourceId": "nytime",
       "source": "纽约时报",
       "language": "zh",
-      "category": "world",
+      "category": "business",
       "title": "梁杰财悲剧发生后，被放大的网络对立与重现的社区裂痕",
-      "summary": "中国移民梁杰财遇害引发了大量同情，但也引来恶意评论。 Ahmed Gaber for The New York Times 一名制造分裂的黑人说唱歌手在网上发表的反亚裔长篇抨击。 一名白人极右翼煽动者在布鲁克林集会上针对黑人文化的长篇激烈抨击。 还有数以万计措辞尖刻的社交媒体帖子，其中许多针对黑人犯罪问题和亚裔移民发表偏执言论。 过去一个月，被人们唤作Jacky的42岁中国移民厨师梁杰财的遇害在全城及网络上点燃了围绕种族的讨论，这些讨论已变得充满恶意。 当局拒绝就与这起命案有关而遭起诉的三名青少年的种族背景置评。但根据袭击视频，网络评论者及其他人士称他们是黑人。检察官尚未寻求以仇恨罪提出指控，也未发现证据表明梁杰财是因族裔身份而成为…",
+      "summary": "梁杰财的遇害在纽约及网络上点燃了围绕种族的充满恶意的讨论，也撕开了美国黑人与亚裔社区之间的裂痕。这两个社区有着悠久的团结历史，但也有着持续数十年的摩擦史。 Ahmed Gaber for The New York Times 中国移民梁杰财遇害引发了大量同情，但也引来恶意评论。",
       "url": "https://cn.nytimes.com/usa/20261230/subway-killing-response-online-in-person/?utm_source=RSS",
       "publishedAt": "2026-12-30T03:16:59Z",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28met-subway-online-top-01-bfhg/28met-subway-online-top-01-bfhg-jumbo.jpg"
+      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28met-subway-online-top-01-bfhg/28met-subway-online-top-01-bfhg-videoLarge.jpg"
     },
     {
       "sourceId": "ssp",
@@ -1097,15 +1388,48 @@
       "image": ""
     },
     {
-      "sourceId": "nytimes",
+      "sourceId": "afe",
+      "source": "爱范儿",
+      "language": "zh",
+      "category": "technology",
+      "title": "「没 2.0T 和三电机就是伪旗舰」！阿维塔 T09 开启盲订，要把天花板顶回 50 万级",
+      "summary": "过去几年，阿维塔的车型一直只用数字命名，从 11、12 到 06、07L，靠的是一眼能认出的个性设计。但这一次，它在「09」前面多加了一个字母 T。 这个取自 AVATR、也指向「Top of 9 系」的字母，意味着阿维塔在原有的数字序列之外，单开了一条主打「尊崇奢华」的旗舰序列。 12 月 29 日晚，作为这条新序列的开山之作，阿维塔 T09 举行技术发布会，正式带来昆仑 3.0 智能混动技术，并亮出新车在动力、底盘、智驾和空间上的完整方案。 阿维塔 T09 由阿维塔与华为乾崑联合设计，锚定 50 万级豪华 SUV 市场，提供插混和纯电两种动力形式，采用 2+2+2 六座布局。 今晚发布会并未公布正式售价，但同步开启了 5000…",
+      "url": "https://www.ifanr.com/1705357?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-30T01:20:13Z",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1798593487222-1.jpg"
+    },
+    {
+      "sourceId": "afe",
+      "source": "爱范儿",
+      "language": "zh",
+      "category": "technology",
+      "title": "真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾",
+      "summary": "圣诞节期间，有黑客给自己准备了一份来自谷歌的「圣诞礼物」——两款 Gemini 模型的代码。 谷歌昨晚发布公告，证实其托管 Gemini 模型的一个独立云端测试环境遭到入侵，涉及 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两款已经公开发布的 AI 模型。 攻击发生在当地时间 12 月 24 日和 25 日，黑客利用与谷歌员工身份凭证有关的安全漏洞，取得了上述两款模型相关版本的代码副本。 图｜官方博客 https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-envi…",
+      "url": "https://www.ifanr.com/1705335?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-30T01:04:43Z",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/1-13.jpg"
+    },
+    {
+      "sourceId": "nytime",
       "source": "纽约时报",
       "language": "zh",
-      "category": "world",
+      "category": "business",
       "title": "特朗普打击古巴或助推北京对台湾武力威慑",
-      "summary": "周一，哈瓦那一处古巴海军基地遭到美国打击后冒起滚滚浓烟。 The New York Times 特朗普总统对古巴的打击可能会助推北京吞并台湾的行动，因为这巩固了中国已在自己的地区运用的一种理念：大国可以将自身意志强加于邻国。 在公开场合，北京谴责了美国对古巴的轰炸，将自己展现为国际法的捍卫者，以及比华盛顿更稳定的全球大国。周二，北京最高外交官员批评了此次袭击，中国和俄罗斯呼吁召开联合国安理会紧急会议。 然而，特朗普为袭击古巴给出的理由或许正合中国领导人习近平的心意，并符合他对台湾——位于中国海岸附近的自治岛屿——的主张。特朗普将此次打击描绘为他所称的“唐罗主义”的一部分——这一主张借鉴了1823年的门罗主义，宣称美国是西半球的霸主。…",
+      "summary": "特朗普的做法巩固了中国的理念：大国可以将自身意志强加于邻国。分析认为，超级大国应将世界划分为各自控制区域的想法或为北京加大对台施压提供更多空间。 The New York Times 周一，哈瓦那一处古巴海军基地遭到美国打击后冒起滚滚浓烟。",
       "url": "https://cn.nytimes.com/world/20261230/trump-cuba-taiwan-china/?utm_source=RSS",
       "publishedAt": "2026-12-30T00:40:19Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-taiwan-cuba-01-hwvk/29int-taiwan-cuba-01-hwvk-master1050.jpg"
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-taiwan-cuba-01-hwvk/29int-taiwan-cuba-01-hwvk-articleLarge.jpg"
+    },
+    {
+      "sourceId": "afe",
+      "source": "爱范儿",
+      "language": "zh",
+      "category": "technology",
+      "title": "早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体",
+      "summary": "· 深圳明年起补贴手机等电子产品，售价超过 6000 元每件补 500 元 · Anthropic 回应 Claude 内置设备检测，确认手机端也曾开展类似测试 · 比亚迪拿到时速 120 公里 L3 测试牌照，现有车型无法 OTA",
+      "url": "https://www.ifanr.com/1705285?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-30T00:14:00Z",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/jensen.jpg"
     },
     {
       "sourceId": "ssp",
@@ -1119,169 +1443,235 @@
       "image": ""
     },
     {
-      "sourceId": "nytimes",
+      "sourceId": "return",
+      "source": "Abnormal Returns",
+      "language": "en",
+      "category": "business",
+      "title": "Tuesday links: explanatory variables",
+      "summary": "Markets What happens after the VIX plunges over the past five weeks? (bilello.blog) If you thought forecasting the stock market was difficult, try Bitcoin. (ritholtz.com) Cybersecurity On the prospects for cybersecurity in 2027 including how rapid patching will cause more outages. (technologyreview.com) Hacking has bec…",
+      "url": "https://abnormalreturns.com/2026/12/29/tuesday-links-explanatory-variables/",
+      "publishedAt": "2026-12-29T18:08:32Z",
+      "image": ""
+    },
+    {
+      "sourceId": "nytime",
       "source": "纽约时报",
       "language": "zh",
-      "category": "world",
+      "category": "business",
       "title": "打击古巴为抗衡俄中影响力？特朗普外交政策混乱矛盾",
-      "summary": "上月，特朗普总统与俄罗斯总统弗拉基米尔·V·普京、中国国家主席习近平在中国深圳。 Doug Mills/The New York Times 特朗普总统表示，他打击古巴是因为该国已成为“对手或潜在对手的登陆基地”。 然而，特朗普对他所指的两个最大对手——中国和俄罗斯——的总体态度却明显不具对抗性。 “好消息是，就我们谈论的那些对手而言，我们与世界其他地区相处得还算不错，”特朗普周一说，似乎承认了这种脱节。 特朗普在古巴问题上的好战立场与他对中国国家主席习近平和俄罗斯总统弗拉基米尔·V·普京的友好路线形成鲜明对比，为本已混乱的美国外交政策增添了新的维度，以及风险。 最近几周，特朗普特意对习近平示好，甚至反驳了呼吁对华采取更强硬立场的共…",
+      "summary": "特朗普指古巴已经成为美国“对手或潜在对手的登陆基地”，但他本人对美国最大的两个对手中俄的态度明显不具有对抗性。这种反差给本已混乱的美国外交政策带来了新风险。 Doug Mills/The New York Times 上月，特朗普总统与俄罗斯总统弗拉基米尔·V·普京、中国国家主席习近平在中国深圳。",
       "url": "https://cn.nytimes.com/usa/20261230/cuba-russia-china-trump/?utm_source=RSS",
       "publishedAt": "2026-12-29T17:24:23Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29dc-cuba-russia-china-mfzk/29dc-cuba-russia-china-mfzk-master1050.jpg"
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29dc-cuba-russia-china-mfzk/29dc-cuba-russia-china-mfzk-articleLarge.jpg"
     },
     {
-      "sourceId": "one",
-      "source": "ONE · 一个",
-      "language": "zh",
-      "category": "world",
-      "title": "VOL.5198 读中文进电企，最好的年纪困在自己的选择里",
-      "summary": "VOL.5198 · 2026-12-30 · 摄影 ｜ 每日一图：表露自己的情感，对我来说是难事，也没有什么人在乎我的情绪反应。 ｜ 每日一文《读中文进电企，最好的年纪困在自己的选择里》 作者/射手作 ｜ 一个问题：今年的跨年，你准备怎么过？",
-      "url": "https://www.wufazhuce.com/article/7424",
-      "publishedAt": "2026-12-29T16:00:00Z",
-      "image": "https://image.wufazhuce.com/Fp2cgmOdcSUW3-O-RCVzI4vcqVKl"
+      "sourceId": "return",
+      "source": "Abnormal Returns",
+      "language": "en",
+      "category": "business",
+      "title": "Research links: generic factors",
+      "summary": "Tuesdays are all about academic (and practitioner) literature at Abnormal Returns. You can check out last week’s edition including a look at...",
+      "url": "https://abnormalreturns.com/2026/12/29/research-links-generic-factors/",
+      "publishedAt": "2026-12-29T14:41:17Z",
+      "image": ""
     },
     {
-      "sourceId": "zhihu",
-      "source": "知乎日报",
-      "language": "zh",
-      "category": "world",
-      "title": "人类明明是顶级杂食动物，胃酸接近食腐动物，为什么连生肉都不敢吃？",
-      "summary": "这么说吧： 动物胃酸排行里，人类空腹胃酸的 pH 值大约只有 1.5，比绝大多数食肉动物和杂食动物都要酸得多，几乎贴着秃鹫。 问题根本不在胃酸不够酸，而在于人类早就靠生火做饭把生存方法都换了。 专性食腐动物（比如秃鹫）平均是 1.3，兼性食腐动物是 1.8，广食性食肉动物是 2.2，杂食动物平均是 2.9，而食草动物则在 4.1 到 6.1 之间。 人类作为一个杂食动物，空腹 1.5 的胃酸强得有些“格格不入”。 这套超规格强酸其实不是为了帮人类消化蛋白，而是早期祖先留下的“生化防火墙”。 在人类还没掌握长矛和用火技术前，早期古人类在非洲草原上干得最多的，就是趁着狮子吃完，捡起石头砸开剩骨头吸骨髓、刮腐肉。 想要啃这些已经开始滋生腐…",
-      "url": "https://daily.zhihu.com/story/9795021",
-      "publishedAt": "2026-12-29T16:00:00Z",
-      "image": "https://picx.zhimg.com/v2-a044d57448a2bc2da8d37a39f15eefea.jpg?source=8673f162"
-    },
-    {
-      "sourceId": "zhihu",
-      "source": "知乎日报",
-      "language": "zh",
-      "category": "world",
-      "title": "如果你的街道出现一只老虎 ，会怎样？",
-      "summary": "先来讲个古，整 40 年前昆明发生的 1986 年 1203 老虎入城袭击事件，该事件影响极大，连那个年月的美联社和洛杉矶时报均发布了报道。 洛杉矶时报历史资料电子档案 虽专门找昆明朋友和相关机构了解，但昆明事件由于年代过于久远，记录资料多为缺损纸质，当事人也大部分退休，无法找到更可靠的详细资料，目前只有当时上海、成都部分媒体资料，其中成都晚报专稿最为详细，现转录如下： 原标题：春城打虎记 十二月三日零点，昆明市潘家湾某停车场附近的几家住户听到了虎叫，他们虽不相信有虎窜入市区，却都谨慎地插好了自家的门栓，直到天已大亮，这些住户们仍是足不出户。 七点左右，昆明市翻胎厂（位于昆明黑林铺）傣族工人李德明在马路上跑步锻炼身体时，从草丛中突然…",
-      "url": "https://daily.zhihu.com/story/9795029",
-      "publishedAt": "2026-12-29T16:00:00Z",
-      "image": "https://picx.zhimg.com/v2-7ead918c024b1a1500b2b8d54fd6548e.jpg?source=8673f162"
-    },
-    {
-      "sourceId": "nytimes",
+      "sourceId": "nytime",
       "source": "纽约时报",
       "language": "zh",
-      "category": "world",
+      "category": "business",
       "title": "特朗普涉台言论暗示重大政策转变？",
-      "summary": "台北的天际线。特朗普关于台湾的言论及其今年的举动与中国专制领导人习近平所推动的议程一致。 Ann Wang/Reuters 特朗普总统已冻结一项价值140亿美元的美国对台军售。他曾批评这座民主岛屿的总统。如今，他在台湾的未来问题上迈出了迄今最引人注目的一步，站在了北京共产党领导人一边：最近几周，他两次表示台湾是中国的一部分。 特朗普此举似乎释放出信号，表明他至少正在考虑推翻美国数十年来的对台与对华政策。美国的官方立场是，在中国对台湾的领土主张或台湾主权问题上不表态。美国对台政策在是否会抵御中国入侵问题上刻意保持模糊，长期以来一直是美中关系中最大的紧张根源。 周日，特朗普在一篇社交媒体帖子中表示不会签署旨在阻止先进半导体芯片流向中国的…",
+      "summary": "特朗普最近几周内两次表示台湾是中国的一部分，这似乎释放出信号，表明他至少正在考虑推翻美国数十年来的对台与对华政策。特朗普的言论也与习近平推动的议程一致。 Ann Wang/Reuters 台北的天际线。特朗普关于台湾的言论及其今年的举动与中国专制领导人习近平所推动的议程一致。",
       "url": "https://cn.nytimes.com/usa/20261229/trump-taiwan-china/?utm_source=RSS",
       "publishedAt": "2026-12-29T04:41:20Z",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-trump-taiwan-tlqj/28dc-trump-taiwan-tlqj-master1050.jpg"
+      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-trump-taiwan-tlqj/28dc-trump-taiwan-tlqj-articleLarge.jpg"
     },
     {
-      "sourceId": "nytimes",
+      "sourceId": "nytime",
       "source": "纽约时报",
       "language": "zh",
-      "category": "world",
+      "category": "business",
+      "title": "关于美国对古巴的军事打击，你需要了解些什么",
+      "summary": "特朗普称打击旨在消除古巴“进攻性无人机和导弹项目”，但没有公开证据证明古巴打算利用遇袭的军事设施攻击美国。民主党人强烈反对袭击，大多数世界领导人也表示不赞同。 Adalberto Roque/Agence France-Presse — Getty Images 周一，哈瓦那的一处军事设施遭美国攻击后冒出滚滚浓烟。",
+      "url": "https://cn.nytimes.com/world/20261229/cuba-us-attack-strikes/?utm_source=RSS",
+      "publishedAt": "2026-12-29T03:08:54Z",
+      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28cuba-live-wtk-0001/28cuba-live-header-port-cbwh-articleLarge.jpg"
+    },
+    {
+      "sourceId": "nytime",
+      "source": "纽约时报",
+      "language": "zh",
+      "category": "business",
+      "title": "美国是如何试图推翻古巴政府的",
+      "summary": "美军周一对哈瓦那发动军事打击，标志着特朗普政府推翻古巴政府的企图大幅升级。美国自今年1月以来一直对古巴实施燃料封锁，加剧了该国的人道主义危机。 Yamil Lage/Agence France-Presse — Getty Images 上个月在哈瓦那。美国对古巴的封锁导致了停电和食品短缺。",
+      "url": "https://cn.nytimes.com/world/20261229/us-cuba-blockade/?utm_source=RSS",
+      "publishedAt": "2026-12-29T03:07:53Z",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-Cuba-WTK-bptw/11int-Cuba-WTK-bptw-articleLarge.jpg"
+    },
+    {
+      "sourceId": "nytime",
+      "source": "纽约时报",
+      "language": "zh",
+      "category": "business",
+      "title": "特朗普将台湾表述为中国一部分，台湾称其言论“错误”",
+      "summary": "特朗普在谈及芯片法案时将台湾表述为中国的一部分，台湾外交部予以驳斥，称台湾和北京“互不隶属”，并表示特朗普的言论无助于台北与华盛顿之间的合作。 Kenny Holston/The New York Times 本月早些时候，中国领导人习近平与特朗普总统举行会晤。分析人士指出，尽管中美两国在争夺技术霸权，但双方仍试图避免爆发全面经济战。",
+      "url": "https://cn.nytimes.com/world/20261229/taiwan-trump-china-chips/?utm_source=RSS",
+      "publishedAt": "2026-12-29T01:14:06Z",
+      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-taiwan-trump-cmhv/28int-taiwan-trump-cmhv-articleLarge.jpg"
+    },
+    {
+      "sourceId": "nytime",
+      "source": "纽约时报",
+      "language": "zh",
+      "category": "business",
+      "title": "新加坡检方对Megaspeed提起刑事诉讼",
+      "summary": "检方指控Megaspeed与另一家公司合谋“非法转移”装有英伟达芯片的服务器，涉案金额超1.6亿美元。此举标志着新加坡在打击美国技术转移方面的行动显著升级。 Danial Hakim/Associated Press 周一，新加坡国家法院，摄于涉及Megaspeed的一场听证会召开之前。",
+      "url": "https://cn.nytimes.com/business/20261229/singapore-megaspeed-charges/?utm_source=RSS",
+      "publishedAt": "2026-12-29T01:07:53Z",
+      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28biz-megaspeed-charges-gflq/28biz-megaspeed-charges-gflq-articleLarge.jpg"
+    },
+    {
+      "sourceId": "nytime",
+      "source": "纽约时报",
+      "language": "zh",
+      "category": "business",
       "title": "在深圳华强北，一个中国梦和一个美国难题",
-      "summary": "深圳华强北电子市场见证了许多中国劳动者的抱负与坚韧。而在批评者眼中，这里是敏感技术贸易失控的象征。 Qilai Shen for The New York Times 在中国南方城市深圳一个巨大电子市场里的小摊位上，蒂娜·程（音）正在推销含有美国英伟达和英特尔公司所造强大芯片的产品。 “对我来说，这里是一个普通人可以大展身手、追逐梦想的地方，”蒂娜·程日前在她简陋的摊位上销售高端显卡时说。 这也是许多中国人眼中的华强北，这里是深圳的一个街区，林立着数以千计的摊位，小企业主们在这里兜售电路板、芯片和其他零部件，希望有一天能发家致富。 华强北被公认为全球最大的电子市场，一座专门为它建的博物馆强调了这种白手起家的精神，宣称：“勇者追梦，一…",
+      "summary": "华强北被公认为全球最大的电子市场，见证了许多中国劳动者的抱负与坚韧，他们白手起家创造财富。而这里也为俄罗斯提供武器零部件，被批评者视为技术贸易失控的象征。 Qilai Shen for The New York Times 深圳华强北电子市场见证了许多中国劳动者的抱负与坚韧。而在批评者眼中，这里是敏感技术贸易失控的象征。",
       "url": "https://cn.nytimes.com/china/20261229/china-russia-shenzhen-chips/?utm_source=RSS",
       "publishedAt": "2026-12-28T22:54:25Z",
-      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-china-dispatch-glzh/10int-china-dispatch-glzh-master1050.jpg"
+      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-china-dispatch-glzh/10int-china-dispatch-glzh-articleLarge.jpg"
     },
     {
-      "sourceId": "one",
-      "source": "ONE · 一个",
-      "language": "zh",
-      "category": "world",
-      "title": "VOL.5197 诗中有真意",
-      "summary": "VOL.5197 · 2026-12-29 · 摄影 ｜ 每日一图：什么事什么人来了都好好接着，结束了不追究。不让纠结在心上多停留一刻。 ｜ 每日一文《诗中有真意》 作者/ ｜ 一个问题：一周的心情｜本周小记精选",
-      "url": "https://www.wufazhuce.com/article/7423",
-      "publishedAt": "2026-12-28T16:00:00Z",
-      "image": "https://image.wufazhuce.com/FizKf-oM9GytVW0l0sfZMGhNNTNz"
+      "sourceId": "return",
+      "source": "Abnormal Returns",
+      "language": "en",
+      "category": "business",
+      "title": "Monday links: outsourcing all decisions",
+      "summary": "Finance Muni bonds look attractive relative to taxable equivalents. (wsj.com) Is it time for private equity to suck it up and start selling their holdings? (fa-mag.com) AI What it's going to take to get OpenAI to the IPO finish line. (ft.com) Singapore filed charges against Megaspeed. (bbc.com) Mideast countries bet bi…",
+      "url": "https://abnormalreturns.com/2026/12/28/monday-links-outsourcing-all-decisions/",
+      "publishedAt": "2026-12-28T18:46:24Z",
+      "image": ""
     },
     {
-      "sourceId": "zhihu",
-      "source": "知乎日报",
-      "language": "zh",
-      "category": "world",
-      "title": "长江口的水是淡水还是海水？",
-      "summary": "南通人应该对这个问题更有发言权。 因为在过去这些年里，南通发生过好几次自来水发咸的状况。 例如，2022 年夏秋季，长江流域各省普遍干旱，长江口来水量降低，海水倒灌，以至于南通从长江口取水的自来水厂，全天都取不到淡水，只能取到上侵的海水，导致自来水发咸。 既然南通有自然水厂肯把取水口设在长江口，说明长江口一定在很多时间内是淡水，从而能够在很大程度上保障淡水供应。 但是上游来水减少，就变成“每潮江水”只能取淡水 1 小时，到半小时，甚至会连续多天都取不到淡水。 说明长江口在很多时间里是咸水，甚至在特殊情况下，连续很多天都是咸水。 长江口的范围，是从江苏江阴的鹅鼻嘴起，到入海口的鸡骨礁，长度 232km。 因此，整个南通邻接的长江，都是…",
-      "url": "https://daily.zhihu.com/story/9794996",
-      "publishedAt": "2026-12-28T16:00:00Z",
-      "image": "https://pica.zhimg.com/v2-1b4018af3a673e750f385340fe0a35e6.jpg?source=8673f162"
+      "sourceId": "return",
+      "source": "Abnormal Returns",
+      "language": "en",
+      "category": "business",
+      "title": "Adviser links: the value of tax deferral",
+      "summary": "Mondays are all about financial adviser-related links here at Abnormal Returns. You can check out last week’s links including a look at...",
+      "url": "https://abnormalreturns.com/2026/12/28/adviser-links-the-value-of-tax-deferral/",
+      "publishedAt": "2026-12-28T15:16:32Z",
+      "image": ""
     },
     {
-      "sourceId": "zhihu",
-      "source": "知乎日报",
+      "sourceId": "nytime",
+      "source": "纽约时报",
       "language": "zh",
-      "category": "world",
-      "title": "你见过什么很搞笑的文物？",
-      "summary": "罗马钱币的搞笑担当，基本上都来自后期帝国和蛮仿，少数来自元首制（尤其是三世纪危机）。 后期帝国的头牌除了李锡尼乌斯，我真的想不到别人。你不能说工匠不努力，但是这东西真的很难不笑。 我并不是说李锡尼乌斯都丑，因为他的侧面像是有很不错的 但是，考虑到他的雕像，我其实觉得正面像的钱币还挺写实的： 罗马在李锡尼乌斯之前，极少尝试将正面胸像放到钱币上。我的记忆中高卢帝国的波斯图姆斯搞出过一个正面的金币，但是即便是那个，其实也不是完全正面，而是半侧面回视的样子。加上三世纪暂且尚可的工匠水平，也就没有很糟糕。怎么也还是要比李锡尼乌斯看着舒服。 蛮仿币就是各有各的搞笑，因为蛮子手艺差异的问题，出来的效果可以从不似常人到完全没有人型： 虽然元首制罗马…",
-      "url": "https://daily.zhihu.com/story/9795003",
-      "publishedAt": "2026-12-28T16:00:00Z",
-      "image": "https://picx.zhimg.com/v2-36ccf4dc063140f77356b1d87268d8af.jpg?source=8673f162"
+      "category": "business",
+      "title": "音乐剧《汉密尔顿》中国巡演未获批",
+      "summary": "该剧制作人表示，原定在上海和北京的演出尚未获批、香港演出被取消、其他三个大陆城市的演出初步许可也被撤回。《汉密尔顿》美国革命的主题可能在中国被视为“问题”。 Justine Matthew 原计划在中国多地巡演的音乐剧《汉密尔顿》目前正在韩国釜山上演。",
+      "url": "https://cn.nytimes.com/culture/20261228/hamilton-china-miranda-seller/?utm_source=RSS",
+      "publishedAt": "2026-12-28T02:56:34Z",
+      "image": "https://static01.nyt.com/images/2026/12/27/arts/27CUL-THEATER-NEWS/27CUL-THEATER-NEWS-articleLarge.jpg"
     },
     {
-      "sourceId": "one",
-      "source": "ONE · 一个",
+      "sourceId": "nytime",
+      "source": "纽约时报",
       "language": "zh",
-      "category": "world",
-      "title": "VOL.5196 一天",
-      "summary": "VOL.5196 · 2026-12-28 · 摄影 ｜ 每日一图：你们别费神了，我认识我的路，我知道我要走的路。 ｜ 每日一文《一天》 作者/安然 ｜ 一个问题：你收到/送出的，最用心的年末礼物是什么？",
-      "url": "https://www.wufazhuce.com/article/7420",
-      "publishedAt": "2026-12-27T16:00:00Z",
-      "image": "https://image.wufazhuce.com/FvsxrN_8AXEw3plQepMR5AlSBw2a"
+      "category": "business",
+      "title": "特朗普称不会签署人工智能芯片管制法案",
+      "summary": "该法案已获两党压倒性多数通过，即使他不签署预计也将生效成为法律。特朗普在社交媒体上发帖称法案没有必要，会严重损害与中国的关系。北京已谴责这项立法并誓言反制。 Eric Lee for The New York Times",
+      "url": "https://cn.nytimes.com/usa/20261228/trump-says-he-will-not-sign-ai-chip-bills/?utm_source=RSS",
+      "publishedAt": "2026-12-28T02:10:36Z",
+      "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27dc-trump-chips-gvwt/27dc-trump-chips-gvwt-articleLarge.jpg"
     },
     {
-      "sourceId": "zhihu",
-      "source": "知乎日报",
+      "sourceId": "nytime",
+      "source": "纽约时报",
       "language": "zh",
-      "category": "world",
-      "title": "花椒的味道那么奇怪，为什么古代最高级别的宠爱会叫「椒房之宠」呢？",
-      "summary": "我父亲是木匠，而我父亲的师傅，木工手艺一绝，民国那时候给大户人家干活，是县里面手艺最好的师傅，木架土坯房那个年代，高级木工师傅的地位普遍比较高，接触到的东西和我们普通老百姓也不一样。以前听他老人家讲，大户人家新房（以前我老家主要是土基房）盖好之后，不会直接入住； 先要以艾草熏场，熏法不是现在搞中医养生那样点燃去熏，那他大爷的是 pm2.5。把艾绒仔细剔出来，捏成一团，埋在草木灰里面，上面放少量燃烧的木炭，利用木炭温度计慢慢激发出里面的挥发油，温度要控制好，不能让艾草冒烟，更不能燃起来，要连续温养 5~7 天，昼夜不停。因为以前的人认为，艾草秉纯阳之性，通过艾熏，土坯房原本的阴性就能被去除，变成适合人居住的空间； 但是土房的墙体里面，…",
-      "url": "https://daily.zhihu.com/story/9794960",
-      "publishedAt": "2026-12-27T16:00:00Z",
-      "image": "https://picx.zhimg.com/v2-c4cf28c53803b9722cd05a5d609f9db1.jpg?source=8673f162"
+      "category": "business",
+      "title": "这是梁杰财故事中让我久久无法释怀的部分",
+      "summary": "语言隔阂塑造着我们看待彼此的方式。用第二语言英语生活的梁杰财在生命的最后时刻是否曾说过什么？他的话又是否会有人愿意倾听？ Charly Triballeau/Agence France-Presse — Getty Images",
+      "url": "https://cn.nytimes.com/opinion/20261224/liang-jiecai-jacky-language/?utm_source=RSS",
+      "publishedAt": "2026-12-28T00:53:32Z",
+      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/23ko-qjck/23ko-qjck-videoLarge.jpg"
     },
     {
-      "sourceId": "zhihu",
-      "source": "知乎日报",
+      "sourceId": "git",
+      "source": "Hello Github月刊",
       "language": "zh",
-      "category": "world",
-      "title": "自然界是否存在捕食者被被捕食者反杀的案例？",
-      "summary": "这海豚跳出水面的时候，背上还趴着一只章鱼。 海豚腾空跃出水面时，背鳍前方仍贴着一只章鱼。 等到海豚脑袋都扎进水里了，这只章鱼还是稳稳贴在原地，一点没有被甩开的意思。 海豚一头扎回水里，背上的章鱼依然没有松手。 这组照片是野生动物摄影师乔迪·洛在 2017 年 3 月拍下的，地点在澳大利亚东海岸的黑斯廷斯河。 游船上的工作人员都认得这头瓶鼻海豚，它是当地海豚群里的一位长辈，大家管它叫“奶奶”。 从水面上看，几条腕摊开，紧贴着“奶奶”的背。 当时有篇报道说，乍一看，还以为这只章鱼搭了海豚的顺风车。[1] 这天，“奶奶”接连跃出水面，好不容易才把背上的章鱼甩掉。后来游船公司证实，“奶奶”把这只章鱼吃了。 至于章鱼是怎么爬到“奶奶”背上去的…",
-      "url": "https://daily.zhihu.com/story/9794965",
-      "publishedAt": "2026-12-27T16:00:00Z",
-      "image": "https://pic1.zhimg.com/v2-72dd6b913fc5893f5529d7f264f7fcea.jpg?source=8673f162"
+      "category": "technology",
+      "title": "HelloGitHub 第 129 期",
+      "summary": "本期共有 40 个项目，包含 C 项目 (2)，C# 项目 (1)，C++ 项目 (2)，Go 项目 (5)，JavaScript 项目 (4)，Kotlin 项目 (1)，Python 项目 (4)，Rust 项目 (3)，Skills (4)，Swift 项目 (3)，人工智能 (5)，其它 (6)",
+      "url": "https://hellogithub.com/periodical/volume/129",
+      "publishedAt": "2026-12-28T00:10:42Z",
+      "image": ""
     },
     {
-      "sourceId": "zhihu",
-      "source": "知乎日报",
+      "sourceId": "nytime",
+      "source": "纽约时报",
       "language": "zh",
-      "category": "world",
-      "title": "一个地名的由来有多少种？",
-      "summary": "第一种是战争或者军事征服之后改定的名字，这种往往包含安、定、平、宁、镇、绥等字眼，分布也往往在边疆和少数民族地区，以至于看上去非常的不团结，所以 49 年之后基本都给改了。比如云南东北的平夷卫，这是明朝在洪武二十三年开设的卫所，扼守湖广经贵州前往云南的必经之路上，位置十分重要，定名‘平夷’，本身也说明了这个卫当时的任务。 然后这里就牵扯到了第二种地名由来——避讳。平夷卫这地方在清代因为忌讳夷字而改为平彝，卫所也改成了县，所以叫平彝县。1954 年，县人大代表龚兴安提出‘平彝’二字有碍民族团结，涉嫌侮辱少数民族彝族，所以改名富源县。 因为避讳而改名的现象在中国非常多，而且从古至今都有，河北恒山因为避讳汉文帝刘恒改成了常山，赵子龙的常山…",
-      "url": "https://daily.zhihu.com/story/9794971",
-      "publishedAt": "2026-12-27T16:00:00Z",
-      "image": "https://picx.zhimg.com/v2-056952ae522ec7902ce392e41709ae82.jpg?source=8673f162"
+      "category": "business",
+      "title": "特朗普称美国已对古巴发动军事打击",
+      "summary": "特朗普称美军摧毁了哈瓦那一处军事设施和海军造船厂。他还警告古巴，若进行报复，美军将发动进一步袭击。这是特朗普政府推翻古巴共产主义政权行动的一次重大升级。 Norlys Perez/Reuters 本月早些时候，古巴和美国国旗在哈瓦那的美国大使馆附近飘扬。",
+      "url": "https://cn.nytimes.com/world/20261228/heres-the-latest/?utm_source=RSS",
+      "publishedAt": "2026-12-27T20:11:45Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-cuba-live-headerlaunch-fczl/22int-cuba-live-headerlaunch-fczl-articleLarge.jpg"
     },
     {
-      "sourceId": "one",
-      "source": "ONE · 一个",
+      "sourceId": "nytime",
+      "source": "纽约时报",
       "language": "zh",
-      "category": "world",
-      "title": "VOL.5195 漫长的请客",
-      "summary": "VOL.5195 · 2026-12-27 · 摄影 ｜ 每日一图：现在大部分人好像都只用头脑生活，跟身体失去了连接。 ｜ 每日一文《漫长的请客》 作者/郑亦 ｜ 一个问题：在你已知的人生里，“最好的时光”出现在哪一年？",
-      "url": "https://www.wufazhuce.com/article/7419",
-      "publishedAt": "2026-12-26T16:00:00Z",
-      "image": "https://image.wufazhuce.com/FrHg8CSSRITvSaMbmH6ssWufyn-i"
+      "category": "business",
+      "title": "英伟达最古老的盟友如何成为中国芯片走私的后门",
+      "summary": "美国和台湾当局指控超微电脑员工利用接触英伟达技术的便利向中国提供芯片，新加坡另一起相关案件也围绕超微电脑的服务器展开。英伟达与超微的关系面临更多审视和质疑。 Photo Illustration by Mark Harris; Source images via Chalinee Thirasupa/Reuters; Mike Segar/Reuters; Ann Wang/Reuters; Getty; Reuters",
+      "url": "https://cn.nytimes.com/technology/20261228/nvidia-supermicro-chip-smuggling/?utm_source=RSS",
+      "publishedAt": "2026-12-27T18:22:47Z",
+      "image": "https://static01.nyt.com/images/2026/12/23/business/00biz-supermicro-SUB/00biz-supermicro-SUB-videoLarge.jpg"
     },
     {
-      "sourceId": "one",
-      "source": "ONE · 一个",
+      "sourceId": "nytime",
+      "source": "纽约时报",
       "language": "zh",
-      "category": "world",
-      "title": "VOL.5194 严冬",
-      "summary": "VOL.5194 · 2026-12-26 · 摄影 ｜ 每日一图：降低要求，快乐则至，烦恼都是由于要求过高。 ｜ 每日一文《严冬》 作者/喵与茶 ｜ 一个问题：一周的心情｜本周小记精选",
-      "url": "https://www.wufazhuce.com/article/7418",
-      "publishedAt": "2026-12-25T16:00:00Z",
-      "image": "https://image.wufazhuce.com/Fr0syiV0dzE2OFL2fllIGrJ6Ymh0"
+      "category": "business",
+      "title": "间谍、幌子公司和走私：中国如何窃取台湾芯片技术",
+      "summary": "台湾半导体产业成为北京机密行动的主要目标，情报机构和科技企业多管齐下：派遣间谍招募台湾芯片工程师、设立隐匿中资所有权的企业、通过转运或盗窃走私芯片和服务器。 Lam Yik Fei for The New York Times 台积电位于台湾西北部新竹的办公楼。这家全球芯片巨头制造由英伟达和其他科技公司设计的先进半导体。",
+      "url": "https://cn.nytimes.com/china/20261228/taiwan-chips-spies-smuggling-china-nvidia/?utm_source=RSS",
+      "publishedAt": "2026-12-27T17:33:36Z",
+      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-china-taiwan-chips-01-kczm/25int-china-taiwan-chips-01-kczm-articleLarge.jpg"
+    },
+    {
+      "sourceId": "return",
+      "source": "Abnormal Returns",
+      "language": "en",
+      "category": "business",
+      "title": "Sunday links: the knowledge base of AI",
+      "summary": "Markets Picking winners in an AI world is only going to get tougher. (howardlindzon.com) Value stocks crushed growth in 2026, creating a rare valuation situation. (ft.com) Coindesk ($COIN) just lost some $80 million in a hack. (coindesk.com) ETFs 2026 was a record year for asset management M&A. (ft.com) In 2026, Goldma…",
+      "url": "https://abnormalreturns.com/2026/12/27/sunday-links-the-knowledge-base-of-ai/",
+      "publishedAt": "2026-12-27T15:57:49Z",
+      "image": ""
+    },
+    {
+      "sourceId": "return",
+      "source": "Abnormal Returns",
+      "language": "en",
+      "category": "business",
+      "title": "Top clicks this week on Abnormal Returns",
+      "summary": "Thanks for checking in with us this weekend. Here are the most clicked on items on Abnormal Returns for the week ended...",
+      "url": "https://abnormalreturns.com/2026/12/27/top-clicks-this-week-on-abnormal-returns-884/",
+      "publishedAt": "2026-12-27T12:42:10Z",
+      "image": ""
+    },
+    {
+      "sourceId": "return",
+      "source": "Abnormal Returns",
+      "language": "en",
+      "category": "business",
+      "title": "Saturday links: daily life continues",
+      "summary": "On Saturdays we catch up with the non-finance related items that we didn’t get to earlier in the week. You can check...",
+      "url": "https://abnormalreturns.com/2026/12/26/saturday-links-daily-life-continues/",
+      "publishedAt": "2026-12-26T12:38:50Z",
+      "image": ""
     },
     {
       "sourceId": "ryf",
@@ -1293,6 +1683,50 @@
       "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
       "publishedAt": "2026-12-25T00:21:46Z",
       "image": "https://cdn.beekka.com/blogimg/asset/202612/bg2026122406.webp"
+    },
+    {
+      "sourceId": "return",
+      "source": "Abnormal Returns",
+      "language": "en",
+      "category": "business",
+      "title": "Thursday links: depleting human expertise",
+      "summary": "Strategy How Situational Awareness nearly blew up. (genuineimpact.substack.com) As investors ramp up their use of AI, there are risks they fall asleep at the wheel. (polymathinvestor.com) Crypto Why is the Trump administration so intent on investing in private companies? (wapo.st) The Trump family's crypto empire is in…",
+      "url": "https://abnormalreturns.com/2026/12/24/thursday-links-depleting-human-expertise/",
+      "publishedAt": "2026-12-24T18:36:37Z",
+      "image": ""
+    },
+    {
+      "sourceId": "return",
+      "source": "Abnormal Returns",
+      "language": "en",
+      "category": "business",
+      "title": "Longform links: meaningful social interaction",
+      "summary": "Thursdays are all about longform links on Abnormal Returns. Wherever possible, free links for premium sites are used. You can check out...",
+      "url": "https://abnormalreturns.com/2026/12/24/longform-links-meaningful-social-interaction/",
+      "publishedAt": "2026-12-24T14:58:54Z",
+      "image": ""
+    },
+    {
+      "sourceId": "return",
+      "source": "Abnormal Returns",
+      "language": "en",
+      "category": "business",
+      "title": "Wednesday links: limits and expectations",
+      "summary": "Markets Winners and losers in the 2026 stock market including Moderna ($MRNA) and Strategy ($MSTR). (giftarticle.ft.com) Trading for a living is harder than it looks. (allstarcharts.com) Finance Why PE managers are relying on partial sales to generate cash. (pitchbook.com) Farm and timberland investing is a long term p…",
+      "url": "https://abnormalreturns.com/2026/12/23/wednesday-links-limits-and-expectations/",
+      "publishedAt": "2026-12-23T17:56:09Z",
+      "image": ""
+    },
+    {
+      "sourceId": "return",
+      "source": "Abnormal Returns",
+      "language": "en",
+      "category": "business",
+      "title": "Personal finance links: exercising agency",
+      "summary": "Wednesdays are all about personal finance here at Abnormal Returns. You can check out last week’s links including a look at the...",
+      "url": "https://abnormalreturns.com/2026/12/23/personal-finance-links-exercising-agency/",
+      "publishedAt": "2026-12-23T14:42:22Z",
+      "image": ""
     },
     {
       "sourceId": "ryf",
@@ -1328,6 +1762,17 @@
       "image": "https://cdn.beekka.com/blogimg/asset/202612/bg2026120203.webp"
     },
     {
+      "sourceId": "git",
+      "source": "Hello Github月刊",
+      "language": "zh",
+      "category": "technology",
+      "title": "HelloGitHub 第 128 期",
+      "summary": "本期共有 41 个项目，包含 C 项目 (2)，C# 项目 (2)，C++ 项目 (1)，Go 项目 (5)，JavaScript 项目 (5)，Python 项目 (4)，Rust 项目 (4)，Skills (6)，Swift 项目 (3)，人工智能 (3)，其它 (6)",
+      "url": "https://hellogithub.com/periodical/volume/128",
+      "publishedAt": "2026-11-27T00:11:37Z",
+      "image": ""
+    },
+    {
       "sourceId": "ryf",
       "source": "阮一峰的网络日志",
       "language": "zh",
@@ -1348,6 +1793,248 @@
       "url": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html",
       "publishedAt": "2026-11-20T00:07:30Z",
       "image": "https://cdn.beekka.com/blogimg/asset/202611/bg2026111901.webp"
+    },
+    {
+      "sourceId": "git",
+      "source": "Hello Github月刊",
+      "language": "zh",
+      "category": "technology",
+      "title": "HelloGitHub 第 127 期",
+      "summary": "本期共有 42 个项目，包含 C 项目 (3)，C# 项目 (1)，C++ 项目 (1)，Go 项目 (4)，JavaScript 项目 (5)，Kotlin 项目 (3)，Python 项目 (5)，Rust 项目 (3)，Skills (4)，Swift 项目 (2)，人工智能 (5)，其它 (5)，开源书籍 (1)",
+      "url": "https://hellogithub.com/periodical/volume/127",
+      "publishedAt": "2026-10-28T00:06:20Z",
+      "image": ""
+    },
+    {
+      "sourceId": "git",
+      "source": "Hello Github月刊",
+      "language": "zh",
+      "category": "technology",
+      "title": "HelloGitHub 第 126 期",
+      "summary": "本期共有 39 个项目，包含 C 项目 (1)，C# 项目 (3)，C++ 项目 (1)，Go 项目 (4)，JavaScript 项目 (5)，Python 项目 (5)，Rust 项目 (3)，Skills (4)，Swift 项目 (4)，人工智能 (5)，其它 (4)",
+      "url": "https://hellogithub.com/periodical/volume/126",
+      "publishedAt": "2026-09-28T00:05:08Z",
+      "image": ""
+    },
+    {
+      "sourceId": "git",
+      "source": "Hello Github月刊",
+      "language": "zh",
+      "category": "technology",
+      "title": "HelloGitHub 第 125 期",
+      "summary": "本期共有 40 个项目，包含 C 项目 (1)，C# 项目 (3)，C++ 项目 (2)，Go 项目 (4)，Java 项目 (2)，JavaScript 项目 (4)，Kotlin 项目 (1)，Python 项目 (4)，Rust 项目 (3)，Skills (4)，Swift 项目 (2)，人工智能 (5)，其它 (5)",
+      "url": "https://hellogithub.com/periodical/volume/125",
+      "publishedAt": "2026-08-28T00:14:02Z",
+      "image": ""
+    },
+    {
+      "sourceId": "git",
+      "source": "Hello Github月刊",
+      "language": "zh",
+      "category": "technology",
+      "title": "HelloGitHub 第 124 期",
+      "summary": "本期共有 40 个项目，包含 C 项目 (2)，C# 项目 (2)，C++ 项目 (1)，Go 项目 (4)，Java 项目 (1)，JavaScript 项目 (5)，Python 项目 (5)，Rust 项目 (2)，Skills (3)，Swift 项目 (3)，人工智能 (5)，其它 (5)，开源书籍 (2)",
+      "url": "https://hellogithub.com/periodical/volume/124",
+      "publishedAt": "2026-07-28T00:10:05Z",
+      "image": ""
+    },
+    {
+      "sourceId": "git",
+      "source": "Hello Github月刊",
+      "language": "zh",
+      "category": "technology",
+      "title": "HelloGitHub 第 123 期",
+      "summary": "本期共有 38 个项目，包含 C 项目 (2)，C# 项目 (1)，C++ 项目 (2)，Go 项目 (4)，JavaScript 项目 (5)，Kotlin 项目 (1)，Python 项目 (5)，Rust 项目 (3)，Skills (4)，Swift 项目 (2)，人工智能 (5)，其它 (4)",
+      "url": "https://hellogithub.com/periodical/volume/123",
+      "publishedAt": "2026-06-29T00:10:22Z",
+      "image": ""
+    },
+    {
+      "sourceId": "git",
+      "source": "Hello Github月刊",
+      "language": "zh",
+      "category": "technology",
+      "title": "HelloGitHub 第 122 期",
+      "summary": "本期共有 39 个项目，包含 C 项目 (2)，C# 项目 (3)，C++ 项目 (2)，Go 项目 (4)，JavaScript 项目 (5)，Python 项目 (4)，Rust 项目 (3)，Skills (3)，Swift 项目 (3)，人工智能 (5)，其它 (5)",
+      "url": "https://hellogithub.com/periodical/volume/122",
+      "publishedAt": "2026-05-28T00:07:51Z",
+      "image": ""
+    },
+    {
+      "sourceId": "git",
+      "source": "Hello Github月刊",
+      "language": "zh",
+      "category": "technology",
+      "title": "HelloGitHub 第 121 期",
+      "summary": "本期共有 40 个项目，包含 C 项目 (1)，C# 项目 (2)，C++ 项目 (2)，Go 项目 (4)，JavaScript 项目 (4)，Kotlin 项目 (1)，Python 项目 (3)，Rust 项目 (4)，Skills (4)，Swift 项目 (3)，人工智能 (5)，其它 (5)，开源书籍 (2)",
+      "url": "https://hellogithub.com/periodical/volume/121",
+      "publishedAt": "2026-04-28T00:05:57Z",
+      "image": ""
+    },
+    {
+      "sourceId": "git",
+      "source": "Hello Github月刊",
+      "language": "zh",
+      "category": "technology",
+      "title": "HelloGitHub 第 120 期",
+      "summary": "本期共有 39 个项目，包含 C 项目 (1)，C# 项目 (4)，C++ 项目 (2)，Go 项目 (4)，Java 项目 (3)，JavaScript 项目 (5)，Kotlin 项目 (2)，Python 项目 (4)，Rust 项目 (2)，Swift 项目 (2)，人工智能 (5)，其它 (5)",
+      "url": "https://hellogithub.com/periodical/volume/120",
+      "publishedAt": "2026-03-27T00:08:31Z",
+      "image": ""
+    },
+    {
+      "sourceId": "git",
+      "source": "Hello Github月刊",
+      "language": "zh",
+      "category": "technology",
+      "title": "HelloGitHub 第 119 期",
+      "summary": "本期共有 41 个项目，包含 C 项目 (2)，C# 项目 (2)，C++ 项目 (2)，Go 项目 (4)，Java 项目 (2)，JavaScript 项目 (5)，Kotlin 项目 (2)，Python 项目 (5)，Rust 项目 (3)，Swift 项目 (3)，人工智能 (6)，其它 (5)",
+      "url": "https://hellogithub.com/periodical/volume/119",
+      "publishedAt": "2026-02-28T00:10:09Z",
+      "image": ""
+    },
+    {
+      "sourceId": "git",
+      "source": "Hello Github月刊",
+      "language": "zh",
+      "category": "technology",
+      "title": "HelloGitHub 第 118 期",
+      "summary": "本期共有 41 个项目，包含 C 项目 (1)，C# 项目 (3)，C++ 项目 (3)，Go 项目 (5)，Java 项目 (2)，JavaScript 项目 (5)，Kotlin 项目 (2)，Python 项目 (5)，Rust 项目 (2)，Swift 项目 (3)，人工智能 (5)，其它 (5)",
+      "url": "https://hellogithub.com/periodical/volume/118",
+      "publishedAt": "2026-01-28T00:10:57Z",
+      "image": ""
+    },
+    {
+      "sourceId": "git",
+      "source": "Hello Github月刊",
+      "language": "zh",
+      "category": "technology",
+      "title": "HelloGitHub 第 117 期",
+      "summary": "本期共有 39 个项目，包含 C 项目 (2)，C# 项目 (3)，C++ 项目 (1)，Go 项目 (4)，Java 项目 (2)，JavaScript 项目 (5)，Kotlin 项目 (2)，PHP 项目 (1)，Python 项目 (5)，Rust 项目 (2)，Swift 项目 (1)，人工智能 (5)，其它 (6)",
+      "url": "https://hellogithub.com/periodical/volume/117",
+      "publishedAt": "2025-12-26T00:03:43Z",
+      "image": ""
+    },
+    {
+      "sourceId": "git",
+      "source": "Hello Github月刊",
+      "language": "zh",
+      "category": "technology",
+      "title": "HelloGitHub 第 116 期",
+      "summary": "本期共有 40 个项目，包含 C 项目 (1)，C# 项目 (2)，C++ 项目 (4)，Go 项目 (4)，Java 项目 (2)，JavaScript 项目 (5)，Kotlin 项目 (2)，PHP 项目 (1)，Python 项目 (5)，Rust 项目 (2)，Swift 项目 (2)，人工智能 (5)，其它 (5)",
+      "url": "https://hellogithub.com/periodical/volume/116",
+      "publishedAt": "2025-11-28T00:02:57Z",
+      "image": ""
+    },
+    {
+      "sourceId": "git",
+      "source": "Hello Github月刊",
+      "language": "zh",
+      "category": "technology",
+      "title": "HelloGitHub 第 115 期",
+      "summary": "本期共有 41 个项目，包含 C 项目 (2)，C# 项目 (3)，C++ 项目 (3)，Go 项目 (3)，Java 项目 (2)，JavaScript 项目 (5)，Kotlin 项目 (2)，Python 项目 (5)，Rust 项目 (2)，Swift 项目 (2)，人工智能 (5)，其它 (6)，开源书籍 (1)",
+      "url": "https://hellogithub.com/periodical/volume/115",
+      "publishedAt": "2025-10-28T00:04:46Z",
+      "image": ""
+    },
+    {
+      "sourceId": "git",
+      "source": "Hello Github月刊",
+      "language": "zh",
+      "category": "technology",
+      "title": "HelloGitHub 第 114 期",
+      "summary": "本期共有 39 个项目，包含 C 项目 (2)，C# 项目 (2)，C++ 项目 (3)，Go 项目 (4)，Java 项目 (2)，JavaScript 项目 (5)，Kotlin 项目 (1)，Python 项目 (5)，Rust 项目 (3)，Swift 项目 (2)，人工智能 (4)，其它 (5)，开源书籍 (1)",
+      "url": "https://hellogithub.com/periodical/volume/114",
+      "publishedAt": "2025-09-27T23:49:05Z",
+      "image": ""
+    },
+    {
+      "sourceId": "git",
+      "source": "Hello Github月刊",
+      "language": "zh",
+      "category": "technology",
+      "title": "HelloGitHub 第 113 期",
+      "summary": "本期共有 40 个项目，包含 C 项目 (3)，C# 项目 (2)，C++ 项目 (3)，Go 项目 (4)，Java 项目 (2)，JavaScript 项目 (5)，Kotlin 项目 (1)，Python 项目 (5)，Rust 项目 (2)，Swift 项目 (2)，人工智能 (5)，其它 (5)，开源书籍 (1)",
+      "url": "https://hellogithub.com/periodical/volume/113",
+      "publishedAt": "2025-08-28T00:09:53Z",
+      "image": ""
+    },
+    {
+      "sourceId": "git",
+      "source": "Hello Github月刊",
+      "language": "zh",
+      "category": "technology",
+      "title": "HelloGitHub 第 112 期",
+      "summary": "本期共有 42 个项目，包含 C 项目 (2)，C# 项目 (2)，C++ 项目 (3)，Go 项目 (4)，Java 项目 (3)，JavaScript 项目 (5)，Kotlin 项目 (1)，Python 项目 (5)，Rust 项目 (2)，Swift 项目 (2)，人工智能 (5)，其它 (6)，开源书籍 (2)",
+      "url": "https://hellogithub.com/periodical/volume/112",
+      "publishedAt": "2025-07-28T00:05:17Z",
+      "image": ""
+    },
+    {
+      "sourceId": "git",
+      "source": "Hello Github月刊",
+      "language": "zh",
+      "category": "technology",
+      "title": "HelloGitHub 第 111 期",
+      "summary": "本期共有 41 个项目，包含 C 项目 (1)，C# 项目 (2)，C++ 项目 (3)，Go 项目 (4)，Java 项目 (2)，JavaScript 项目 (5)，Kotlin 项目 (2)，Objective-C 项目 (1)，Python 项目 (5)，Rust 项目 (3)，Swift 项目 (2)，人工智能 (5)，其它 (6)",
+      "url": "https://hellogithub.com/periodical/volume/111",
+      "publishedAt": "2025-06-26T23:56:20Z",
+      "image": ""
+    },
+    {
+      "sourceId": "git",
+      "source": "Hello Github月刊",
+      "language": "zh",
+      "category": "technology",
+      "title": "HelloGitHub 第 110 期",
+      "summary": "本期共有 41 个项目，包含 C 项目 (1)，C# 项目 (3)，C++ 项目 (3)，CSS 项目 (1)，Go 项目 (4)，Java 项目 (2)，JavaScript 项目 (5)，Kotlin 项目 (1)，Python 项目 (5)，Rust 项目 (2)，Swift 项目 (1)，人工智能 (5)，其它 (6)，开源书籍 (2)",
+      "url": "https://hellogithub.com/periodical/volume/110",
+      "publishedAt": "2025-05-28T00:05:12Z",
+      "image": ""
+    },
+    {
+      "sourceId": "git",
+      "source": "Hello Github月刊",
+      "language": "zh",
+      "category": "technology",
+      "title": "HelloGitHub 第 109 期",
+      "summary": "本期共有 43 个项目，包含 C 项目 (2)，C# 项目 (3)，C++ 项目 (2)，Go 项目 (4)，Java 项目 (2)，JavaScript 项目 (5)，Kotlin 项目 (1)，PHP 项目 (1)，Python 项目 (5)，Rust 项目 (3)，Swift 项目 (2)，人工智能 (5)，其它 (5)，开源书籍 (3)",
+      "url": "https://hellogithub.com/periodical/volume/109",
+      "publishedAt": "2025-04-28T00:00:16Z",
+      "image": ""
+    },
+    {
+      "sourceId": "git",
+      "source": "Hello Github月刊",
+      "language": "zh",
+      "category": "technology",
+      "title": "HelloGitHub 第 108 期",
+      "summary": "本期共有 38 个项目，包含 C 项目 (3)，C# 项目 (1)，C++ 项目 (3)，CSS 项目 (1)，Go 项目 (2)，Java 项目 (1)，JavaScript 项目 (5)，Kotlin 项目 (1)，Python 项目 (5)，Rust 项目 (2)，Swift 项目 (1)，人工智能 (5)，其它 (5)，开源书籍 (3)",
+      "url": "https://hellogithub.com/periodical/volume/108",
+      "publishedAt": "2025-03-27T23:52:53Z",
+      "image": ""
+    },
+    {
+      "sourceId": "git",
+      "source": "Hello Github月刊",
+      "language": "zh",
+      "category": "technology",
+      "title": "HelloGitHub 第 107 期",
+      "summary": "本期共有 43 个项目，包含 C 项目 (2)，C# 项目 (3)，C++ 项目 (3)，Go 项目 (5)，Java 项目 (2)，JavaScript 项目 (5)，Kotlin 项目 (1)，Python 项目 (5)，Rust 项目 (3)，Swift 项目 (2)，人工智能 (5)，其它 (6)，开源书籍 (1)",
+      "url": "https://hellogithub.com/periodical/volume/107",
+      "publishedAt": "2025-02-28T00:00:24Z",
+      "image": ""
+    },
+    {
+      "sourceId": "git",
+      "source": "Hello Github月刊",
+      "language": "zh",
+      "category": "technology",
+      "title": "HelloGitHub 第 106 期",
+      "summary": "本期共有 42 个项目，包含 C 项目 (1)，C# 项目 (2)，C++ 项目 (4)，Go 项目 (4)，Java 项目 (2)，JavaScript 项目 (5)，Kotlin 项目 (2)，Python 项目 (5)，Rust 项目 (3)，Swift 项目 (2)，人工智能 (4)，其它 (6)，开源书籍 (2)",
+      "url": "https://hellogithub.com/periodical/volume/106",
+      "publishedAt": "2025-01-27T00:07:40Z",
+      "image": ""
     },
     {
       "sourceId": "kr",
@@ -1399,7 +2086,7 @@
       "language": "zh",
       "category": "technology",
       "title": "求购Deepseek老股份额；求购月之暗面老股份额｜资情留言板第186期",
-      "summary": "资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。 本文是这个栏目的第186期。如果你对本文提到的相关的交易线索感���趣，希望接触这些潜在的交易对手，或者如果你手中直接握有希望交易的资金或者资产，欢迎与我们联系。（邮箱：zcjy@36kr.com） 一、本月新增 1、求购Deepseek老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约5000万人民币 交易方式：直接老股交易，可以接受锚定份额和进入结构 联系方式：zcjy@36kr.com 2、求购月之暗面老股份额（…",
+      "summary": "资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。 本文是这个栏目的第186期。如果你对本文提到的相关的交易线索感兴趣，希望接触这些潜在的交易对手，或者如果你手中直接握有希望交易的资金或者资产，欢迎与我们联系。（邮箱：zcjy@36kr.com） 一、本月新增 1、求购Deepseek老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约5000万人民币 交易方式：直接老股交易，可以接受锚定份额和进入结构 联系方式：zcjy@36kr.com 2、求购月之暗面老股份额（预期…",
       "url": "https://36kr.com/p/3989837206338560?f=rss",
       "publishedAt": "2026-12-31 17:03:01  +0800",
       "image": ""
