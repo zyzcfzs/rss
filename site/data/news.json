@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T04:17:23Z",
+  "updatedAt": "2027-01-01T04:29:08Z",
   "sources": [
     {
       "id": "kr",
@@ -8,7 +8,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T04:17:23Z"
+      "lastSuccess": "2027-01-01T04:29:08Z"
     },
     {
       "id": "xiaozhong",
@@ -16,7 +16,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T04:17:23Z"
+      "lastSuccess": "2027-01-01T04:29:08Z"
     },
     {
       "id": "ryf",
@@ -24,7 +24,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T04:17:23Z"
+      "lastSuccess": "2027-01-01T04:29:08Z"
     },
     {
       "id": "ssp",
@@ -32,7 +32,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T04:17:23Z"
+      "lastSuccess": "2027-01-01T04:29:08Z"
     },
     {
       "id": "one",
@@ -40,7 +40,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T04:17:23Z"
+      "lastSuccess": "2027-01-01T04:29:08Z"
     },
     {
       "id": "nytimes",
@@ -48,7 +48,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T04:17:23Z"
+      "lastSuccess": "2027-01-01T04:29:08Z"
     },
     {
       "id": "zhihu",
@@ -56,7 +56,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T04:17:23Z"
+      "lastSuccess": "2027-01-01T04:29:08Z"
     },
     {
       "id": "xueqiu",
@@ -64,15 +64,15 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T04:17:23Z"
+      "lastSuccess": "2027-01-01T04:29:08Z"
     },
     {
-      "id": "bloomberg",
-      "name": "彭博社",
+      "id": "zaobao",
+      "name": "联合早报",
       "category": "business",
-      "language": "en",
+      "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T04:17:23Z"
+      "lastSuccess": "2027-01-01T04:29:08Z"
     },
     {
       "id": "ft",
@@ -80,20 +80,75 @@
       "category": "business",
       "language": "en",
       "status": "ok",
-      "lastSuccess": "2027-01-01T04:17:23Z"
+      "lastSuccess": "2027-01-01T04:29:08Z"
     }
   ],
   "articles": [
     {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
       "category": "business",
-      "title": "RBI Chief Sees Limited Hit to India’s Growth From Rate Hike",
-      "summary": "India’s economy is strong enough to withstand December’s jumbo interest-rate hike, Reserve Bank of India Governor Sanjay Malhotra said, downplaying concerns about a slowdown.",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/rbi-chief-sees-limited-hit-to-india-s-growth-from-rate-hike",
-      "publishedAt": "2027-01-01T03:11:59Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i9TC6j.W.5R8/v0/360x-1.webp"
+      "title": "邻里伙伴计划丰富退休生活 乐龄居民捐积分助低收入家庭学生",
+      "summary": "通过邻里伙伴计划丰富退休生活，三名年长者不仅结交新朋友，也找到回馈社区的途径，他们捐出完成邻里任务所获取的积分，帮助来自较低收入家庭的学生。",
+      "url": "https://www.zaobao.com/news/singapore/story20270101-10221210",
+      "publishedAt": "2027-01-01T04:00:00Z",
+      "image": "https://dss0.zbstatic5.com/image/zaobao/a3357ae24940b772910fa0741b21494c3ca02db8ebe3b8be25d044de03de24b7.jpg?o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "柔佛州永平元旦前夕发生车祸致4死3伤",
+      "summary": "马来西亚柔佛州永平于新年前夕（2026年12月31日）发生三车相撞事故，造成四人死亡，其中包括两名儿童。",
+      "url": "https://www.zaobao.com/news/sea/story20270101-10233179",
+      "publishedAt": "2027-01-01T03:50:17Z",
+      "image": ""
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "赖清德：特朗普签署《豪猪法案》证明台美关系持续强韧",
+      "summary": "台湾总统赖清德在发表新年讲话后受访时说，美国总统签署《豪猪法案》证明台美关系持续强韧。",
+      "url": "https://www.zaobao.com/news/china/story20270101-10233132",
+      "publishedAt": "2027-01-01T03:45:38Z",
+      "image": "https://dss0.zbstatic5.com/image/zaobao/4e709c1d5d8bad0570fe08abc6ce6e381687f46085e09f181e45b052292e6589.jpg?o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "首次以新身份亮相 班禅兼任中国藏语系高级佛学院院长",
+      "summary": "中国全国政协常委、中国佛教协会副会长、中国佛教协会西藏分会会长班禅额尔德尼·确吉杰布，星期四（12月31日）在北京以中国藏语系高级佛学院院长身份，出席第十五届藏传佛教教义阐释研讨会并代表主办方致辞。这相信是班禅额尔德尼·确吉杰布首次以新身份公开亮相。",
+      "url": "https://www.zaobao.com/news/china/story20270101-10233143",
+      "publishedAt": "2027-01-01T03:37:43Z",
+      "image": "https://dss0.zbstatic5.com/image/zaobao/63c0501cd0829023d0443ada6206ceb23c989393e942c7f0e8cd0fbc0606e44a.jpg?o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "特朗普：卡斯特罗家族成员应该会离开古巴",
+      "summary": "美国总统特朗普（左）星期四在第一夫人梅拉尼娅陪同下，步入海湖庄园参加跨年派对。他向记者说，长期主导古巴政局的卡斯特罗家族预计将选择离开。（路透社） 美国总统特朗普预计长期主导古巴政府的卡斯特罗家族将离开古巴。 特朗普在星期四（2026年12月31日）晚间步入佛罗里达州海湖庄园参加跨年派对、回答记者提问时这么说。 美国在星期一（12月28日）对哈瓦那展开空袭，特朗普过后宣称，国务卿鲁比奥正在与古巴官员进行”极好的对话“，提出美方对古巴的条件。不过古巴否认这个说法。消息指，鲁比奥正在与前国家主席劳尔·卡斯特罗（Raul Castro）的孙子劳尔利托（Raulito）对话。 延伸阅读 美情报评估：特朗普虽加大施压 古巴政权仍稳固 美国施压…",
+      "url": "https://www.zaobao.com/news/world/story20270101-10233057",
+      "publishedAt": "2027-01-01T03:29:13Z",
+      "image": "https://dss0.zbstatic5.com/image/zaobao/43e42cfad96fa0471670216e0725f8dc28e21a8c64c3b576c4619721fb7aeb57.jpg?o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "碧桂园暂停偿付部分外债本息",
+      "summary": "中国房地产开发商碧桂园宣布，暂停偿付原始本金总金额超120亿美元（美元，下同，156亿新元）的部分境外债务本息。",
+      "url": "https://www.zaobao.com/news/china/story20270101-10233041",
+      "publishedAt": "2027-01-01T03:16:51Z",
+      "image": "https://dss0.zbstatic5.com/image/zaobao/58716789a80b78c3c9891861649d00be6014b93488579b06645435196e2cbcc1.jpg?o=zbimg&oloc=se"
     },
     {
       "sourceId": "ft",
@@ -107,37 +162,48 @@
       "image": "https://images.wsj.net/im-44793993?size=1.333&width=1280"
     },
     {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
       "category": "business",
-      "title": "Malaysia’s Anwar Says Zahid Out of Cabinet as Other UMNO Ministers Return",
-      "summary": "Malaysia Prime Minister Anwar Ibrahim said his former deputy, Ahmad Zahid Hamidi, will no longer be in the government’s cabinet, while all other ministers from United Malays National Organisation will resume their duties.",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/anwar-ibrahim-umno-zahid-hamidi-out-of-cabinet-other-ministers",
-      "publishedAt": "2027-01-01T02:53:19Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iJm08JTJ8tqY/v0/360x-1.webp"
+      "title": "马国男来新工作误坠网贷陷阱 遭恐吓烧住家及掳至柬埔寨卖器官",
+      "summary": "一名在新加坡工作的马来西亚籍技术人员因创业失败背负债务，误信脸书广告坠入非法网贷陷阱。尽管他事后偿还4000新元，仍遭他人上门泼漆，雇主也被骚扰，导致他丢掉工作，更被对方威胁纵火及绑架至柬埔寨贩卖器官。",
+      "url": "https://www.zaobao.com/news/singapore/story20270101-10232702",
+      "publishedAt": "2027-01-01T02:56:09Z",
+      "image": "https://dss0.zbstatic5.com/image/zaobao/cf27050866fd9a9c360d29cfdb40d92c3666abfd79ae2a23f59ae28cc9691900.jpg?o=zbimg&oloc=se"
     },
     {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
       "category": "business",
-      "title": "Japan’s Takaichi Vows to Boost Economy Through Fiscal Policy",
-      "summary": "Japan’s Prime Minister Sanae Takaichi pledged Friday to spur economic growth through proactive fiscal spending, seeking to create a virtuous cycle of stronger investment, corporate growth and rising wages.",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/japan-takaichi-economy-fiscal-policy-investment-corporate-growth-rising-wages",
-      "publishedAt": "2027-01-01T02:53:17Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iuNjF2aoinEo/v0/360x-1.webp"
+      "title": "美国加利福尼亚州暴风雨中迎新年",
+      "summary": "受厄尔尼诺影响的一连串风暴在2026年最后一日导致美国加利福尼亚州暴雨成灾，甚至催生了一场龙卷风。气象预报警告，最恶劣的天气将在当地时间周四夜间至2027年最初几个小时内到来。",
+      "url": "https://www.zaobao.com/news/world/story20270101-10232931",
+      "publishedAt": "2027-01-01T02:46:31Z",
+      "image": "https://dss0.zbstatic5.com/image/zaobao/60b61ab8b0bcfed55e1dfded2168dcf93032a871d98033d358d191aaee51a0c3.jpg?o=zbimg&oloc=se"
     },
     {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
       "category": "business",
-      "title": "Trump Says Nothing Imminent on Iran Amid Worries of New Strikes",
-      "summary": "President Donald Trump said there was “nothing imminent” planned when asked about the possibility of fresh US strikes on Iran, amid heightened fears of a new round of fighting in the Middle East.",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/trump-says-nothing-imminent-iran-worries-new-strikes-middle-east",
-      "publishedAt": "2027-01-01T02:21:49Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iW1svznYml0k/v0/360x-1.webp"
+      "title": "2026年前11个月中国共发行地方政府债券逾10万亿人民币",
+      "summary": "中国财政部星期四（12月31日）公布数据显示，2026年1月至11月，全国发行新增地方政府债券5万零589亿元（人民币，下同，9663亿新元），其中一般债券7251亿元、专项债券4万3338亿元。全国发行再融资债券5万3276亿元，全国发行地方政府债券合计10万3865亿元。",
+      "url": "https://www.zaobao.com/news/china/story20270101-10232912",
+      "publishedAt": "2027-01-01T02:33:03Z",
+      "image": ""
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "新疆MERS病患家庭成员检测呈阳性 世卫评估人传人可能性",
+      "summary": "世界卫生组织通报，中国新疆其中一名中东呼吸综合征（MERS）患者的家庭成员检测呈阳性，因此需要开展进一步的流行病学和实验室调查，确认是否为新增病例，以及评估人传人的可能性。",
+      "url": "https://www.zaobao.com/news/china/story20270101-10232842",
+      "publishedAt": "2027-01-01T02:15:01Z",
+      "image": "https://dss0.zbstatic5.com/image/zaobao/858045713564b4385d6456c6c08a1dac0abe17fa57f4b0c728691650aa54e9d5.jpg?o=zbimg&oloc=se"
     },
     {
       "sourceId": "xueqiu",
@@ -239,28 +305,6 @@
       "image": ""
     },
     {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "Taiwan’s Lai Urges Stronger China Deterrence Citing Hong Kong",
-      "summary": "Taiwanese President Lai Ching-te called for stronger military deterrence against China, invoking Hong Kong’s experience as a warning against relying on Beijing’s promises while reiterating his willingness to engage in dialogue.",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/taiwan-lai-ching-te-stronger-china-deterrence-citing-hong-kong",
-      "publishedAt": "2027-01-01T01:33:04Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iMhjtjdZJqHQ/v1/360x-1.webp"
-    },
-    {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "Panama Ex-President Martinelli Convicted in Odebrecht Graft Case",
-      "summary": "A criminal court in Panama convicted former President Ricardo Martinelli of money laundering in a corruption case centered on a decade-old bribery scandal involving Brazilian construction company Odebrecht.",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/ricardo-martinelli-ex-president-of-panama-convicted-odebrecht-graft-case",
-      "publishedAt": "2027-01-01T01:23:40Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i1ltAuS.CMzM/v1/360x-1.webp"
-    },
-    {
       "sourceId": "xueqiu",
       "source": "雪球热门",
       "language": "zh",
@@ -305,17 +349,6 @@
       "image": "https://images.wsj.net/im-20830513?size=1.333&width=1280"
     },
     {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "California Says Yes to Trump’s Federal School Choice Program",
-      "summary": "California will participate in President Donald Trump’s new controversial school choice program as Gavin Newsom becomes the latest Democratic governor to opt his state into the initiative despite opposition from teachers unions.",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/california-trump-federal-school-choice-program-education-freedom-tax-credit",
-      "publishedAt": "2027-01-01T00:50:09Z",
-      "image": ""
-    },
-    {
       "sourceId": "xueqiu",
       "source": "雪球热门",
       "language": "zh",
@@ -325,17 +358,6 @@
       "url": "https://xueqiu.com/6794427318/423083287",
       "publishedAt": "2027-01-01T00:35:00Z",
       "image": ""
-    },
-    {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "South Korea Exports Rise for 19th Month as Chip Boom Endures",
-      "summary": "South Korea’s exports extended their robust growth in December, driven by global demand for semiconductors as momentum from the artificial intelligence investment boom showed little sign of abating.",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/south-korea-exports-rise-for-19th-month-on-historic-chip-boom",
-      "publishedAt": "2027-01-01T00:30:40Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i0N6k3n0aMcc/v0/360x-1.webp"
     },
     {
       "sourceId": "xiaozhong",
@@ -371,17 +393,6 @@
       "image": "https://xqimg.imedao.com/1a2cc9c605814f1d3fba51a3.png"
     },
     {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "Burnham Pledges ‘Year of Doing’ for UK Amid Spending Crunch",
-      "summary": "Prime Minister Andy Burnham said 2027 would be a “year of doing” as he seeks to bear down on the cost of living and deliver on a long list of promises.",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/burnham-pledges-year-of-doing-for-uk-amid-spending-crunch",
-      "publishedAt": "2027-01-01T00:01:00Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ieDqkc_2Edyc/v2/360x-1.webp"
-    },
-    {
       "sourceId": "ft",
       "source": "华尔街日报",
       "language": "en",
@@ -415,17 +426,6 @@
       "image": "https://opinion-images.wsj.net/im-88522651/?size=1.5005861664712778&width=1280"
     },
     {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "Vance Silent on Cuba as Trump Interventions Loom Over 2028 Bid",
-      "summary": "President Donald Trump’s strike on Cuba divided leaders throughout the region and lawmakers in Washington.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/vance-silent-cuba-trump-interventions-2028-bid-marco-rubio",
-      "publishedAt": "2026-12-31T23:37:46Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/inMN6n5s.vJU/v1/360x-1.webp"
-    },
-    {
       "sourceId": "ft",
       "source": "华尔街日报",
       "language": "en",
@@ -446,17 +446,6 @@
       "url": "https://www.wsj.com/opinion/colombia-u-n-ambassador-mauricio-gaona-cuba-7c9c0a83",
       "publishedAt": "2026-12-31T23:32:00Z",
       "image": "https://opinion-images.wsj.net/im-92504725/?size=1.5005861664712778&width=1280"
-    },
-    {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "Trump Directs Use of Cold War Law to Probe Cuba-Linked Groups",
-      "summary": "President Donald Trump directed the US attorney general to investigate whether individuals and organizations linked to Cuba are liable under a Cold War-era law that was used to crackdown on Communist groups and their members.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-cold-war-law-probe-cuba-democratic-socialists-america-dsa-communist-control-act",
-      "publishedAt": "2026-12-31T23:15:12Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iyTV6EieZQ1w/v1/360x-1.webp"
     },
     {
       "sourceId": "ft",
@@ -503,17 +492,6 @@
       "image": "https://images.wsj.net/im-50698695?size=1.578&width=1280"
     },
     {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "Trump Cuts Auto Tariff Rate For Firms That Expand US Production",
-      "summary": "President Donald Trump announced a plan to offer lower tariff rates for global auto manufacturers that build new plants in the US.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-cuts-auto-tariff-rate-for-firms-that-expand-us-production",
-      "publishedAt": "2026-12-31T22:13:08Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i1dHJdEzyQoo/v1/360x-1.webp"
-    },
-    {
       "sourceId": "xueqiu",
       "source": "雪球热门",
       "language": "zh",
@@ -523,138 +501,6 @@
       "url": "https://xueqiu.com/1972422777/423079280",
       "publishedAt": "2026-12-31T22:01:43Z",
       "image": ""
-    },
-    {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
-      "summary": "The “bear market in diversification” continues to live up to its name.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year",
-      "publishedAt": "2026-12-31T21:44:04Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iHKvCgF.UuJE/v1/360x-1.webp"
-    },
-    {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "Virginia Is Fifth State to Declare Emergency After Cyberattacks",
-      "summary": "Virginia Governor Abigail Spanberger declared an emergency after cyberattacks on the state’s social services and wildlife agencies, joining four other states that made similar moves earlier this month.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/virginia-is-fifth-state-to-declare-emergency-after-cyberattacks",
-      "publishedAt": "2026-12-31T21:43:25Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iUX2ZsMyWM_E/v1/360x-1.webp"
-    },
-    {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "Trump Plans 35% Tariff on Canadian Vehicles and Parts",
-      "summary": "President Donald Trump said he plans to increase tariffs on imports of Canadian-made vehicles and auto parts to 35%, a major escalation in the trade battle between two allies that would upend supply chains in one of North America’s most important industries.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-plans-35-tariff-on-canadian-vehicles-and-parts",
-      "publishedAt": "2026-12-31T21:42:29Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/it4Bu2R90TrI/v1/360x-1.webp"
-    },
-    {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "Trump Names EPA Chief Zeldin as Acting Ambassador to the UN",
-      "summary": "President Donald Trump said he is tapping Lee Zeldin, the head of the Environmental Protection Agency, to also serve as acting US ambassador to the United Nations.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-names-epa-chief-zeldin-as-acting-ambassador-to-the-un",
-      "publishedAt": "2026-12-31T21:20:39Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i1iX1F8B5X00/v1/360x-1.webp"
-    },
-    {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "China Sets Framework for Retaliation Against Financial Sanctions",
-      "summary": "China is laying the legal groundwork to hit back at potential financial sanctions, with legislation asserting Beijing’s authority to counter strike overseas measures targeting Chinese interests in areas ranging from currency to payments.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/china-sets-framework-for-retaliation-against-financial-sanctions",
-      "publishedAt": "2026-12-31T21:19:08Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iaoj9Kj.8vNw/v1/360x-1.webp"
-    },
-    {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "LA Lakers $12.5 Billion Sale Cleared as Buss Family Settles",
-      "summary": "Jeanie Buss, a part owner of the Los Angeles Lakers basketball team, has settled litigation she brought against her family, clearing the way for a sale of the franchise.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/jeanie-buss-settles-litigation-regarding-sale-of-la-lakers",
-      "publishedAt": "2026-12-31T20:19:14Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i51XL5dAM6Ec/v1/360x-1.webp"
-    },
-    {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "FAA Finalizes Deal for US to Acquire Stake in Contractor ASI",
-      "summary": "The Federal Aviation Administration finalized a deal to give the US government the ability to buy a stake in the startup that supplied an artificial intelligence tool to the agency designed to reduce flight delays.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/faa-finalizes-deal-for-us-to-acquire-stake-in-contractor-asi",
-      "publishedAt": "2026-12-31T20:15:43Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i1DXV8LsQ1Ww/v0/360x-1.webp"
-    },
-    {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "Macron Calls on French to Resist Defeatism in Presidential Vote",
-      "summary": "Emmanuel Macron called on the French people to resist giving into anger when they vote to replace him in April, acknowledging he’d failed to achieve everything he set out to during a decade in power.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/macron-calls-on-french-to-resist-defeatism-in-presidential-vote",
-      "publishedAt": "2026-12-31T20:12:26Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iMPFunliDQvE/v1/360x-1.webp"
-    },
-    {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "State Farm Agrees to Reexamine LA Wildfire Claims in Settlement",
-      "summary": "State Farm reached a settlement with California state insurance officials to give thousands of policyholders an opportunity to challenge disputed insurance claims from wildfires that devastated some Los Angeles neighborhoods two years ago.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/state-farm-agrees-to-reexamine-la-wildfire-claims-in-settlement",
-      "publishedAt": "2026-12-31T20:08:15Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iDmMiDQ.iI2M/v1/360x-1.webp"
-    },
-    {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "Nvidia-Backed Startup Wins FCC Approval for Orbital Data Centers",
-      "summary": "The US Federal Communications Commission issued its second approval for an orbital data center network, authorizing a plan by Nvidia Corp.-backed Starcloud Inc. to operate as many as 88,000 satellites.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers",
-      "publishedAt": "2026-12-31T19:17:04Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iwn9XP9m33NE/v1/360x-1.webp"
-    },
-    {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "Dollar Extends Rally to Reach Highest Level Since March 2025",
-      "summary": "The dollar extended its rally on the final day of the year to reach its highest level since March 2025, as a jump in oil prices fanned inflation concerns and cemented expectations for further Federal Reserve interest-rate increases.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/dollar-extends-rally-to-reach-highest-level-since-march-2025",
-      "publishedAt": "2026-12-31T18:54:30Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iBPP0NEhd6fU/v0/360x-1.webp"
-    },
-    {
-      "sourceId": "bloomberg",
-      "source": "彭博社",
-      "language": "en",
-      "category": "business",
-      "title": "Why Is Trump Threatening Iran’s Pickaxe Mountain Site?",
-      "summary": "Amid concerns about an escalation of the simmering war the US and Israel have fought with Iran, one potential target is a central focus. US President Donald Trump has repeatedly threatened to bomb Pickaxe Mountain, a heavily fortified underground complex in Iran suspected of housing nuclear-related facilities. While it…",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/what-s-pickaxe-mountain-the-iranian-complex-trump-threatens-to-bomb",
-      "publishedAt": "2026-12-31T18:42:28Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/imsqN.BMBwvE/v0/360x-1.webp"
     },
     {
       "sourceId": "ft",
@@ -1663,7 +1509,7 @@
       "language": "zh",
       "category": "technology",
       "title": "上海2026全年二手房成交突破29万套，创下近5年来新高",
-      "summary": "2026年上海楼市保持平稳。安居客上海统计显示，全年内累计网签292418套（含商业），比2025年多卖38303套，同比增长约15%，创下近5年来新高。其中，12月单月二手房成交24183套（含商业），已连续10个月突破2.3万套、连续3个月突破2.4万套。房价方面，国家统计局数据显示，自2026年2月以来，上海二手房价连续10个月环比上涨，并在同年9月首次实现同比回升、到11月同比涨幅扩大至3.3%���（第一财经）",
+      "summary": "2026年上海楼市保持平稳。安居客上海统计显示，全年内累计网签292418套（含商业），比2025年多卖38303套，同比增长约15%，创下近5年来新高。其中，12月单月二手房成交24183套（含商业），已连续10个月突破2.3万套、连续3个月突破2.4万套。房价方面，国家统计局数据显示，自2026年2月以来，上海二手房价连续10个月环比上涨，并在同年9月首次实现同比回升、到11月同比涨幅扩大至3.3%。（第一财经）",
       "url": "https://36kr.com/newsflashes/4136957169657345?f=rss",
       "publishedAt": "2027-01-01 10:50:27  +0800",
       "image": ""
