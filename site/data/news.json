@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T03:40:06Z",
+  "updatedAt": "2027-01-01T03:41:48Z",
   "sources": [
     {
       "id": "kr",
@@ -8,7 +8,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T03:40:06Z"
+      "lastSuccess": "2027-01-01T03:41:48Z"
     },
     {
       "id": "xiaozhong",
@@ -16,7 +16,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T03:40:06Z"
+      "lastSuccess": "2027-01-01T03:41:48Z"
     },
     {
       "id": "ryf",
@@ -24,7 +24,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T03:40:06Z"
+      "lastSuccess": "2027-01-01T03:41:48Z"
     },
     {
       "id": "ssp",
@@ -32,7 +32,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T03:40:06Z"
+      "lastSuccess": "2027-01-01T03:41:48Z"
     },
     {
       "id": "one",
@@ -40,7 +40,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T03:40:06Z"
+      "lastSuccess": "2027-01-01T03:41:48Z"
     },
     {
       "id": "nytimes",
@@ -48,7 +48,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T03:40:06Z"
+      "lastSuccess": "2027-01-01T03:41:48Z"
     },
     {
       "id": "zhihu",
@@ -56,7 +56,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T03:40:06Z"
+      "lastSuccess": "2027-01-01T03:41:48Z"
     },
     {
       "id": "xueqiu",
@@ -64,7 +64,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T03:40:06Z"
+      "lastSuccess": "2027-01-01T03:41:48Z"
     },
     {
       "id": "bloomberg",
@@ -72,7 +72,7 @@
       "category": "business",
       "language": "en",
       "status": "ok",
-      "lastSuccess": "2027-01-01T03:40:06Z"
+      "lastSuccess": "2027-01-01T03:41:48Z"
     },
     {
       "id": "ft",
@@ -80,7 +80,7 @@
       "category": "business",
       "language": "en",
       "status": "ok",
-      "lastSuccess": "2027-01-01T03:40:06Z"
+      "lastSuccess": "2027-01-01T03:41:48Z"
     }
   ],
   "articles": [
@@ -1597,7 +1597,7 @@
       "language": "zh",
       "category": "technology",
       "title": "200元/盒的国产流感新药，比想象中降价更快",
-      "summary": "文丨刘凌果 胡香赟 编辑丨海若镜 国产流感新药，集体降价了。 这个流感季，不少流感患者和提前备药的用户都注意到，济川药业的玛硒洛沙韦片（“济可舒”）、众生药业的昂拉地韦片（“安睿威”）、青峰医药的玛舒拉沙韦片（“伊速达”）3款去年才上市的国产流感特效药，迎来价格“大跳水”。原本300元以上的初始定价，如今在电商上最低130元就能到手。 而它们对标的罗氏进口“流感神药”玛巴洛沙韦（下称“速福达”），即便进医保后，往年也要卖到200多元一片，还曾频频断货，今年在部分电商渠道的售价也已降至160多元。 这批新型流感特效药，多数以全病程只吃一次，且起效速度快为最大卖点，不需要连续服用一周、缓慢康复。对于饱受高烧折磨的患者而言，这颇具吸引力。…",
+      "summary": "文丨刘凌果 胡香赟 编辑丨海若镜 国产流感新药，集体降价了。 这个流感季，不少流感患者和提前备药的用户都注意到，济川药业的玛硒洛沙韦片（“济可舒”）、众生药业的昂拉地韦片（“安睿威”）、青峰医药的玛舒拉沙韦片（“伊速达”）3款去年才上市的国产流感特效药，迎来价格“大跳水”。原本300元以上的初始定价，如今在电商上最低130元就能到手。 而它们对标的罗氏进口“流感神药”玛巴洛沙韦（下称“速福达”），即便进医保后��往年也要卖到200多元一片，还曾频频断货，今年在部分电商渠道的售价也已降至160多元。 这批新型流感特效药，多数以全病程只吃一次，且起效速度快为最大卖点，不需要连续服用一周、缓慢康复。对于饱受高烧折磨的患者而言，这颇具吸引力…",
       "url": "https://36kr.com/p/4134576327943681?f=rss",
       "publishedAt": "2026-12-31 11:43:32  +0800",
       "image": "https://img.36krcdn.com/hsossms/20261230/v2_9d461d3f82c84d57aeb1e6b02f899c4a@6419480_oswg193025oswg1179oswg719_img_jpg?x-oss-process=image/quality,q_100/format,jpg/interlace,1"
