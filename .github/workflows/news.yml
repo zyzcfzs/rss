@@ -1,9 +1,13 @@
 name: News and Pages
+run-name: ${{ inputs.scheduled_at && format('Cloudflare · {0}', inputs.scheduled_at) || github.event.head_commit.message || 'Manual RSS refresh' }}
 
 on:
-  schedule:
-    - cron: '17 * * * *'
   workflow_dispatch:
+    inputs:
+      scheduled_at:
+        description: 'Cloudflare 计划时间（UTC），手动运行请留空'
+        required: false
+        type: string
   push:
     branches: [main]
 
