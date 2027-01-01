@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T14:17:26Z",
+  "updatedAt": "2027-01-01T14:27:17Z",
   "sources": [
     {
       "id": "kr",
@@ -8,7 +8,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T14:17:26Z"
+      "lastSuccess": "2027-01-01T14:27:17Z"
     },
     {
       "id": "xiaozhong",
@@ -16,7 +16,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T14:17:26Z"
+      "lastSuccess": "2027-01-01T14:27:17Z"
     },
     {
       "id": "ryf",
@@ -24,7 +24,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T14:17:26Z"
+      "lastSuccess": "2027-01-01T14:27:17Z"
     },
     {
       "id": "afe",
@@ -32,7 +32,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T14:17:26Z"
+      "lastSuccess": "2027-01-01T14:27:17Z"
     },
     {
       "id": "git",
@@ -40,7 +40,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T14:17:26Z"
+      "lastSuccess": "2027-01-01T14:27:17Z"
     },
     {
       "id": "ssp",
@@ -48,7 +48,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T14:17:26Z"
+      "lastSuccess": "2027-01-01T14:27:17Z"
     },
     {
       "id": "xueqiu",
@@ -56,7 +56,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T14:17:26Z"
+      "lastSuccess": "2027-01-01T14:27:17Z"
     },
     {
       "id": "zaobao",
@@ -64,7 +64,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T14:17:26Z"
+      "lastSuccess": "2027-01-01T14:27:17Z"
     },
     {
       "id": "wsjw",
@@ -72,7 +72,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T14:17:26Z"
+      "lastSuccess": "2027-01-01T14:27:17Z"
     },
     {
       "id": "zhihu",
@@ -80,7 +80,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T14:17:26Z"
+      "lastSuccess": "2027-01-01T14:27:17Z"
     },
     {
       "id": "nytime",
@@ -88,7 +88,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T14:17:26Z"
+      "lastSuccess": "2027-01-01T14:27:17Z"
     },
     {
       "id": "return",
@@ -96,10 +96,59 @@
       "category": "business",
       "language": "en",
       "status": "ok",
-      "lastSuccess": "2027-01-01T14:17:26Z"
+      "lastSuccess": "2027-01-01T14:27:17Z"
+    },
+    {
+      "id": "pic",
+      "name": "The Big Picture",
+      "category": "business",
+      "language": "en",
+      "status": "ok",
+      "lastSuccess": "2027-01-01T14:27:17Z"
+    },
+    {
+      "id": "upside",
+      "name": "The Daily Upside",
+      "category": "business",
+      "language": "en",
+      "status": "ok",
+      "lastSuccess": "2027-01-01T14:27:17Z"
     }
   ],
   "articles": [
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "以色列拟重启中东欧洲南亚经济走廊",
+      "summary": "（特拉维夫路透电）以色列宣布计划推进长期搁置的印中欧经济走廊方案，将欧洲、中东与南亚之间的航运通道连接起来，扩大以色列的经济机遇。 欧盟、印度、沙特阿拉伯、阿拉伯联合酋长国、美国和其他二十国集团（G20）伙伴国于2023年9月签署谅解备忘录，同意设立“印度—中东—欧洲经济走廊”。 这项计划用铁路连接中东各国，并以港口与印度相连，此举意在缩短运输时间、降低成本、减少燃料消耗，从而促进能源和贸易从海湾地区向欧洲的流通。 然而，谅解备忘录签署一个月后，便因突然爆发的加沙战争而被迫停滞。 随着以色列新内阁上台，这项计划终于得以重启。 以色列内阁定于来临星期天（1月3日）投票表决，成立一个部长级委员会，负责制定以色列融入印中欧经济走廊的全面工…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270101-10234415",
+      "publishedAt": "2027-01-01T13:58:37Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/5841258292d11b9cf2337bac7c8e759e4e6c4a3d7b0877e3fd8f460f8314fa50?f=webp&o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "日本三大经济团体拟3月访华 寻求重启经贸对话",
+      "summary": "以日本经济团体联合会（经团联）为首的三大经济团体新年伊始释放信号，计划2027年3月下旬向北京派代表团。此举被视为日本经济界无法“空等”政治管道，拟借2027年迎来中日邦交正常化55周年之际，以经贸的“民间”渠道扭转局势。 日中经济协会、经团联及日本商工会议所三大经济团体，原定于2026年1月访问北京。 不料，日本首相高市早苗2025年11月在国会答辩中发表“台湾有事，日本有事”的言论，触及北京红线，导致三团体的访华计划告吹。 《每日新闻》指出，两国关系恶化后，中国政府加强对日施压，包括收紧对部分稀土等“军民两用”物资的出口管制。鉴于政界一年多来仍未找到改善中日关系的突破口，日本经济界一直摸索与中方沟通的渠道。 2026年12月，关…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270101-10235316",
+      "publishedAt": "2027-01-01T13:53:50Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/0e806207b1bd3eda6021f5d6d2f700836b9eaf079d4e7b8484de735754c12ac7?f=webp&o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "加沙元旦再遭以军袭击 15人死亡包括两名儿童",
+      "summary": "以色列军方元旦在加沙地带发动空袭及开枪射击，造成15人死亡，包括两名儿童。这是以色列新任总理艾森科特三周前上台以来，加沙单日死亡人数最多的一天。 法新社报道，隶属巴勒斯坦武装组织哈马斯的加沙民防部门星期五（1月1日）说，以军当天对加沙城图法区一栋民宅发动空袭，造成七人死亡，包括两名儿童。 加沙希法医院证实接收了七具遇难者遗体，其中两名死者分别年仅四岁和15岁。 法新社记者在医院看到，多具裹着裹尸布的遗体摆放在地上，悲痛的亲属围在遗体旁。 得知兄弟和侄儿遇难的哈利利哀伤地说：“我们失去了一个小男孩。他究竟做错了什么，要遭受这样的命运？” 另一名遇难者家属说：“人们都在庆祝2027年的到来，我们却在鲜血中迎接新年。” 加沙民防部门及当地…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270101-10235453",
+      "publishedAt": "2027-01-01T13:38:25Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/4d4051fc5ccbe94100273dba56bd98fc86499090ba4532205e5484682ccaeb7f?f=webp&o=zbimg&oloc=se"
+    },
     {
       "sourceId": "xueqiu",
       "source": "雪球热门",
@@ -209,6 +258,17 @@
       "url": "https://www.appinn.com/qbasically/",
       "publishedAt": "2027-01-01T11:26:34Z",
       "image": "https://eucf.appinn.net/wp-content/uploads/2027/01/qbasically-1991.jpg"
+    },
+    {
+      "sourceId": "pic",
+      "source": "The Big Picture",
+      "language": "en",
+      "category": "business",
+      "title": "10 New Year’s Day Reads",
+      "summary": "My morning reads: • Want to be more hopeful in 2027? Choose a nudge word to set the tone. Each new year has a fresh-start feeling, whether you’re a resolutions person or not. You don’t need to set an ambitious goal, but it can be useful to take a moment to reflect and reset. One approach… Read More The post 10 New Year…",
+      "url": "https://ritholtz.com/2027/01/10-new-years-day-reads-8/",
+      "publishedAt": "2027-01-01T11:15:30Z",
+      "image": "https://ritholtz.com/wp-content/uploads/2027/01/2026-trends.png"
     },
     {
       "sourceId": "zaobao",
@@ -574,17 +634,6 @@
       "image": "https://wpimg-wscn.awtmt.com/084efe3b-d4b6-4881-8be7-c97ab7d48172.png"
     },
     {
-      "sourceId": "zaobao",
-      "source": "联合早报",
-      "language": "zh",
-      "category": "business",
-      "title": "美国加利福尼亚州暴风雨中迎新年",
-      "summary": "受厄尔尼诺影响的一连串风暴在2026年最后一日导致美国加利福尼亚州暴雨成灾，甚至催生了一场龙卷风。气象预报警告，最恶劣的天气将在当地时间周四夜间至2027年最初几个小时内到来。 由于极端风暴已在整个地区造成严重破坏，当地标志性的新年玫瑰花车游行（Rose Parade ）已被主办方宣布取消，是137年来首次；其他多项重大节庆活动也被取消。 加州中部和南部地区已发布山洪预警并进行疏散，内华达山脉部分地区持续被积雪覆盖，预计还将再降下多达1.8米的雪。 气象学家称，一场小型龙卷风横扫洛杉矶地区的阿尔塔迪纳社区（Altadena），将一辆拖车撕成两半，并把一棵大树连根拔起。 美国国家气象局表示，“这场重大而危险的风暴”，“主戏”要到夜间至…",
-      "url": "https://www.zaobao.com.sg/news/world/story20270101-10232931",
-      "publishedAt": "2027-01-01T02:46:31Z",
-      "image": "https://cassette.sphdigital.com.sg/image/zaobao/60b61ab8b0bcfed55e1dfded2168dcf93032a871d98033d358d191aaee51a0c3?f=webp&o=zbimg&oloc=se"
-    },
-    {
       "sourceId": "wsjw",
       "source": "华尔街见闻",
       "language": "zh",
@@ -594,28 +643,6 @@
       "url": "https://wallstreetcn.com/articles/3789358",
       "publishedAt": "2027-01-01T02:21:52Z",
       "image": "https://wpimg-wscn.awtmt.com/69a6f1aa-96cd-4ee2-8f55-7a869b53fa77.png"
-    },
-    {
-      "sourceId": "zaobao",
-      "source": "联合早报",
-      "language": "zh",
-      "category": "business",
-      "title": "人工智能投资带动 韩国2026年出口创53年来最佳",
-      "summary": "受人工智能（AI）投资推动晶片出口增长创记录，韩国12月出口同比增长逾一倍，超出市场预期，推动全年以53年来最佳表现为2026年画下句点。 首尔星期五（2027年1月1日）公布的贸易数据显示，作为全球贸易风向标的亚洲第四大经济体在12月出口同比增长103.3%，达到1413亿美元（约1836亿新元），创下单月历史新高。 这是韩国出口连续第19个月取得同比增长，也是自1974年1月以来的最大增幅，进一步超越11月的100.3%增幅，也超越路透社此前调查经济师的增长87.9%中位数预测。 韩国2026年全年出口增长68.2%，至1.19万亿美元，为1973年以来的最大增幅，远超2025年的3.8%。韩国贸易部说，这有望使韩国在2026年…",
-      "url": "https://www.zaobao.com.sg/news/world/story20270101-10232801",
-      "publishedAt": "2027-01-01T02:11:22Z",
-      "image": "https://cassette.sphdigital.com.sg/image/zaobao/0d854c56d4e175f20fa5d377d228386ed8489f6c27084ffe0b2a3fbc11f4c76b?f=webp&o=zbimg&oloc=se"
-    },
-    {
-      "sourceId": "zaobao",
-      "source": "联合早报",
-      "language": "zh",
-      "category": "business",
-      "title": "特朗普政府重启1950年代反共法令对付古巴政府支持者",
-      "summary": "特朗普政府重新启用上世纪50年代美国“红色恐慌”（Red Scare）时期一部已有70年历史的反共立法，可能借此对付美国境内的古巴政府支持者。 法新社报道，白宫于星期四（2026年12月31日）公布的总统备忘录称，司法部长应与其他高级官员协商，“确定参与共产主义古巴政权活动的个人和组织是否可能依据《共产党控制法》（Communist Control Act）承担责任”。 备忘录并未具体说明哪些人可能成为打击对象，但最新动作可能加剧外界担忧，他或出于政治动机利用法令起诉反对他的左翼分子。 《共产党控制法》于1954年冷战初期通过，宣布美国共产党为非法组织，并将加入“共产主义行动”组织的行为定为犯罪。有关法令的处罚机制与1950年《内安…",
-      "url": "https://www.zaobao.com.sg/news/world/story20270101-10232678",
-      "publishedAt": "2027-01-01T02:10:37Z",
-      "image": "https://cassette.sphdigital.com.sg/image/zaobao/b811a39d5f5daf12ab9b98e25cacb8cec49cb6178ba98be64dc93b7113b280de?f=webp&o=zbimg&oloc=se"
     },
     {
       "sourceId": "wsjw",
@@ -1355,6 +1382,39 @@
       "image": ""
     },
     {
+      "sourceId": "upside",
+      "source": "The Daily Upside",
+      "language": "en",
+      "category": "business",
+      "title": "AI Adoption Is Not Shaping Up Like Past Technological Leaps for Banks",
+      "summary": "Yes, people really are offloading cognitive functions to LLMs faster than they swapped their CD collections for a smartphone’s music app. The post AI Adoption Is Not Shaping Up Like Past Technological Leaps for Banks appeared first on The Daily Upside.",
+      "url": "https://www.thedailyupside.com/technology/artificial-intelligence/ai-adoption-is-not-shaping-up-like-past-technological-leaps-for-banks/",
+      "publishedAt": "2026-12-30T05:01:00Z",
+      "image": ""
+    },
+    {
+      "sourceId": "upside",
+      "source": "The Daily Upside",
+      "language": "en",
+      "category": "business",
+      "title": "How Neobanks Branched Out in 2026",
+      "summary": "Many neobanks are seeking their own charters as they’ve grown so much that revenue-sharing with partners makes less sense. The post How Neobanks Branched Out in 2026 appeared first on The Daily Upside.",
+      "url": "https://www.thedailyupside.com/finance/banking/how-neobanks-branched-out-in-2026/",
+      "publishedAt": "2026-12-30T05:01:00Z",
+      "image": ""
+    },
+    {
+      "sourceId": "upside",
+      "source": "The Daily Upside",
+      "language": "en",
+      "category": "business",
+      "title": "Taking Interest in Rate Hikes: What the Fed’s 2027 Plans Mean for Banks",
+      "summary": "Fed policymakers, determined to bring inflation down to their 2% target, hinted that two more quarter-point interest rate hikes are coming. The post Taking Interest in Rate Hikes: What the Fed’s 2027 Plans Mean for Banks appeared first on The Daily Upside.",
+      "url": "https://www.thedailyupside.com/finance/banking/taking-interest-in-rate-hikes-what-the-feds-2027-plans-mean-for-banks/",
+      "publishedAt": "2026-12-30T05:01:00Z",
+      "image": ""
+    },
+    {
       "sourceId": "nytime",
       "source": "纽约时报",
       "language": "zh",
@@ -1465,6 +1525,17 @@
       "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29dc-cuba-russia-china-mfzk/29dc-cuba-russia-china-mfzk-articleLarge.jpg"
     },
     {
+      "sourceId": "pic",
+      "source": "The Big Picture",
+      "language": "en",
+      "category": "business",
+      "title": "Nobody Knows Anything: Forecasted 2026 Bitcoin Prices",
+      "summary": "As hilarious as the annual S&P 500 forecasts are, they tend to be off by about 13%. Sure, they suck, but it’s not an unreasonable range of suckitude. Bitcoin price forecasts are off considerably more, as seen in the table (via reddit) above: Exponentially wrong. A few are “only” a few 100% off; Cathie… Read More The po…",
+      "url": "https://ritholtz.com/2026/12/bitcoin-forecasts/",
+      "publishedAt": "2026-12-29T17:00:50Z",
+      "image": "https://ritholtz.com/wp-content/uploads/2026/12/2026-BITC.png"
+    },
+    {
       "sourceId": "return",
       "source": "Abnormal Returns",
       "language": "en",
@@ -1473,6 +1544,116 @@
       "summary": "Tuesdays are all about academic (and practitioner) literature at Abnormal Returns. You can check out last week’s edition including a look at...",
       "url": "https://abnormalreturns.com/2026/12/29/research-links-generic-factors/",
       "publishedAt": "2026-12-29T14:41:17Z",
+      "image": ""
+    },
+    {
+      "sourceId": "pic",
+      "source": "The Big Picture",
+      "language": "en",
+      "category": "business",
+      "title": "10 Tuesday AM Reads",
+      "summary": "My Two-for-Tuesday morning reads: • This secret language that only AI understands is worrying insiders. AI safety researchers fear dangers could arise for humanity if we can no longer communicate with or understand AI models and agents. Though neuralese could make AI better at thinking, it might make humans worse at un…",
+      "url": "https://ritholtz.com/2026/12/10-tuesday-am-reads-505/",
+      "publishedAt": "2026-12-29T11:15:01Z",
+      "image": "https://ritholtz.com/wp-content/uploads/2026/12/2026-Avg.jpeg"
+    },
+    {
+      "sourceId": "upside",
+      "source": "The Daily Upside",
+      "language": "en",
+      "category": "business",
+      "title": "What’s Your New Year’s Resolution?",
+      "summary": "Company leaders across financial services have ambitious goals for 2027, both personal and professional. The post What’s Your New Year’s Resolution? appeared first on The Daily Upside.",
+      "url": "https://www.thedailyupside.com/advisor/industry-news/whats-your-new-years-resolution/",
+      "publishedAt": "2026-12-29T05:03:00Z",
+      "image": ""
+    },
+    {
+      "sourceId": "upside",
+      "source": "The Daily Upside",
+      "language": "en",
+      "category": "business",
+      "title": "What’s the Going Rate for a CFO in 2027?",
+      "summary": "Benchmarks from CFO Recruit, Robert Half, The F Suite, Datarails and Compensation Advisory Partners show how CFO pay stacks up. The post What’s the Going Rate for a CFO in 2027? appeared first on The Daily Upside.",
+      "url": "https://www.thedailyupside.com/cfo/cfo-moves/whats-the-going-rate-for-a-cfo-in-2027-compensation-recruit-robert-half-datarails-f-suite-compensation-advisory-partners/",
+      "publishedAt": "2026-12-29T05:03:00Z",
+      "image": ""
+    },
+    {
+      "sourceId": "upside",
+      "source": "The Daily Upside",
+      "language": "en",
+      "category": "business",
+      "title": "Hey ChatGTP, What’s My RMD?",
+      "summary": "Large language models are good at processing huge amounts of data, but they can struggle with the complexity of retirement planning. The post Hey ChatGTP, What’s My RMD? appeared first on The Daily Upside.",
+      "url": "https://www.thedailyupside.com/advisor/wealthtech/hey-chatgtp-whats-my-rmd/",
+      "publishedAt": "2026-12-29T05:02:00Z",
+      "image": ""
+    },
+    {
+      "sourceId": "upside",
+      "source": "The Daily Upside",
+      "language": "en",
+      "category": "business",
+      "title": "Paris Baguette’s CFO Explains Why Strong Sales Aren’t Enough",
+      "summary": "Saeyong Park shares the economics behind the global bakery’s expansion and why steady sales can conceal trouble with customer demand. The post Paris Baguette’s CFO Explains Why Strong Sales Aren’t Enough appeared first on The Daily Upside.",
+      "url": "https://www.thedailyupside.com/cfo/fpa/paris-baguette-cfo-saeyong-park-explains-why-strong-sales-arent-enough/",
+      "publishedAt": "2026-12-29T05:02:00Z",
+      "image": ""
+    },
+    {
+      "sourceId": "upside",
+      "source": "The Daily Upside",
+      "language": "en",
+      "category": "business",
+      "title": "Innovating 2027: The Best- and Worst-Case Scenarios for AI Models Next Year",
+      "summary": "We could see AI tools solve theoretical physics problems and make physical robots move faster and more naturally in 2027. The post Innovating 2027: The Best- and Worst-Case Scenarios for AI Models Next Year appeared first on The Daily Upside.",
+      "url": "https://www.thedailyupside.com/technology/artificial-intelligence/innovating-2027-the-best-and-worst-case-scenarios-for-ai-models-next-year/",
+      "publishedAt": "2026-12-29T05:01:00Z",
+      "image": ""
+    },
+    {
+      "sourceId": "upside",
+      "source": "The Daily Upside",
+      "language": "en",
+      "category": "business",
+      "title": "2027 Outlook: Non-AI Winners and Losers of the AI Boom",
+      "summary": "This year’s SaaSpocalypse showed just how quickly investors will turn on companies they fear are being disrupted by Claude and its peers. The post 2027 Outlook: Non-AI Winners and Losers of the AI Boom appeared first on The Daily Upside.",
+      "url": "https://www.thedailyupside.com/technology/artificial-intelligence/2027-outlook-non-ai-winners-and-losers-of-the-ai-boom/",
+      "publishedAt": "2026-12-29T05:01:00Z",
+      "image": ""
+    },
+    {
+      "sourceId": "upside",
+      "source": "The Daily Upside",
+      "language": "en",
+      "category": "business",
+      "title": "Boom or Gloom: The Best and Worst Case for AI Stock Valuations and Circular Financing in 2027",
+      "summary": "A link breaking doesn’t mean AI is going anywhere, but it does pose the question of whether AI spending stays on this historic trajectory. The post Boom or Gloom: The Best and Worst Case for AI Stock Valuations and Circular Financing in 2027 appeared first on The Daily Upside.",
+      "url": "https://www.thedailyupside.com/technology/artificial-intelligence/boom-or-gloom-the-best-and-worst-case-for-ai-stock-valuations-and-circular-financing-in-2027/",
+      "publishedAt": "2026-12-29T05:01:00Z",
+      "image": ""
+    },
+    {
+      "sourceId": "upside",
+      "source": "The Daily Upside",
+      "language": "en",
+      "category": "business",
+      "title": "The Alts Boom’s Opportunities and Challenges for Smaller RIAs",
+      "summary": "Research is a major competitive edge, but many firms don’t have the resources to do it on their own. The post The Alts Boom’s Opportunities and Challenges for Smaller RIAs appeared first on The Daily Upside.",
+      "url": "https://www.thedailyupside.com/advisor/investing-strategies/the-alts-booms-opportunities-and-challenges-for-smaller-rias/",
+      "publishedAt": "2026-12-29T05:01:00Z",
+      "image": ""
+    },
+    {
+      "sourceId": "upside",
+      "source": "The Daily Upside",
+      "language": "en",
+      "category": "business",
+      "title": "Otis and Tulip CFOs Talk Cost of Being Prepared",
+      "summary": "Cristina Méndez and Yuval Marcus discuss the economics of business resilience and making investments they may never need. The post Otis and Tulip CFOs Talk Cost of Being Prepared appeared first on The Daily Upside.",
+      "url": "https://www.thedailyupside.com/cfo/leadership/otis-and-tulip-cfo-cristina-mendez-yuval-marcus-talk-cost-of-being-prepared-mit-sloan-cfo-summit/",
+      "publishedAt": "2026-12-29T05:01:00Z",
       "image": ""
     },
     {
@@ -1564,6 +1745,83 @@
       "image": ""
     },
     {
+      "sourceId": "pic",
+      "source": "The Big Picture",
+      "language": "en",
+      "category": "business",
+      "title": "Beware: S&P 500 Predictions for 2027",
+      "summary": "﻿ Ritholtz Wealth Management chairman and CIO Barry Ritholtz discusses how AI grades Wall Street’s market predictions on ‘Barron’s Roundtable.’ #stockmarket #ai #artificialintelligence The post Beware: S&P 500 Predictions for 2027 appeared first on The Big Picture.",
+      "url": "https://ritholtz.com/2026/12/beware-sp-500-predictions-for-2027/",
+      "publishedAt": "2026-12-28T14:00:45Z",
+      "image": ""
+    },
+    {
+      "sourceId": "pic",
+      "source": "The Big Picture",
+      "language": "en",
+      "category": "business",
+      "title": "10 Monday AM Reads",
+      "summary": "My back-to-work morning reads: • Questions to Ask Your Financial Advisor: At the outset of the relationship, my feeling is that you should be the one doing most of the talking while the financial advisor does most of the listening. But at a certain point you need to understand the service model. This is going to… Read…",
+      "url": "https://ritholtz.com/2026/12/10-monday-am-reads-506/",
+      "publishedAt": "2026-12-28T11:15:00Z",
+      "image": "https://ritholtz.com/wp-content/uploads/2026/12/Exp-stag.png"
+    },
+    {
+      "sourceId": "upside",
+      "source": "The Daily Upside",
+      "language": "en",
+      "category": "business",
+      "title": "More ETF Launches Means More Spaghetti on the Floor",
+      "summary": "Closures are picking up speed relative to launches as the exchange-traded fund business matures. The post More ETF Launches Means More Spaghetti on the Floor appeared first on The Daily Upside.",
+      "url": "https://www.thedailyupside.com/etf/industry-news-etf/more-etf-launches-means-more-spaghetti-on-the-floor/",
+      "publishedAt": "2026-12-28T05:02:00Z",
+      "image": ""
+    },
+    {
+      "sourceId": "upside",
+      "source": "The Daily Upside",
+      "language": "en",
+      "category": "business",
+      "title": "Companies Rush to Quantum-Proof Crypto",
+      "summary": "The NSA’s Dec. 2 warning that the world needs to upgrade its encryption to post-quantum standards ASAP saw quantum stocks surge. The post Companies Rush to Quantum-Proof Crypto appeared first on The Daily Upside.",
+      "url": "https://www.thedailyupside.com/technology/companies-rush-to-quantum-proof-crypto/",
+      "publishedAt": "2026-12-28T05:01:00Z",
+      "image": ""
+    },
+    {
+      "sourceId": "upside",
+      "source": "The Daily Upside",
+      "language": "en",
+      "category": "business",
+      "title": "The Quantum Industry’s Scouring the Moon for Helium-3",
+      "summary": "Helium has gotten dramatically more expensive, nearly doubling from 2019 to its 2024 peak, and the Iran war pushed prices up again this year. The post The Quantum Industry’s Scouring the Moon for Helium-3 appeared first on The Daily Upside.",
+      "url": "https://www.thedailyupside.com/technology/the-quantum-industrys-scouring-the-moon-for-helium-3/",
+      "publishedAt": "2026-12-28T05:01:00Z",
+      "image": ""
+    },
+    {
+      "sourceId": "upside",
+      "source": "The Daily Upside",
+      "language": "en",
+      "category": "business",
+      "title": "Quantum Heads Into 2027 Hand in Hand With AI",
+      "summary": "While AI and quantum have had their ups and downs, they are increasingly being linked behind the scenes heading into the New Year. The post Quantum Heads Into 2027 Hand in Hand With AI appeared first on The Daily Upside.",
+      "url": "https://www.thedailyupside.com/technology/artificial-intelligence/quantum-heads-into-2027-hand-in-hand-with-ai/",
+      "publishedAt": "2026-12-28T05:01:00Z",
+      "image": ""
+    },
+    {
+      "sourceId": "upside",
+      "source": "The Daily Upside",
+      "language": "en",
+      "category": "business",
+      "title": "Old Faithfuls Win the ETF Flows Race",
+      "summary": "Despite shiny new products and themes to play with, investors kept it simple. “VOO and chill” took the top spot yet again. The post Old Faithfuls Win the ETF Flows Race appeared first on The Daily Upside.",
+      "url": "https://www.thedailyupside.com/etf/industry-news-etf/old-faithfuls-win-the-etf-flows-race/",
+      "publishedAt": "2026-12-28T05:01:00Z",
+      "image": ""
+    },
+    {
       "sourceId": "nytime",
       "source": "纽约时报",
       "language": "zh",
@@ -1652,6 +1910,17 @@
       "image": ""
     },
     {
+      "sourceId": "pic",
+      "source": "The Big Picture",
+      "language": "en",
+      "category": "business",
+      "title": "Transcript: Charles Ellis on Great American Investments",
+      "summary": "﻿ The transcript from this week’s MiB: Charles Ellis is below. You can stream and download our full conversation, including any podcast extras, on Apple Podcasts, Spotify, YouTube, and Bloomberg. All of our earlier podcasts on your favorite pod hosts can be found here. Masters in Business: Charlie Ellis Transcript [00:…",
+      "url": "https://ritholtz.com/2026/12/transcript-charles-ellis-2/",
+      "publishedAt": "2026-12-27T14:00:51Z",
+      "image": ""
+    },
+    {
       "sourceId": "return",
       "source": "Abnormal Returns",
       "language": "en",
@@ -1663,6 +1932,28 @@
       "image": ""
     },
     {
+      "sourceId": "pic",
+      "source": "The Big Picture",
+      "language": "en",
+      "category": "business",
+      "title": "10 Sunday Reads",
+      "summary": "Avert your eyes! My Sunday morning look at incompetence, corruption, and policy failures: • A private company reshaped American policing. Inside, employees raised alarms. Dozens of insider interviews and thousands of pages of records reveal how executives forged an $8 billion empire while ignoring concerns about abuse.…",
+      "url": "https://ritholtz.com/2026/12/10-sunday-reads-257/",
+      "publishedAt": "2026-12-27T11:15:43Z",
+      "image": "https://ritholtz.com/wp-content/uploads/2026/12/Children-deportation.png"
+    },
+    {
+      "sourceId": "pic",
+      "source": "The Big Picture",
+      "language": "en",
+      "category": "business",
+      "title": "MiB: Charles Ellis on Great American Investments",
+      "summary": "This week, I speak with Charlie Ellis, an investment consultant, founder of Greenwich Associates, and author of Great American Investments: A History of the Bold Initiatives that Shaped a Nation. Ellis began his investing career at the Rockefeller family office and founded Greenwich Associates. He chaired the Yale Endo…",
+      "url": "https://ritholtz.com/2026/12/mib-charles-ellis/",
+      "publishedAt": "2026-12-26T15:00:07Z",
+      "image": "https://ritholtz.com/wp-content/uploads/2026/12/Great-American-Investments.webp"
+    },
+    {
       "sourceId": "return",
       "source": "Abnormal Returns",
       "language": "en",
@@ -1672,6 +1963,17 @@
       "url": "https://abnormalreturns.com/2026/12/26/saturday-links-daily-life-continues/",
       "publishedAt": "2026-12-26T12:38:50Z",
       "image": ""
+    },
+    {
+      "sourceId": "pic",
+      "source": "The Big Picture",
+      "language": "en",
+      "category": "business",
+      "title": "10 Weekend Reads",
+      "summary": "The weekend is here! Pour yourself a mug of Danish Blend coffee, grab a seat outside, and get ready for our longer-form weekend reads: • Science tells us what makes a meaningful gift. Most of us are too anxious to give it. Giving people new things to own is unlikely to create long-term happiness. Here’s what… Read More…",
+      "url": "https://ritholtz.com/2026/12/10-weekend-reads-121/",
+      "publishedAt": "2026-12-26T11:15:56Z",
+      "image": "https://ritholtz.com/wp-content/uploads/2026/12/FTSE-All-World.png"
     },
     {
       "sourceId": "ryf",
@@ -1696,6 +1998,17 @@
       "image": ""
     },
     {
+      "sourceId": "pic",
+      "source": "The Big Picture",
+      "language": "en",
+      "category": "business",
+      "title": "Economics Dashboard/Recession Indicators",
+      "summary": "I have been having fun building all sorts of dashboards. I created this economics dashboard a year ago—but it was kludgy and slow to load. The latest version of Claude cut the build and load time by 80% and allowed me to add even more charts. This shows a mixed economy—not warning of a recession,… Read More The post Ec…",
+      "url": "https://ritholtz.com/2026/12/economics-dashboard/",
+      "publishedAt": "2026-12-24T17:00:40Z",
+      "image": ""
+    },
+    {
       "sourceId": "return",
       "source": "Abnormal Returns",
       "language": "en",
@@ -1704,6 +2017,39 @@
       "summary": "Thursdays are all about longform links on Abnormal Returns. Wherever possible, free links for premium sites are used. You can check out...",
       "url": "https://abnormalreturns.com/2026/12/24/longform-links-meaningful-social-interaction/",
       "publishedAt": "2026-12-24T14:58:54Z",
+      "image": ""
+    },
+    {
+      "sourceId": "upside",
+      "source": "The Daily Upside",
+      "language": "en",
+      "category": "business",
+      "title": "AI Hackers Set the Table for Cybersecurity Companies",
+      "summary": "DoorDash, Deloitte and Nestle all disclosed breaches in December that exposed the personal info of customers, employees or both. The post AI Hackers Set the Table for Cybersecurity Companies appeared first on The Daily Upside.",
+      "url": "https://www.thedailyupside.com/technology/artificial-intelligence/ai-hackers-set-the-table-for-cybersecurity-companies/",
+      "publishedAt": "2026-12-24T05:01:00Z",
+      "image": ""
+    },
+    {
+      "sourceId": "upside",
+      "source": "The Daily Upside",
+      "language": "en",
+      "category": "business",
+      "title": "Private Credit’s Reality Check: The End of a Challenging Year and What’s to Come",
+      "summary": "Investors have understandably become skeptical: KKR’s stock is down 27% year to date while Blue Owl has fallen 38% and Apollo, 21%. The post Private Credit’s Reality Check: The End of a Challenging Year and What’s to Come appeared first on The Daily Upside.",
+      "url": "https://www.thedailyupside.com/finance/private-equity/private-credits-reality-check-the-end-of-a-challenging-year-and-whats-to-come/",
+      "publishedAt": "2026-12-24T05:01:00Z",
+      "image": ""
+    },
+    {
+      "sourceId": "upside",
+      "source": "The Daily Upside",
+      "language": "en",
+      "category": "business",
+      "title": "Key Inflation Metric Hits 3-Year High",
+      "summary": "Overall PCE reading ticked up 3.8% year over year in November, while the core PCE inflation rate rose 3.4%. The post Key Inflation Metric Hits 3-Year High appeared first on The Daily Upside.",
+      "url": "https://www.thedailyupside.com/economics/inflation-prices/key-inflation-metric-hits-3-year-high/",
+      "publishedAt": "2026-12-24T05:01:00Z",
       "image": ""
     },
     {
@@ -1726,6 +2072,50 @@
       "summary": "Wednesdays are all about personal finance here at Abnormal Returns. You can check out last week’s links including a look at the...",
       "url": "https://abnormalreturns.com/2026/12/23/personal-finance-links-exercising-agency/",
       "publishedAt": "2026-12-23T14:42:22Z",
+      "image": ""
+    },
+    {
+      "sourceId": "upside",
+      "source": "The Daily Upside",
+      "language": "en",
+      "category": "business",
+      "title": "Energy and Cybersecurity Dominate ETF Performance in 2026",
+      "summary": "One outlier fund is up by over 3,000%. Thematic funds aside, value has had a better showing than growth. The post Energy and Cybersecurity Dominate ETF Performance in 2026 appeared first on The Daily Upside.",
+      "url": "https://www.thedailyupside.com/etf/thematics-sectors/energy-and-cybersecurity-dominate-etf-performance-in-2026/",
+      "publishedAt": "2026-12-23T05:02:00Z",
+      "image": ""
+    },
+    {
+      "sourceId": "upside",
+      "source": "The Daily Upside",
+      "language": "en",
+      "category": "business",
+      "title": "Carl Icahn’s Firm Is on the Rocks",
+      "summary": "Since just 2019, Icahn Enterprises has seen more than $11 billion wiped out via flopped market hedges, according to the Financial Times. The post Carl Icahn’s Firm Is on the Rocks appeared first on The Daily Upside.",
+      "url": "https://www.thedailyupside.com/finance/carl-icahns-firm-is-on-the-rocks/",
+      "publishedAt": "2026-12-23T05:01:00Z",
+      "image": ""
+    },
+    {
+      "sourceId": "upside",
+      "source": "The Daily Upside",
+      "language": "en",
+      "category": "business",
+      "title": "Oil Prices Pop as Traders Prepare for PTO",
+      "summary": "Futures for Brent crude and West Texas Intermediate each spiked more than 3% yesterday following a wave of attacks in Middle Eastern waters. The post Oil Prices Pop as Traders Prepare for PTO appeared first on The Daily Upside.",
+      "url": "https://www.thedailyupside.com/industries/energy/oil-prices-pop-as-traders-prepare-for-pto/",
+      "publishedAt": "2026-12-23T05:01:00Z",
+      "image": ""
+    },
+    {
+      "sourceId": "upside",
+      "source": "The Daily Upside",
+      "language": "en",
+      "category": "business",
+      "title": "Jensen Huang Promises More Vigilant Leadership in Second Go-Around",
+      "summary": "Meanwhile, S&P Global lowered its credit rating of Nvidia from AA to AA- while pointing to the many investigations into Huang. The post Jensen Huang Promises More Vigilant Leadership in Second Go-Around appeared first on The Daily Upside.",
+      "url": "https://www.thedailyupside.com/technology/semiconductors/jensen-huang-promises-more-vigilant-leadership-in-second-go-around/",
+      "publishedAt": "2026-12-23T05:01:00Z",
       "image": ""
     },
     {
@@ -2141,7 +2531,7 @@
       "language": "zh",
       "category": "technology",
       "title": "头部关节模组厂商获近10亿元融资，产品加速规模化量产｜硬氪首发",
-      "summary": "作者｜黄楠 编辑｜袁斯来 硬氪获悉，一体化关节模组公司「钛虎机器人」近期连续完成多轮融资，累计金额近10亿元。投资方包括临港科创投、国泰君安创投、东土科技、天铭资本、燕创集团、泰中合资本、金华金创投等市场化机构，以及杭州资本、余杭国投、台州智虎、泰岳梧桐等国有资本，老股东中国移动链长基金、经纬创投、商汤国香持续追投。 资金将主要用于核心技术研发、生产体系建设及交付能力提升。此前，钛虎��器人还曾获得蚂蚁集团、毅达资本、梅花创投等机构投资。 钛虎机器人成立于2020年，是国家级专精特新 “小巨人” 企业。公司核心产品为面向机器人整机厂商、可批量交付的一体化关节模组，业务也延伸至机械臂、人形机器人整机的定制研发与制造。目前，其关节模组已…",
+      "summary": "作者｜黄楠 编辑｜袁斯来 硬氪获悉，一体化关节模组公司「钛虎机器人」近期连续完成多轮融资，累计金额近10亿元。投资方包括临港科创投、国泰君安创投、东土科技、天铭资本、燕创集团、泰中合资本、金华金创投等市场化机构，以及杭州资本、余杭国投、台州智虎、泰岳梧桐等国有资本，老股东中国移动链长基金、经纬创投、商汤国香持续追投。 资金将主要用于核心技术研发、生产体系建设及交付能力提升。此前，钛虎机器人还曾获得蚂蚁集团、毅达资本、梅花创投等机构投资。 钛虎机器人成立于2020年，是国家级专精特新 “小巨人” 企业。公司核心产品为面向机器人整机厂商、可批量交付的一体化关节模组，业务也延伸至机械臂、人形机器人整机的定制研发与制造。目前，其关节模组已经…",
       "url": "https://36kr.com/p/4132952452146689?f=rss",
       "publishedAt": "2026-12-31 09:30:00  +0800",
       "image": "https://img.36krcdn.com/hsossms/20261229/v2_50e372d4befb4b199930c2c36b4b1ddb@6022551_oswg4783399oswg2698oswg1486_img_png?x-oss-process=image/quality,q_80/format,jpg/interlace,1"
