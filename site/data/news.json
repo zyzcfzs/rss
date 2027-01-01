@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T15:17:35Z",
+  "updatedAt": "2027-01-01T16:17:47Z",
   "sources": [
     {
       "id": "kr",
@@ -8,7 +8,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T15:17:35Z"
+      "lastSuccess": "2027-01-01T16:17:47Z"
     },
     {
       "id": "xiaozhong",
@@ -16,7 +16,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T15:17:35Z"
+      "lastSuccess": "2027-01-01T16:17:47Z"
     },
     {
       "id": "ryf",
@@ -24,7 +24,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T15:17:35Z"
+      "lastSuccess": "2027-01-01T16:17:47Z"
     },
     {
       "id": "afe",
@@ -32,7 +32,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T15:17:35Z"
+      "lastSuccess": "2027-01-01T16:17:47Z"
     },
     {
       "id": "git",
@@ -40,7 +40,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T15:17:35Z"
+      "lastSuccess": "2027-01-01T16:17:47Z"
     },
     {
       "id": "ssp",
@@ -48,7 +48,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T15:17:35Z"
+      "lastSuccess": "2027-01-01T16:17:47Z"
     },
     {
       "id": "xueqiu",
@@ -56,7 +56,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T15:17:35Z"
+      "lastSuccess": "2027-01-01T16:17:47Z"
     },
     {
       "id": "zaobao",
@@ -64,7 +64,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T15:17:35Z"
+      "lastSuccess": "2027-01-01T16:17:47Z"
     },
     {
       "id": "wsjw",
@@ -72,7 +72,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T15:17:35Z"
+      "lastSuccess": "2027-01-01T16:17:47Z"
     },
     {
       "id": "zhihu",
@@ -80,15 +80,15 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T15:17:35Z"
+      "lastSuccess": "2027-01-01T16:17:47Z"
     },
     {
       "id": "nytime",
       "name": "纽约时报",
       "category": "business",
       "language": "zh",
-      "status": "cached",
-      "lastSuccess": "2027-01-01T14:33:23Z"
+      "status": "ok",
+      "lastSuccess": "2027-01-01T16:17:47Z"
     },
     {
       "id": "return",
@@ -96,7 +96,7 @@
       "category": "business",
       "language": "en",
       "status": "ok",
-      "lastSuccess": "2027-01-01T15:17:35Z"
+      "lastSuccess": "2027-01-01T16:17:47Z"
     },
     {
       "id": "pic",
@@ -104,7 +104,7 @@
       "category": "business",
       "language": "en",
       "status": "ok",
-      "lastSuccess": "2027-01-01T15:17:35Z"
+      "lastSuccess": "2027-01-01T16:17:47Z"
     },
     {
       "id": "upside",
@@ -112,10 +112,32 @@
       "category": "business",
       "language": "en",
       "status": "ok",
-      "lastSuccess": "2027-01-01T15:17:35Z"
+      "lastSuccess": "2027-01-01T16:17:47Z"
     }
   ],
   "articles": [
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "瑞士酒吧大火一周年 调查仍未取得重大突破",
+      "summary": "瑞士滑雪胜地克莱恩蒙塔纳酒吧大火造成41人死亡，事隔一年，刑事调查仍未取得重大突破。瑞士联邦主席卡西斯承诺，遇难者家属和幸存者有权知道真相，并获得公道。 法新社报道，瑞士星期五（1月1日）在克莱恩蒙塔纳附近的格罗讷村举行官方悼念仪式，约500人出席，包括幸存者、遇难者家属、救援人员、当地居民及多国外交官。 卡西斯在仪式上说：“悲剧发生一年后，我们对你们的责任不应仅限于缅怀和表达慰问。” “你们有权知道当晚发生了什么、悲剧为何发生，以及谁应承担责任。你们有权知道真相，也有权获得公道。” 去年元旦，克莱恩蒙塔纳的星座酒吧发生大火，造成41人死亡、115人受伤，死伤者大多是青少年和年轻人。约半数遇难者为外国公民，主要来自法国和意大利。 检…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270101-10235597",
+      "publishedAt": "2027-01-01T15:09:09Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/ca2b994a7488b0c9ae4620ab2fc89627964270e52c6407487ecf253004baa067?f=webp&o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "Anthropic接连披露隐私事件 将全面审查数据收集机制",
+      "summary": "美国人工智能（AI）公司Anthropic过去一周接连披露两起涉及用户隐私的事件，公司星期四宣布将审查其数据收集机制及与第三方服务供应商的合作关系。 Anthropic首席技术官帕蒂尔（Rahul Patil）星期四（12月31日）在公司官方社媒账号发文说，公司在审查用户隐私保护措施和反欺诈系统时发现一些疏失，但未具体说明。 Anthropic同天另发公告说，公司无意间将旗下人工智能服务Claude的用户聊天记录标题、项目及生成内容（Artifacts）的标题，以及少数用户的手机定位数据，共享给提供反欺诈服务的第三方供应商Sift。 公司指出，聊天记录标题通常是Claude自动生成的简短摘要，但有时也会逐字引用用户输入的提示词。不过…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270101-10235527",
+      "publishedAt": "2027-01-01T14:46:42Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/2a386db53872a9b9268cf8a70cdcd811e019ee4f7f8aeb36263f239d885641d3?f=webp&o=zbimg&oloc=se"
+    },
     {
       "sourceId": "zaobao",
       "source": "联合早报",
@@ -568,17 +590,6 @@
       "image": "https://cassette.sphdigital.com.sg/image/zaobao/782c1cb6bfa173d535c58168cb551e3a9f3a01d458b5ec80e5c3789392d09d51?f=webp&o=zbimg&oloc=se"
     },
     {
-      "sourceId": "zaobao",
-      "source": "联合早报",
-      "language": "zh",
-      "category": "business",
-      "title": "法国跨年营火爆炸20人受伤",
-      "summary": "路透社星期五（1月1日）报道，法国北部在新年前夕一场新年营火活动发生爆炸，造成20人受伤，其中六人伤势严重。 法国瓦兹（Oise）省政府表示，爆炸发生在巴黎以北约70公里的蒙塔泰尔，震碎了运动场周边建筑物的窗户。“为营火堆放的物料留下了大量碎片”，伤势由“飞溅的玻璃或耳膜破裂”造成。 当局称，六名伤者因烧伤或创伤在里尔（Lille）和巴黎的医院接受治疗，“情况危急”，另有14人受轻伤。 当地政治人物瓦贝尔（Oualid Ouabel ）告诉法新社，这场“极其猛烈的爆炸”使一些人“被火焰吞没”，并震碎了建筑物和车辆的窗户。 约120名消防员、100名警察包括防暴警察，以及医务人员赶赴现场。",
-      "url": "https://www.zaobao.com.sg/news/world/story20270101-10233380",
-      "publishedAt": "2027-01-01T04:50:18Z",
-      "image": "https://www.zaobao.com.sg/_web2/assets/social-share.png"
-    },
-    {
       "sourceId": "wsjw",
       "source": "华尔街见闻",
       "language": "zh",
@@ -588,17 +599,6 @@
       "url": "https://wallstreetcn.com/articles/3789367",
       "publishedAt": "2027-01-01T03:36:22Z",
       "image": "https://wpimg-wscn.awtmt.com/3326210a-7b11-493c-8e04-511c5e64cae2.png"
-    },
-    {
-      "sourceId": "zaobao",
-      "source": "联合早报",
-      "language": "zh",
-      "category": "business",
-      "title": "特朗普：卡斯特罗家族成员应该会离开古巴",
-      "summary": "美国总统特朗普预计长期主导古巴政府的卡斯特罗家族将离开古巴。 特朗普在星期四（2026年12月31日）晚间步入佛罗里达州海湖庄园参加跨年派对、回答记者提问时这么说。 美国在星期一（12月28日）对哈瓦那展开空袭，特朗普过后宣称，国务卿鲁比奥正在与古巴官员进行”极好的对话“，提出美方对古巴的条件。不过古巴否认这个说法。消息指，鲁比奥正在与前国家主席劳尔·卡斯特罗（Raul Castro）的孙子劳尔利托（Raulito）对话。 针对这场危机的最新发展，特朗普在星期四说：“我想他们（卡斯特罗家族成员）会离开的。” 另一方面，针对美国正在考虑重新出手打击伊朗的报道，特朗普说，在伊朗问题上“没有即将采取”的行动。 美媒Axios与《纽约时报》…",
-      "url": "https://www.zaobao.com.sg/news/world/story20270101-10233057",
-      "publishedAt": "2027-01-01T03:29:13Z",
-      "image": "https://cassette.sphdigital.com.sg/image/zaobao/43e42cfad96fa0471670216e0725f8dc28e21a8c64c3b576c4619721fb7aeb57?f=webp&o=zbimg&oloc=se"
     },
     {
       "sourceId": "wsjw",
@@ -2431,6 +2431,28 @@
       "source": "36氪",
       "language": "zh",
       "category": "technology",
+      "title": "华为上汽合作调整，尚界主导权归上汽｜36氪独家",
+      "summary": "文 | 樊舒琪 编辑 | 李勤 36氪从多位产业人士处了解到，华为与上汽集团的合作的鸿蒙智行品牌—尚界将有所调整，双方将采用轻量化的模式合作。 与问界的调整类似，未来尚界车型的产品定义、产品设计、渠道零售、服务体系将由上汽集团主导，部分车型的品牌营销，华为还会深度参与。有知情人士透露，这一调整最终于本周初敲定。 尚界是上汽与华为通过智选车模式联合打造的汽车品牌。智选车模式又称鸿蒙智行模式，在这种合作模式下，华为深度参与乃至主导整车的产品定义、品牌营销与渠道。 携科技圈的粉丝基础，华为与车企打造出的鸿蒙智行品牌，一度冲击着车市原有格局，是汽车行业一股重要力量。而2026年是这一品牌的转折之年。 2026年9月，华为与赛力斯的合作模式升…",
+      "url": "https://36kr.com/p/4137741513877249?f=rss",
+      "publishedAt": "2027-01-02 00:08:32  +0800",
+      "image": "https://img.36krcdn.com/hsossms/20270102/v2_611ecf9de3cd4c5d9d06615aaafb234b@6215398_oswg41960oswg1080oswg335_img_000?x-oss-process=image/format,jpg/interlace,1"
+    },
+    {
+      "sourceId": "kr",
+      "source": "36氪",
+      "language": "zh",
+      "category": "technology",
+      "title": "博世XC中国总裁发内部信：2027国内汽车增长将承压，出海是重要机会",
+      "summary": "文 | 樊舒琪 编辑 李勤 36氪独家了解到，今日，博世智能驾控（XC）中国区总裁吴永桥，面向事业部全员发布了一封信。信中，吴永桥总结，2026年是博世XC中国区核心业务持续突破的一年。一些量化指标可以佐证吴永桥这一论断：2026年，博世XC中国区销售额同比增长 8%，创历史新高；新项目获取额达到年度目标的 145%。除此之外，36氪了解到，博世XC中国区销售额首次突破百亿，创内部新高。不过，在吴永桥看来，眼下仍未到可以松懈的时候，明年汽车行业的挑战还会更复杂。 从宏观层面来看，吴永桥预判，2027年，“国内汽车市场增长承压，竞争和行业整合将进一步加剧”，放眼全球市场，原材料价格上涨和贸易壁垒仍是产业黑天鹅。 在行业大盘承压的背景下…",
+      "url": "https://36kr.com/p/4137736861886209?f=rss",
+      "publishedAt": "2027-01-02 00:05:24  +0800",
+      "image": "https://img.36krcdn.com/hsossms/20270102/v2_3ba1e3db15cc4fed874924fa6d8d5732@6215398_oswg731657oswg1080oswg4065_img_000?x-oss-process=image/format,jpg/interlace,1"
+    },
+    {
+      "sourceId": "kr",
+      "source": "36氪",
+      "language": "zh",
+      "category": "technology",
       "title": "2026快手电商消费观察：越会过日子，越知道什么值得买",
       "summary": "2026年，关于消费的讨论绕不过的一个词是：过日子。 简单理解，就是消费之前先算账、比价，但在快手上，36氪和九位商家聊完之后，却看到了另一面：消费者出手确实更谨慎了，可如果真遇到了能够满足自己当下需求的东西，他们甚至愿意多花一些钱。 第一处反差，是一瓶油。 一般来说，紫苏籽油会比花生油、豆油贵，瓶子小但价格贵，这让桦油的团队当初也拿不准，“大家心里都担心，这么高的客单价，到快手能不能有人认可？”结果超出团队预期，产品上架后销量一路增长，大家对这个新品类很感兴趣。 第二处反差，是一件衣服。 在“倾心高端定制”的直播间里，一部分女装可以卖到一两千元一件，也有人愿意为一件山羊绒花两三千，但值得注意的是，人们不会再像之前随手多买一件，而是…",
       "url": "https://36kr.com/p/4136446376486409?f=rss",
@@ -2513,28 +2535,6 @@
       "url": "https://36kr.com/p/4134576327943681?f=rss",
       "publishedAt": "2026-12-31 11:43:32  +0800",
       "image": "https://img.36krcdn.com/hsossms/20261230/v2_9d461d3f82c84d57aeb1e6b02f899c4a@6419480_oswg193025oswg1179oswg719_img_jpg?x-oss-process=image/quality,q_100/format,jpg/interlace,1"
-    },
-    {
-      "sourceId": "kr",
-      "source": "36氪",
-      "language": "zh",
-      "category": "technology",
-      "title": "加速的、失重的，追赶AI的这一年",
-      "summary": "2026，从狂热到迷茫 撰文 | 刘思洁 编辑 | 张薇 设计 | 曲枚 一位宇树的工程师，突然意识到，马上要迎来2027年了。 “26年是啥时候开始的？”回忆起来，这一年明明干了很多事情，却又好像没过去多久。时间被不断压缩，如果把时间的尺度放到一天内，这种感受就越发强烈，时常是手头的事情做着做着，就到饭点了。模型快速迭代，资本热点层出不穷，而自己仿佛“一直在追赶一个东西”。 在过去一个月的访谈中，许多人向我描述过类似的感受。 一家公司的估值，两个月就可以翻一倍。一笔原本需要两三个月才能完成的投资，被压缩到一个月。一个26岁的年轻人，趁着行业最热的时候，拿着翻倍的薪水跳槽到一家具身公司，不到半年公司倒闭，他的简历又回到了猎头手上。…",
-      "url": "https://36kr.com/p/4135521755801346?f=rss",
-      "publishedAt": "2026-12-31 11:00:00  +0800",
-      "image": "https://img.36krcdn.com/hsossms/20261231/v2_14d9608adebd4efdb43f2c6a908d583b@6314151_oswg1818509oswg1080oswg1238_img_000?x-oss-process=image/format,jpg/interlace,1"
-    },
-    {
-      "sourceId": "kr",
-      "source": "36氪",
-      "language": "zh",
-      "category": "technology",
-      "title": "头部关节模组厂商获近10亿元融资，产品加速规模化量产｜硬氪首发",
-      "summary": "作者｜黄楠 编辑｜袁斯来 硬氪获悉，一体化关节模组公司「钛虎机器人」近期连续完成多轮融资，累计金额近10亿元。投资方包括临港科创投、国泰君安创投、东土科技、天铭资本、燕创集团、泰中合资本、金华金创投等市场化机构，以及杭州资本、余杭国投、台州智虎、泰岳梧桐等国有资本，老股东中国移动链长基金、经纬创投、商汤国香持续追投。 资金将主要用于核心技术研发、生产体系建设及交付能力提升。此前，钛虎机器人还曾获得蚂蚁集团、毅达资本、梅花创投等机构投资。 钛虎机器人成立于2020年，是国家级专精特新 “小巨人” 企业。公司核心产品为面向机器人整机厂商、可批量交付的一体化关节模组，业务也延伸至机械臂、人形机器人整机的定制研发与制造。目前，其关节模组已经…",
-      "url": "https://36kr.com/p/4132952452146689?f=rss",
-      "publishedAt": "2026-12-31 09:30:00  +0800",
-      "image": "https://img.36krcdn.com/hsossms/20261229/v2_50e372d4befb4b199930c2c36b4b1ddb@6022551_oswg4783399oswg2698oswg1486_img_png?x-oss-process=image/quality,q_80/format,jpg/interlace,1"
     },
     {
       "sourceId": "kr",
