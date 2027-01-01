@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T04:33:07Z",
+  "updatedAt": "2027-01-01T05:17:25Z",
   "sources": [
     {
       "id": "kr",
@@ -8,7 +8,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T04:33:07Z"
+      "lastSuccess": "2027-01-01T05:17:25Z"
     },
     {
       "id": "xiaozhong",
@@ -16,7 +16,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T04:33:07Z"
+      "lastSuccess": "2027-01-01T05:17:25Z"
     },
     {
       "id": "ryf",
@@ -24,7 +24,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T04:33:07Z"
+      "lastSuccess": "2027-01-01T05:17:25Z"
     },
     {
       "id": "ssp",
@@ -32,7 +32,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T04:33:07Z"
+      "lastSuccess": "2027-01-01T05:17:25Z"
     },
     {
       "id": "one",
@@ -40,7 +40,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T04:33:07Z"
+      "lastSuccess": "2027-01-01T05:17:25Z"
     },
     {
       "id": "nytimes",
@@ -48,7 +48,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T04:33:07Z"
+      "lastSuccess": "2027-01-01T05:17:25Z"
     },
     {
       "id": "zhihu",
@@ -56,7 +56,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T04:33:07Z"
+      "lastSuccess": "2027-01-01T05:17:25Z"
     },
     {
       "id": "xueqiu",
@@ -64,7 +64,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T04:33:07Z"
+      "lastSuccess": "2027-01-01T05:17:25Z"
     },
     {
       "id": "zaobao",
@@ -72,7 +72,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T04:33:07Z"
+      "lastSuccess": "2027-01-01T05:17:25Z"
     },
     {
       "id": "wsjw",
@@ -80,10 +80,87 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T04:33:07Z"
+      "lastSuccess": "2027-01-01T05:17:25Z"
     }
   ],
   "articles": [
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "“愚蠢”人类中的精英：Meta汪滔为何挨批？",
+      "summary": "“我们都得承认，人工智能（AI）在赚钱这件事上显然会比我们更强。我们简直就是蠢货，人类太笨了。”",
+      "url": "https://www.zaobao.com/news/world/story20270101-10230988",
+      "publishedAt": "2027-01-01T05:04:11Z",
+      "image": "https://dss0.zbstatic5.com/image/zaobao/782c1cb6bfa173d535c58168cb551e3a9f3a01d458b5ec80e5c3789392d09d51.jpg?o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "李家超：香港将总结回归30年来“一国两制”宝贵经验",
+      "summary": "香港特首李家超在新年贺词中说，今年是香港特别行政区成立30周年，港府将借此机会回顾和总结香港回归以来“一国两制”下的成就与宝贵经验，“向世界讲好香港故事”。",
+      "url": "https://www.zaobao.com/news/china/story20270101-10233420",
+      "publishedAt": "2027-01-01T05:03:00Z",
+      "image": "https://dss0.zbstatic5.com/image/zaobao/5526010e03b5d7e030d7ebe60342f54b8a55cc7bff2c214a0bd6434d3edcb0ba.jpg?o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "法国跨年营火爆炸20人受伤",
+      "summary": "路透社星期五（1月1日）报道，法国北部在新年前夕一场新年营火活动发生爆炸，造成20人受伤，其中六人伤势严重。",
+      "url": "https://www.zaobao.com/news/world/story20270101-10233380",
+      "publishedAt": "2027-01-01T04:50:18Z",
+      "image": ""
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "解放军报：新一年坚定灵活开展军事斗争",
+      "summary": "今年是中国人民解放军建军100周年，《解放军报》元旦发表社论称，要全面推进政治建军、改革强军、科技强军、人才强军、依法治军，如期实现建军一百年奋斗目标，并在新的一年坚定灵活开展军事斗争，以更强大的能力、更可靠的手段捍卫国家主权、安全、发展利益。",
+      "url": "https://www.zaobao.com/news/china/story20270101-10233068",
+      "publishedAt": "2027-01-01T04:24:00Z",
+      "image": ""
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "美坚持出台新法禁中国车入口 中国商务部：必将反制",
+      "summary": "对于美国坚持出台新法禁止中国制造的汽车入口，中国商务部表明，将采取反制措施，捍卫中企权益。",
+      "url": "https://www.zaobao.com/news/china/story20270101-10233338",
+      "publishedAt": "2027-01-01T04:20:52Z",
+      "image": "https://dss0.zbstatic5.com/image/zaobao/2504cb9c46d08062c402e95950c6976d5e63550bd45b67778dfb651470e6b359.jpg?o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "中国驻古巴大使批美：“洗衣粉”事件换一副面孔重演",
+      "summary": "美国星期一（12月28日）对古巴发动军事袭击后，中国驻古巴大使华昕称，今天“洗衣粉”事件换了一副面孔重演，这种莫须有的罪名带来的从来不是和平，而是悲剧和灾难。",
+      "url": "https://www.zaobao.com/news/china/story20270101-10233348",
+      "publishedAt": "2027-01-01T04:18:20Z",
+      "image": "https://dss0.zbstatic5.com/image/zaobao/54f2d4ce907d877657057feaa4c19eb9337841441b44bf3a58686f6058bee2cd.jpg?o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "马国拉曼大学接炸弹威胁 警方搜查后证实属虚报",
+      "summary": "马来西亚拉曼大学接获炸弹恐吓，警方接获投报到场展开全面搜查，但未发现任何可疑物品，证实是一起虚报炸弹案。",
+      "url": "https://www.zaobao.com/news/sea/story20270101-10233291",
+      "publishedAt": "2027-01-01T04:11:07Z",
+      "image": "https://dss0.zbstatic5.com/image/zaobao/cc434bcdcad02c8fbd6d1df225b1d8ff7475b51f4c192cd20054fa895c3985a5.jpg?o=zbimg&oloc=se"
+    },
     {
       "sourceId": "zaobao",
       "source": "联合早报",
@@ -94,6 +171,17 @@
       "url": "https://www.zaobao.com/news/singapore/story20270101-10221210",
       "publishedAt": "2027-01-01T04:00:00Z",
       "image": "https://dss0.zbstatic5.com/image/zaobao/a3357ae24940b772910fa0741b21494c3ca02db8ebe3b8be25d044de03de24b7.jpg?o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "没有门槛的门槛是最高的门槛",
+      "summary": "#2026投资总结# #2026滚雪球之旅# 2026年终总结投资短线之意外在于不可预测性，如果能偶尔测准一两次，或者是运气好或者是有外挂，比如招财猫旺财狗，穿越之类的。2026最后一个交易日的收获很大，不枉多等了24小时才写年终总结，无论是措辞还是嘴角弧度都有了重大变化。重仓股（带杠杆的）8%...",
+      "url": "https://xueqiu.com/3045778209/423093816",
+      "publishedAt": "2027-01-01T03:58:15Z",
+      "image": "https://xqimg.imedao.com/1a2cf652008161b83fe34418.jpeg"
     },
     {
       "sourceId": "zaobao",
@@ -118,17 +206,6 @@
       "image": "https://dss0.zbstatic5.com/image/zaobao/4e709c1d5d8bad0570fe08abc6ce6e381687f46085e09f181e45b052292e6589.jpg?o=zbimg&oloc=se"
     },
     {
-      "sourceId": "zaobao",
-      "source": "联合早报",
-      "language": "zh",
-      "category": "business",
-      "title": "首次以新身份亮相 班禅兼任中国藏语系高级佛学院院长",
-      "summary": "中国全国政协常委、中国佛教协会副会长、中国佛教协会西藏分会会长班禅额尔德尼·确吉杰布，星期四（12月31日）在北京以中国藏语系高级佛学院院长身份，出席第十五届藏传佛教教义阐释研讨会并代表主办方致辞。这相信是班禅额尔德尼·确吉杰布首次以新身份公开亮相。",
-      "url": "https://www.zaobao.com/news/china/story20270101-10233143",
-      "publishedAt": "2027-01-01T03:37:43Z",
-      "image": "https://dss0.zbstatic5.com/image/zaobao/63c0501cd0829023d0443ada6206ceb23c989393e942c7f0e8cd0fbc0606e44a.jpg?o=zbimg&oloc=se"
-    },
-    {
       "sourceId": "wsjw",
       "source": "华尔街见闻",
       "language": "zh",
@@ -140,15 +217,15 @@
       "image": "https://wpimg-wscn.awtmt.com/3326210a-7b11-493c-8e04-511c5e64cae2.png"
     },
     {
-      "sourceId": "zaobao",
-      "source": "联合早报",
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
       "language": "zh",
       "category": "business",
-      "title": "特朗普：卡斯特罗家族成员应该会离开古巴",
-      "summary": "美国总统特朗普（左）星期四在第一夫人梅拉尼娅陪同下，步入海湖庄园参加跨年派对。他向记者说，长期主导古巴政局的卡斯特罗家族预计将选择离开。（路透社） 美国总统特朗普预计长期主导古巴政府的卡斯特罗家族将离开古巴。 特朗普在星期四（2026年12月31日）晚间步入佛罗里达州海湖庄园参加跨年派对、回答记者提问时这么说。 美国在星期一（12月28日）对哈瓦那展开空袭，特朗普过后宣称，国务卿鲁比奥正在与古巴官员进行”极好的对话“，提出美方对古巴的条件。不过古巴否认这个说法。消息指，鲁比奥正在与前国家主席劳尔·卡斯特罗（Raul Castro）的孙子劳尔利托（Raulito）对话。 延伸阅读 美情报评估：特朗普虽加大施压 古巴政权仍稳固 美国施压…",
-      "url": "https://www.zaobao.com/news/world/story20270101-10233057",
-      "publishedAt": "2027-01-01T03:29:13Z",
-      "image": "https://dss0.zbstatic5.com/image/zaobao/43e42cfad96fa0471670216e0725f8dc28e21a8c64c3b576c4619721fb7aeb57.jpg?o=zbimg&oloc=se"
+      "title": "Optimus Gen 3",
+      "summary": "其实11月的时候T内部定了拍摄场景，本来设计了三个场景，骑自行车.踢足球.坐进车里。最后放出来的视频没放骑自行车，加了搬沙发，弯腰捡球。之前大家一直在博弈有没有视频，视频的发布时点，跟我熟的我讲过一些细节，t选在2027年刚过发出来，别有意味。但是对于现阶段机器人的投资，个人感觉最重...",
+      "url": "https://xueqiu.com/5421857763/423092643",
+      "publishedAt": "2027-01-01T03:34:28Z",
+      "image": "https://xqimg.imedao.com/1a2cf487d7d157603fed7d1c.jpg!thumb.jpg"
     },
     {
       "sourceId": "wsjw",
@@ -184,47 +261,36 @@
       "image": "https://wpimg-wscn.awtmt.com/084efe3b-d4b6-4881-8be7-c97ab7d48172.png"
     },
     {
-      "sourceId": "zaobao",
-      "source": "联合早报",
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
       "language": "zh",
       "category": "business",
-      "title": "碧桂园暂停偿付部分外债本息",
-      "summary": "中国房地产开发商碧桂园宣布，暂停偿付原始本金总金额超120亿美元（美元，下同，156亿新元）的部分境外债务本息。",
-      "url": "https://www.zaobao.com/news/china/story20270101-10233041",
-      "publishedAt": "2027-01-01T03:16:51Z",
-      "image": "https://dss0.zbstatic5.com/image/zaobao/58716789a80b78c3c9891861649d00be6014b93488579b06645435196e2cbcc1.jpg?o=zbimg&oloc=se"
+      "title": "丑媳妇也要见公婆",
+      "summary": "应该说，今年是我有记录以来做投资最差的一年，亏损幅度可能比2008年的金融危机还要惨一点点。回顾过去一年，感慨很多，做个记录。过去一年，真是把我能预料的所有的最差的结果全部兑现了。这些最差的结果几乎都是我有所顾虑的（虽然有我没预料到会发生的），但没想到在一年内全部发生了。",
+      "url": "https://xueqiu.com/4027531808/423091187",
+      "publishedAt": "2027-01-01T03:07:54Z",
+      "image": "https://xqimg.imedao.com/1a2cf11478a155d53fdf55a3.png"
     },
     {
-      "sourceId": "zaobao",
-      "source": "联合早报",
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
       "language": "zh",
       "category": "business",
-      "title": "马国男来新工作误坠网贷陷阱 遭恐吓烧住家及掳至柬埔寨卖器官",
-      "summary": "一名在新加坡工作的马来西亚籍技术人员因创业失败背负债务，误信脸书广告坠入非法网贷陷阱。尽管他事后偿还4000新元，仍遭他人上门泼漆，雇主也被骚扰，导致他丢掉工作，更被对方威胁纵火及绑架至柬埔寨贩卖器官。",
-      "url": "https://www.zaobao.com/news/singapore/story20270101-10232702",
-      "publishedAt": "2027-01-01T02:56:09Z",
-      "image": "https://dss0.zbstatic5.com/image/zaobao/cf27050866fd9a9c360d29cfdb40d92c3666abfd79ae2a23f59ae28cc9691900.jpg?o=zbimg&oloc=se"
+      "title": "2026年终总结，我不喜欢写长文，也没有这个能力。简单说了就得了。1.我每年预期都是10%的sp500年化。去年底看中国互联网估值不高，认为大概率能实现+10%…",
+      "summary": "2026年终总结，我不喜欢写长文，也没有这个能力。简单说了就得了。1.我每年预期都是10%的sp500年化。去年底看中国互联网估值不高，认为大概率能实现+10%，结果半年度是-28%，年底依然是-20%。企鹅、拼夕夕、牛牛等都是杀估值厉害。在现在这个估值上，虽然有大模型资本开支、内需消费惨的大环...",
+      "url": "https://xueqiu.com/4926075175/423090010",
+      "publishedAt": "2027-01-01T02:46:36Z",
+      "image": ""
     },
     {
-      "sourceId": "zaobao",
-      "source": "联合早报",
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
       "language": "zh",
       "category": "business",
-      "title": "美国加利福尼亚州暴风雨中迎新年",
-      "summary": "受厄尔尼诺影响的一连串风暴在2026年最后一日导致美国加利福尼亚州暴雨成灾，甚至催生了一场龙卷风。气象预报警告，最恶劣的天气将在当地时间周四夜间至2027年最初几个小时内到来。",
-      "url": "https://www.zaobao.com/news/world/story20270101-10232931",
-      "publishedAt": "2027-01-01T02:46:31Z",
-      "image": "https://dss0.zbstatic5.com/image/zaobao/60b61ab8b0bcfed55e1dfded2168dcf93032a871d98033d358d191aaee51a0c3.jpg?o=zbimg&oloc=se"
-    },
-    {
-      "sourceId": "zaobao",
-      "source": "联合早报",
-      "language": "zh",
-      "category": "business",
-      "title": "2026年前11个月中国共发行地方政府债券逾10万亿人民币",
-      "summary": "中国财政部星期四（12月31日）公布数据显示，2026年1月至11月，全国发行新增地方政府债券5万零589亿元（人民币，下同，9663亿新元），其中一般债券7251亿元、专项债券4万3338亿元。全国发行再融资债券5万3276亿元，全国发行地方政府债券合计10万3865亿元。",
-      "url": "https://www.zaobao.com/news/china/story20270101-10232912",
-      "publishedAt": "2027-01-01T02:33:03Z",
+      "title": "2027退市破产重起炉灶大法",
+      "summary": "2027年开始，有一种化债大法叫做《退市破产重起炉灶大法》。华发和绿地这样的国资背景企业开了一个头，其他企业会纷纷效仿。特别是产能过剩的上市企业。亏是亏损公司和中小股东、债权人的，企业高管换个马甲继续挣钱。2027年开始，选股要擦亮眼睛，要看负债情况。$华发股份(SH600325)$ ...",
+      "url": "https://xueqiu.com/8705922707/423089943",
+      "publishedAt": "2027-01-01T02:45:23Z",
       "image": ""
     },
     {
@@ -239,15 +305,15 @@
       "image": "https://wpimg-wscn.awtmt.com/69a6f1aa-96cd-4ee2-8f55-7a869b53fa77.png"
     },
     {
-      "sourceId": "zaobao",
-      "source": "联合早报",
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
       "language": "zh",
       "category": "business",
-      "title": "新疆MERS病患家庭成员检测呈阳性 世卫评估人传人可能性",
-      "summary": "世界卫生组织通报，中国新疆其中一名中东呼吸综合征（MERS）患者的家庭成员检测呈阳性，因此需要开展进一步的流行病学和实验室调查，确认是否为新增病例，以及评估人传人的可能性。",
-      "url": "https://www.zaobao.com/news/china/story20270101-10232842",
-      "publishedAt": "2027-01-01T02:15:01Z",
-      "image": "https://dss0.zbstatic5.com/image/zaobao/858045713564b4385d6456c6c08a1dac0abe17fa57f4b0c728691650aa54e9d5.jpg?o=zbimg&oloc=se"
+      "title": "2026 年总结及 2027年打算：本来不准备写的，但是想想还是说几句吧。2026 年是最近三年乃至过去十年我个人业绩最好的一年。过去十年，是我大病之后重新入市…",
+      "summary": "2026 年总结及 2027年打算：本来不准备写的，但是想想还是说几句吧。2026 年是最近三年乃至过去十年我个人业绩最好的一年。过去十年，是我大病之后重新入市的十年，也是作为退休人士专职做股票的十年，中间曾经历过满仓面板（ 京东方 A 和 TCL 科技）巨亏 50%的惨重损失， 2024 年...",
+      "url": "https://xueqiu.com/1081325487/423088141",
+      "publishedAt": "2027-01-01T02:14:21Z",
+      "image": ""
     },
     {
       "sourceId": "wsjw",
@@ -270,17 +336,6 @@
       "url": "https://wallstreetcn.com/articles/3789359",
       "publishedAt": "2027-01-01T02:06:44Z",
       "image": ""
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "今日事今日毕。2026年发生的，2026年解决。据广州中级人民法院公告，法院于2026年8月21日裁定受理恒大地产集团有限公司破产清算一案，并指定清算组担任管理…",
-      "summary": "今日事今日毕。2026年发生的，2026年解决。据广州中级人民法院公告，法院于2026年8月21日裁定受理恒大地产集团有限公司破产清算一案，并指定清算组担任管理人。经专项审计及实际清查，恒大地产不能清偿到期债务，且资产不足以清偿全部债务，无人提出重整或和解申请。依照《中华人民共和国企业破产...",
-      "url": "https://xueqiu.com/1025819408/423087654",
-      "publishedAt": "2027-01-01T02:06:09Z",
-      "image": "https://xqimg.imedao.com/1a2ceff262316a653fc70f44.jpg!thumb.jpg"
     },
     {
       "sourceId": "wsjw",
@@ -309,32 +364,10 @@
       "source": "雪球热门",
       "language": "zh",
       "category": "business",
-      "title": "这几年投资港股的总结和教训",
-      "summary": "昨天大家都在写2026年的投资总结，我已经很多年没有写年度投资总结了，但却忍不住想写一写我这几年投资港股的教训，也算是对这几年的一个总结，也是因为以后不打算再怎么涉及到港股投资了。更是因为，我在港股投资上用大量资金换取的巨大经验教训想和大家一起分享。对现在的我来说，是一...",
-      "url": "https://xueqiu.com/6981947864/423086917",
-      "publishedAt": "2027-01-01T01:52:55Z",
-      "image": ""
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "我翻看以前的猪周期，一般就连亏6-8个月，最长也不会超过1年。以前我想不明白：为什么这就亏几个月，也就亏一批猪而已，怎么就会破产一大批养猪佬？现在我明白了，每次…",
-      "summary": "我翻看以前的猪周期，一般就连亏6-8个月，最长也不会超过1年。以前我想不明白：为什么这就亏几个月，也就亏一批猪而已，怎么就会破产一大批养猪佬？现在我明白了，每次都有一大批人一开始亏损时不愿接受现实，本来一头亏200-300的，硬是再压栏四五个月变成一头亏800-1000。纯自己找死，不能怪别人...",
-      "url": "https://xueqiu.com/9135070491/423086314",
-      "publishedAt": "2027-01-01T01:41:39Z",
-      "image": ""
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "$维宏股份(SZ300508)$v4大概率就是直驱，健绳容易蠕变且更换需要大量调试，汉姆电子已经送样特斯拉了————马斯克在12月股东大会上的口径一点没软：Op…",
-      "summary": "$维宏股份(SZ300508)$v4大概率就是直驱，健绳容易蠕变且更换需要大量调试，汉姆电子已经送样 特斯拉 了————马斯克在12月股东大会上的口径一点没软：Optimus量产比研发原型难十倍，几乎所有零部件都是新设计，灵巧手仍是最大瓶颈。弗里蒙特工厂周产量已从二季度的几十台爬到数百...",
-      "url": "https://xueqiu.com/8334745792/423086200",
-      "publishedAt": "2027-01-01T01:39:42Z",
+      "title": "回复@股息守望者: 新年第一天，正好就这个事展开说说。这句话以字面上理解是一点没错，但难点在于：一切是对未来的下注，如何保证未来股息的稳定、增加，比如8～9月份…",
+      "summary": "回复@股息守望者: 新年第一天，正好就这个事展开说说。这句话以字面上理解是一点没错，但难点在于：一切是对未来的下注，如何保证未来股息的稳定、增加，比如8～9月份股价跌到20以下，我说2026股息都6个多点，网上一片反对声，说保住2025分一1.1都有难度，你看对未来的一判断准确有多重要。",
+      "url": "https://xueqiu.com/7909530279/423087459",
+      "publishedAt": "2027-01-01T02:02:58Z",
       "image": ""
     },
     {
@@ -364,33 +397,11 @@
       "source": "雪球热门",
       "language": "zh",
       "category": "business",
-      "title": "年度小结及未来展望",
-      "summary": "时间如白驹过隙，一年又匆匆而去。2026年又是犯错大年，好在及时纠错止损出局。55万亏损换来的教训，希望在我未来的投资生涯里不再发生。2026年股票收益45万，期权盈利13万，合计收益58万。能取得这个收益， 盐湖股份 功不可没。而 万科 则是最大的拖累，单账户亏损35万。不过，一笔亏损换来...",
-      "url": "https://xueqiu.com/3357261217/423084749",
-      "publishedAt": "2027-01-01T01:08:57Z",
-      "image": "https://xqimg.imedao.com/1a2ce97cf2b15d553fda3d67.jpeg"
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "新年伊始，特斯拉发布了OptimusV3的演示视频。这段视频里 V3 的动作都是自主完成的，没有远程操控，完全依靠机器人自身的摄像头和 AI 算力运行。Elon…",
-      "summary": "新年伊始， 特斯拉 发布了OptimusV3的演示视频。这段视频里 V3 的动作都是自主完成的，没有远程操控，完全依靠机器人自身的摄像头和 AI 算力运行。ElonMusk 评价Optimus 踢足球说 Optimus 大概在一年左右就能达到 FIFA 职业联赛的顶尖水平。我们可以在视频里看到 V3 的自主化、智能化程...",
-      "url": "https://xueqiu.com/2548054263/423084575",
-      "publishedAt": "2027-01-01T01:05:03Z",
-      "image": "https://xqimg.imedao.com/1a2cec6d04d15e253fefbec0.png!thumb.jpg"
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "认真严肃的再说一遍。不要自认聪明去搞港股，不要以为阿毛是真的很水所以栽港股上面了。不要以为我是自己栽了就来拉踩港股。再说一遍，A股只是骗钱，骗子也要讲基本法的，…",
-      "summary": "认真严肃的再说一遍。不要自认聪明去搞港股，不要以为阿毛是真的很水所以栽港股上面了。不要以为我是自己栽了就来拉踩港股。再说一遍，A股只是骗钱，骗子也要讲基本法的，骗子在骗你钱之前也要先把股票拉上去的！港股是赤裸裸的抢钱，压根没有规矩的。你 港股通 买港股，股息税八折，还...",
-      "url": "https://xueqiu.com/6794427318/423083287",
-      "publishedAt": "2027-01-01T00:35:00Z",
-      "image": ""
+      "title": "对国信价值唯一ETF的跟踪效果满意...（专注价值指数）",
+      "summary": "2026年收官，作为我知行合一最看好的指数，国信价值全收益指数年内 +9.53%，唯一跟踪指数的 价值ETF富国 按场内价格+8.75%，相差0.78个 百分点 ，和 0.70% 的年费率基本相当。扣完费基本是贴着指数走，这还是在下半年规模膨胀的情况下完成的，总体跟踪质量稳定，满意。 @今日话题 @ETF星...",
+      "url": "https://xueqiu.com/1747223234/423084361",
+      "publishedAt": "2027-01-01T00:59:53Z",
+      "image": "https://xqimg.imedao.com/1a2cec1f2bf159543fe571a9.jpeg"
     },
     {
       "sourceId": "xiaozhong",
@@ -402,28 +413,6 @@
       "url": "https://www.appinn.com/eggs-christmas-2026/",
       "publishedAt": "2027-01-01T00:14:56Z",
       "image": "https://www.appinn.com/wp-content/uploads/2026/12/eggs-christmas-2026-frog-body.avif"
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "全年基本无操作——2026年令人敬佩的六位雪球投资达人",
-      "summary": "一、@单缥烟 现有持仓: 中国海洋石油 H 20.44% 中远海控 H 73.56% 中远海控 A 6.06%全年没操作。2026 年组合收益率为 29.40%二、老吳酿股2026，全年呆坐，没做什么傻事，也没什么新主意。(除了新股、新债，无操作。)这一年，经历了\"光们\"绚烂和&#...",
-      "url": "https://xueqiu.com/6933785537/423082304",
-      "publishedAt": "2027-01-01T00:11:32Z",
-      "image": "https://assets.imedao.com/ugc/images/face/emoji_41.png?v=1"
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "2026年年终总结：老登笑到了最后",
-      "summary": "又到了一年一度的年终总结的时间，2026年一年又过去了。从2018年开始“正式投资”之路 （以前的时间我称之为炒股，资 金规模也较小） ，到今年正好9年时间。我的目标是把这份记录一直持续下去，看看10年会怎么样？20年，30年会取得什么样的成绩？下面是过去几年的年终总结文章连接（还...",
-      "url": "https://xueqiu.com/8534614057/423082049",
-      "publishedAt": "2027-01-01T00:05:15Z",
-      "image": "https://xqimg.imedao.com/1a2cc9c605814f1d3fba51a3.png"
     },
     {
       "sourceId": "wsjw",
@@ -496,22 +485,11 @@
       "source": "雪球热门",
       "language": "zh",
       "category": "business",
-      "title": "新的一年开始了。回望2026年，群友赚60%以上的有很多人。我赚的不多，收益率不及2024年，但金额是历史上按年最高的，也就不说了。大家都发财。犯的错误有很多。…",
-      "summary": "新的一年开始了。回望2026年，群友赚60%以上的有很多人。我赚的不多，收益率不及2024年，但金额是历史上按年最高的，也就不说了。大家都发财。犯的错误有很多。没想到 江苏银行 从年初一直涨到年末，走势那么强。其他也没啥遗憾的。 佐力药业 被人骂了，就不说了。好心被人骂，挺让人痛心。但我想...",
-      "url": "https://xueqiu.com/1972422777/423079586",
-      "publishedAt": "2026-12-31T22:20:07Z",
-      "image": ""
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "谁是中国的伯克希尔？看看美国伯克希尔过去20年的年K线走势，一路向上，从不回头！中国的伯克希尔在哪里？如果从五家保险公司中选中国的伯克希尔，我选平安和新华。过去…",
-      "summary": "谁是中国的伯克希尔？看看美国伯克希尔过去20年的年K线走势，一路向上，从不回头！中国的伯克希尔在哪里？如果从五家保险公司中选中国的伯克希尔，我选平安和新华。过去15年，利润增长12倍以上的新华最相似，平安的投资水平略逊于新华。但分红比新华稳定。我两个均持有，个人观点，不构成投资...",
-      "url": "https://xueqiu.com/1972422777/423079280",
-      "publishedAt": "2026-12-31T22:01:43Z",
-      "image": ""
+      "title": "12月份，+4.67万元。",
+      "summary": "四月份，+10.67万元，五月份，-16.03万元，六月份，-50.12万元，七月份，+87.26万元，八月份，+5.42万元，九月份，-7.62万元，十月份，+1.98万元。11月份，+12.86万元。12月份，+4.67万元。2026年，累计盈利+52.72万元，按照年初资金620万元计算，收...",
+      "url": "https://xueqiu.com/9310043705/423079431",
+      "publishedAt": "2026-12-31T22:08:29Z",
+      "image": "https://xqimg.imedao.com/1a2ce4b77f0151bf3fc82aed.jpg!thumb.jpg"
     },
     {
       "sourceId": "wsjw",
@@ -694,11 +672,44 @@
       "source": "雪球热门",
       "language": "zh",
       "category": "business",
-      "title": "2026年投资总结（亏损41%）",
-      "summary": "2026年，是投资巨亏的一年！全年最终以亏损41%结束，经过一年的努力，本金也成功从双百万降到了一百万，在雪球满屏大赚的年度总结中显得异常扎眼，靠运气挣得钱，最终也凭实力亏回去了！总结全年的历程，爬过高，最后摔在了最低谷。年初目标是盈利30%，在四月份最高盈利55%，目标曾经达...",
-      "url": "https://xueqiu.com/3782534243/423068464",
-      "publishedAt": "2026-12-31T15:29:47Z",
-      "image": "https://xqimg.imedao.com/1a2cc89074514e9e3fe9142a.jpeg"
+      "title": "如梦似幻的2026年终于结束了。在这一年里，我们目睹了商业航天的史诗开局，经历了“要站在光里，不要光站在那里”的算力硬件趋势主升，体验了猴模块、酱科技、稻定律和…",
+      "summary": "如梦似幻的2026年终于结束了。在这一年里，我们目睹了商业航天的史诗开局，经历了“要站在光里，不要光站在那里”的算力硬件趋势主升，体验了猴模块、酱科技、稻定律和银存储的啼笑皆非，认识了羊字辈、东方和财神庙的玄学荒诞，见证了制药、短剧、物理和安全的AI应用发展浪潮。起高楼，...",
+      "url": "https://xueqiu.com/5636807521/423068669",
+      "publishedAt": "2026-12-31T15:32:30Z",
+      "image": ""
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "一周前，黑客用ai开始攻击加拿大，澳洲的时候，当时就想到网安可能会起飞。尤其是后量子密码相关的企业，是长期利好，因为这部分的改造工作是必然的，行业标准也在初定时…",
+      "summary": "一周前，黑客用ai开始攻击加拿大，澳洲的时候，当时就想到网安可能会起飞。尤其是后量子密码相关的企业，是长期利好，因为这部分的改造工作是必然的，行业标准也在初定时期。业务量有多大？简直大的无法想象，整个互联网都要改造。～～～～但是，自己从来没关心过网...",
+      "url": "https://xueqiu.com/7024454928/423060939",
+      "publishedAt": "2026-12-31T14:15:03Z",
+      "image": ""
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "2026年四大战役：航天一战，qilizisan黄金一战，肝肠寸断存储一战，街头要饭科创一战，魂飞魄散在网上看到的，我想稍微修改一下，去掉航天，加上硬件，再按时…",
+      "summary": "2026年四大战役：航天一战，qilizisan黄金一战，肝肠寸断存储一战，街头要饭科创一战，魂飞魄散在网上看到的，我想稍微修改一下，去掉航天，加上硬件，再按时间顺序和损失程度排列一下黄金一战，肝肠寸断存储一战，街头要饭科创一战，qilizisan硬件...",
+      "url": "https://xueqiu.com/1193816201/423060142",
+      "publishedAt": "2026-12-31T14:04:52Z",
+      "image": ""
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "“网安先锋，应用开局”----2027年元旦致辞",
+      "summary": "网安的行情，恰好折射出应用正在开花。所以2027年，必定是应用的大年。回望2026年，最离奇的是Situational Awareness的基金经理Leopold爆仓，而且第二次重犯。行业顶尖专家，看对了方向，却没拿到结果。曾经梦幻般的基金经理德鲁肯米勒，在2000年互联网浪潮中也折戟了，迎来职业生涯最灰暗的...",
+      "url": "https://xueqiu.com/1143179207/423050215",
+      "publishedAt": "2026-12-31T12:36:53Z",
+      "image": ""
     },
     {
       "sourceId": "nytimes",
@@ -743,17 +754,6 @@
       "url": "https://sspai.com/post/122084",
       "publishedAt": "2026-12-31T10:29:45Z",
       "image": ""
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "今天中证1000 证券 科创50 创业板 软件 电池 it服务 计算机设备 有色等等已经给出二段转第三段拐点的明确信号了，节后至1月中旬，将会百花齐放。具体目标…",
-      "summary": "今天 中证1000 证券 科创50 创业板 软件 电池 it服务 计算机设备 有色等等已经给出二段转第三段拐点的明确信号了，节后至1月中旬，将会百花齐放。具体目标位先看动态90均线，后续会有震荡调整，更大的行情在春节后-4月这里要提一提券商 ：各大板块 .指数台子搭好了证券必动 ，手上个股能否跑...",
-      "url": "https://xueqiu.com/3588909197/423033703",
-      "publishedAt": "2026-12-31T09:48:13Z",
-      "image": "https://xqimg.imedao.com/1a2cb73d337145f23fe60c25.jpeg!thumb.jpg"
     },
     {
       "sourceId": "xiaozhong",
@@ -808,17 +808,6 @@
       "summary": "一起来看看你在这些数字载体上留下的痕迹吧。查看全文",
       "url": "https://sspai.com/post/121840",
       "publishedAt": "2026-12-31T07:58:46Z",
-      "image": ""
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "$MINIMAX-W(00100)$ 必要的时候，可以打持久战。必要的时候，也可以孤军奋战。股价回到了180，极端情况它甚至也可能再回到86，但那又怎样呢？因为…",
-      "summary": "$MINIMAX-W(00100)$ 必要的时候，可以打持久战。必要的时候，也可以孤军奋战。股价回到了180，极端情况它甚至也可能再回到86，但那又怎样呢？因为我们所有人都知道，公司本身已经不再是86之前的那个公司。能力、排位、知名度、收入各方面都已经焕然一新了，股价再怎么冲击，底气是不一样的。<...",
-      "url": "https://xueqiu.com/1831727221/422993579",
-      "publishedAt": "2026-12-31T05:57:03Z",
       "image": ""
     },
     {
@@ -1112,33 +1101,33 @@
       "source": "纽约时报",
       "language": "zh",
       "category": "world",
-      "title": "关于美国对古巴的军事打击，你需要了解些什么",
+      "title": "关于美国军事打击古巴，你需要了解的",
       "summary": "特朗普称打击旨在消除古巴“进攻性无人机和导弹项目”，但没有公开证据证明古巴打算利用遇袭的军事设施攻击美国。民主党人强烈反对袭击，大多数世界领导人也表示不赞同。",
       "url": "https://cn.nytimes.com/world/20261229/cuba-us-attack-strikes/",
-      "publishedAt": "2026-12-29T11:08:54Z",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28cuba-live-wtk-0001/28cuba-live-header-port-cbwh-master1050.jpg"
+      "publishedAt": "2026-12-29T12:00:00Z",
+      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28cuba-live-wtk-0001/28cuba-live-wtk-0001-thumbLarge.jpg"
     },
     {
       "sourceId": "nytimes",
       "source": "纽约时报",
       "language": "zh",
       "category": "world",
-      "title": "特朗普将台湾表述为中国一部分，台湾称其言论“错误”",
-      "summary": "特朗普在谈及芯片法案时将台湾表述为中国的一部分，台湾外交部予以驳斥，称台湾和北京“互不隶属”，并表示特朗普的言论无助于台北与华盛顿之间的合作。",
-      "url": "https://cn.nytimes.com/world/20261229/taiwan-trump-china-chips/",
-      "publishedAt": "2026-12-29T09:14:06Z",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-taiwan-trump-cmhv/28int-taiwan-trump-cmhv-master1050.jpg"
-    },
-    {
-      "sourceId": "nytimes",
-      "source": "纽约时报",
-      "language": "zh",
-      "category": "world",
-      "title": "新加坡检方对Megaspeed提起刑事诉讼",
+      "title": "新加坡对Megaspeed提起刑事诉讼",
       "summary": "检方指控Megaspeed与另一家公司合谋“非法转移”装有英伟达芯片的服务器，涉案金额超1.6亿美元。此举标志着新加坡在打击美国技术转移方面的行动显著升级。",
       "url": "https://cn.nytimes.com/business/20261229/singapore-megaspeed-charges/",
-      "publishedAt": "2026-12-29T09:07:53Z",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28biz-megaspeed-charges-gflq/28biz-megaspeed-charges-gflq-master1050.jpg"
+      "publishedAt": "2026-12-29T12:00:00Z",
+      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28biz-megaspeed-charges-gflq/28biz-megaspeed-charges-gflq-thumbLarge.jpg"
+    },
+    {
+      "sourceId": "nytimes",
+      "source": "纽约时报",
+      "language": "zh",
+      "category": "world",
+      "title": "台湾称特朗普涉台言论“错误”",
+      "summary": "特朗普在谈及芯片法案时将台湾表述为中国的一部分，台湾外交部予以驳斥，称台湾和北京“互不隶属”，并表示特朗普的言论无助于台北与华盛顿之间的合作。",
+      "url": "https://cn.nytimes.com/world/20261229/taiwan-trump-china-chips/",
+      "publishedAt": "2026-12-29T12:00:00Z",
+      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-taiwan-trump-cmhv/28int-taiwan-trump-cmhv-thumbLarge.jpg"
     },
     {
       "sourceId": "ssp",
@@ -1240,6 +1229,17 @@
       "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-china-taiwan-chips-01-kczm/25int-china-taiwan-chips-01-kczm-thumbLarge-v2.jpg"
     },
     {
+      "sourceId": "nytimes",
+      "source": "纽约时报",
+      "language": "zh",
+      "category": "world",
+      "title": "音乐剧《汉密尔顿》中国巡演未获批",
+      "summary": "该剧制作人表示，原定在上海和北京的演出尚未获批、香港演出被取消、其他三个大陆城市的演出初步许可也被撤回。《汉密尔顿》美国革命的主题可能在中国被视为“问题”。",
+      "url": "https://cn.nytimes.com/culture/20261228/hamilton-china-miranda-seller/",
+      "publishedAt": "2026-12-28T12:00:00Z",
+      "image": "https://static01.nyt.com/images/2026/12/27/arts/27CUL-THEATER-NEWS/27CUL-THEATER-NEWS-thumbLarge.jpg"
+    },
+    {
       "sourceId": "one",
       "source": "ONE · 一个",
       "language": "zh",
@@ -1326,17 +1326,6 @@
       "url": "https://cn.nytimes.com/world/20261224/venezuela-trump-maduro-rodriguez-oil/",
       "publishedAt": "2026-12-24T12:00:00Z",
       "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00dc-venezuela-TOP1-hjcw/00dc-venezuela-TOP1-hjcw-thumbLarge.jpg"
-    },
-    {
-      "sourceId": "nytimes",
-      "source": "纽约时报",
-      "language": "zh",
-      "category": "world",
-      "title": "原日本神风特工队员大馆和夫去世",
-      "summary": "大馆和夫曾执行七次神风特攻队自杀任务均幸存生还，他在回忆录中写道，自己“从未真正怀揣过为日本捐躯之类的崇高念头”，他和战友们“没有一个人会自己决定去死”。",
-      "url": "https://cn.nytimes.com/obits/20261224/kazuo-odachi-dead/",
-      "publishedAt": "2026-12-24T12:00:00Z",
-      "image": "https://static01.nyt.com/images/2020/11/29/world/23obit-odachi/23obit-odachi-thumbLarge.jpg"
     },
     {
       "sourceId": "ryf",
@@ -1508,6 +1497,28 @@
       "source": "36氪",
       "language": "zh",
       "category": "technology",
+      "title": "蔚来：2026年全年共交付新车404451台",
+      "summary": "36氪获悉，2026年12月，蔚来公司交付新车35581台。其中，蔚来品牌交付17280台；乐道品牌交付新车7401台；firefly萤火虫品牌交付新车10900台，同比增长53.9%，连续四个月创历史新高。2026年第四季度，蔚来公司交付新车104150台。2026年全年，蔚来公司共交付新车404451台，创历史新高，同比增长24.1%。截至目前，蔚来公司已累计交付新车1402043台。",
+      "url": "https://36kr.com/newsflashes/4137077185292032?f=rss",
+      "publishedAt": "2027-01-01 12:52:32  +0800",
+      "image": ""
+    },
+    {
+      "sourceId": "kr",
+      "source": "36氪",
+      "language": "zh",
+      "category": "technology",
+      "title": "三峡枢纽2026年通过量达1.64亿吨",
+      "summary": "据长江三峡通航管理局统计数据，三峡枢纽2026年通过量达1.64亿吨，共保障4000余万吨民生物资顺利过坝。其中，三峡升船机2026年客运量达65.7万人次，创历史新高。（央视新闻）",
+      "url": "https://36kr.com/newsflashes/4137027419268865?f=rss",
+      "publishedAt": "2027-01-01 12:34:50  +0800",
+      "image": ""
+    },
+    {
+      "sourceId": "kr",
+      "source": "36氪",
+      "language": "zh",
+      "category": "technology",
       "title": "鸿蒙智行：全年交付47.6万台，累计交付达167万台",
       "summary": "36氪获悉，据鸿蒙智行消息，鸿蒙智行2026年12月交付38930台，全系成交均价近42万元，创年内新高；全年交付47.6万台，累计交付达167万台。",
       "url": "https://36kr.com/newsflashes/4137026756912902?f=rss",
@@ -1633,28 +1644,6 @@
       "summary": "韩国12月出口较上年同期增长103.3%，预估为87.9%，前值由100.2%修正为100.3%。韩国12月进口较上年同期增长39.0%，预估为35.0%，前值为42.4%。（财联社）",
       "url": "https://36kr.com/newsflashes/4136836881327618?f=rss",
       "publishedAt": "2027-01-01 09:33:03  +0800",
-      "image": ""
-    },
-    {
-      "sourceId": "kr",
-      "source": "36氪",
-      "language": "zh",
-      "category": "technology",
-      "title": "加拿大总理回应美加征汽车关税：毫无正当理由",
-      "summary": "当地时间2026年12月31日，针对美国宣布将加拿大产乘用车及核心汽车零部件附加关税提高至35%，加拿大总理马克·卡尼表态称，美方这些关税措施完全缺乏正当理由，且直接违反了美国在《加拿大-美国-墨西哥协定》项下的义务。卡尼表示，加拿大方面正在认真评估美国这些新的关税举措。卡尼称，如果这些关税付诸实施，加方“将毫不犹豫地采取相应行动，以保护加拿大工人和企业”。美方当天在2025年3月启动的“232条款”汽车及零部件关税框架下签署公告，称将加拿大产乘用车及核心汽车零部件附加关税提高至35%（符合美墨加协定优惠条件的仅就非美国产值部分计征）。（央视新闻）",
-      "url": "https://36kr.com/newsflashes/4136834409670152?f=rss",
-      "publishedAt": "2027-01-01 09:19:32  +0800",
-      "image": ""
-    },
-    {
-      "sourceId": "kr",
-      "source": "36氪",
-      "language": "zh",
-      "category": "technology",
-      "title": "券商1月金股出炉，11只金股获至少2家券商推荐",
-      "summary": "截至2026年12月31日收盘，共有9家券商推荐70只2027年1月金股，分布于24个行业，电力设备、电子、汽车及食品饮料行业个股数量居前，均不低于5只；传媒、国防军工、有色金属等行业各有1只。从重点推荐情况来看，11只金股获得至少2家券商推荐。恒立液压、美的集团均获得3家券商推荐。另外，北方华创、中航沈飞、海康威视、格力电器等均获得2家机构推荐。（证券时报）",
-      "url": "https://36kr.com/newsflashes/4136833312466435?f=rss",
-      "publishedAt": "2027-01-01 09:10:24  +0800",
       "image": ""
     }
   ]
