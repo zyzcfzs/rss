@@ -11,6 +11,6 @@
     { "id": "zhihu", "name": "知乎日报", "url": "https://feed.quanwenrss.com/feed/zhihu-latest.xml", "language": "zh", "category": "world" },
     { "id": "xueqiu", "name": "雪球热门", "url": "https://feed.quanwenrss.com/feed/xueqiu-hot.xml", "language": "zh", "category": "business" },
     { "id": "zaobao", "name": "联合早报", "url": "https://feed.quanwenrss.com/feed/zaobao-latest.xml", "language": "zh", "category": "business" },
-    { "id": "ft", "name": "华尔街日报", "url": "https://feed.quanwenrss.com/feed/wsj-latest.xml", "language": "en", "category": "business" }    
+    { "id": "wsjw", "name": "华尔街见闻", "url": "https://dedicated.wallstreetcn.com/rss.xml", "language": "zh", "category": "business" }    
   ]
 }
