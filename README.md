@@ -1,8 +1,8 @@
 # Relay · 双语新闻聚合站
 
-Relay 把中英文 RSS 和 Atom 订阅源汇总为静态网站。GitHub Actions 每小时生成一份新闻快照，提交到 `main` 后直接发布 `site/`。浏览器只读取同站点的 JSON，无需后端服务、数据库、API 密钥或前端构建工具。
+Relay 把中英文 RSS 和 Atom 订阅汇总为静态网站。**Cloudflare Workers 免费版每小时第 17 分钟触发更新**，GitHub Actions 运行 Python 抓取、去重并校验新闻，将快照提交到 `main`，再把 `site/` 发布到 GitHub Pages。浏览器只读取同站点的新闻 JSON，访问网站不会触发抓取。
 
-项目附带一份已抓取的快照。完成本地预览只需要 Python 3.11 或更高版本。发布到 GitHub Pages 需要一个可以管理 Actions 和 Pages 的仓库。
+本地预览可使用仓库自带的快照，只需 Python 3.11 或更高版本。启用自动更新需要一个 Cloudflare 账户和一个保存在 Worker 中的 GitHub 细粒度令牌。详见下方部署步骤。
 
 ## 阅读功能
 
@@ -14,11 +14,11 @@ Relay 把中英文 RSS 和 Atom 订阅源汇总为静态网站。GitHub Actions 
 
 ## 本地运行
 
-打开终端，在项目根目录执行命令。以下示例以仓库名 `relay` 为例，先把 `YOUR_NAME` 替换为你的 GitHub 用户名或组织名。
+在终端中克隆项目并启动静态服务器。已有仓库时直接进入项目根目录，跳过前两行。
 
 ```bash
-git clone https://github.com/YOUR_NAME/relay.git
-cd relay
+git clone https://github.com/zyzcfzs/rss.git
+cd rss
 python3 --version
 python3 -m http.server 8000 --bind 127.0.0.1 --directory site
 ```
@@ -46,7 +46,10 @@ python3 scripts/check_site.py
 
 ```text
 .
-├── .github/workflows/news.yml   定时、手动与推送发布
+├── .github/workflows/news.yml   接收 Worker、手动及推送触发
+├── worker/
+│   ├── index.mjs               调用 GitHub workflow_dispatch
+│   └── wrangler.toml           每小时调度与日志配置
 ├── .gitignore
 ├── config/feeds.json           订阅源与抓取参数
 ├── scripts/
@@ -54,7 +57,6 @@ python3 scripts/check_site.py
 │   └── check_site.py           发布前检查
 ├── tests/test_fetch_news.py    解析与更新测试
 ├── site/                       Pages 发布目录
-│   ├── .nojekyll
 │   ├── index.html
 │   ├── css/style.css
 │   ├── js/
@@ -72,63 +74,92 @@ python3 scripts/check_site.py
 └── README.md
 ```
 
-## 在 GitHub Pages 部署
+## 部署到 GitHub Pages，使用 Cloudflare 每小时触发
 
-### 1. 准备仓库
+已有站点只需更新 `.github/workflows/news.yml` 和 `README.md`，新增 `worker/index.mjs` 和 `worker/wrangler.toml`。无需修改 DNS、创建 KV 或改动 `site/`。下面以 [zyzcfzs/rss](https://github.com/zyzcfzs/rss) 的 `main` 为例。
 
-已有 GitHub 仓库时，克隆后确认默认分支为 `main`，将本项目的所有文件放在仓库根目录，包含隐藏的 `.github/`。从 ZIP 新建站点时，可在 GitHub 创建一个名为 `relay` 的空仓库，然后在解压出的项目根目录执行以下命令。GitHub Free 个人账户可以用公开仓库。其他可用性见 [GitHub Pages 官方说明](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)。
+### 1. 验证 GitHub Pages 发布
+
+1. 在仓库 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**。在 **Settings → Actions → General** 确认允许 GitHub 官方 Actions 运行。已有站点能正常发布时，保留现有设置。
+2. 确认分支规则允许工作流向 `main` 提交快照，`github-pages` 环境允许从 `main` 部署。若环境要求人工批准，每次发布都要等待批准。构建作业使用内置 `GITHUB_TOKEN` 的 `contents: write` 和 `pages: read`，发布作业使用 `pages: write` 和 `id-token: write`。详见 [Pages 自定义工作流](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)。
+3. 如果使用增量 ZIP，在干净的本地仓库根目录同步最新提交，再将 ZIP 解压到该目录。保留隐藏的 `.github/` 路径。已合入这些文件的仓库跳过下面的提交步骤。
 
 ```bash
-git init -b main
-git add .
-git commit -m "Add Relay news reader"
-git remote add origin https://github.com/YOUR_NAME/relay.git
-git push -u origin main
+git switch main
+git pull --ff-only
+# 现在将增量 ZIP 解压到当前目录，覆盖同名文件，再执行以下命令
+git add -- .github/workflows/news.yml README.md worker/index.mjs worker/wrangler.toml
+git diff --cached --stat
+git commit -m "Trigger hourly RSS updates from Cloudflare Workers"
+git push origin main
 ```
 
-已有远程仓库的克隆只需执行 `git add .`、`git commit` 和 `git push`。首次推送可能早于 Pages 设置完成，设置完成后按第 3 步手动运行即可。
+打开 [Actions → News and Pages](https://github.com/zyzcfzs/rss/actions/workflows/news.yml)，确认这次推送的 `build` 和 `deploy` 成功。也可以点击 **Run workflow**，选 `main`，将 `scheduled_at` 留空。此时 GitHub 自带的定时任务已经移除，完成第 3 步前可手动更新。
 
-### 2. 配置权限和发布来源
+### 2. 创建 GitHub 令牌
 
-1. 进入 **Settings → Actions → General**，允许工作流和 GitHub 官方 Actions 运行。本项目使用 `actions/checkout@v7`、`actions/setup-python@v7`、`actions/configure-pages@v6`、`actions/upload-pages-artifact@v5` 和 `actions/deploy-pages@v5`。
-2. 在 **Workflow permissions** 确认仓库或组织策略允许工作流申请写入仓库内容。工作流已在作业级显式申请下表中的权限。若受到组织策略限制，请由管理员允许相应权限。无需个人令牌，也无需启用创建或审批 PR。
-3. 进入 **Settings → Pages → Build and deployment → Source**，选择 **GitHub Actions**。本项目从默认分支 `main` 发布 `site/` 工件，无需创建 `gh-pages` 分支或选择 `docs/`。[GitHub 官方发布来源指南](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
-4. 检查 **Settings → Environments → github-pages** 是否允许从 `main` 部署。如设置了必需的人工审批，每次定时发布都会等待审批。保护分支或规则集也必须允许自动提交，否则抓取成功后会在推送步骤停止。保留组织要求的保护措施，必要时请管理员配置允许的自动化路径。
+进入 [GitHub → Settings → Developer settings → Personal access tokens → Fine-grained tokens](https://github.com/settings/personal-access-tokens/new)，新建细粒度令牌。
 
-| 作业 | 申请权限 | 用途 |
-| --- | --- | --- |
-| build | `contents: write`、`pages: read` | 检出代码、提交快照、读取 Pages 设置和上传静态工件 |
-| deploy | `pages: write`、`id-token: write` | 向 `github-pages` 环境发布已校验的工件 |
+| 设置项 | 选择 |
+| --- | --- |
+| Token name | 例如 `relay-rss-scheduler`，设置有效期和到期提醒 |
+| Resource owner | `zyzcfzs` |
+| Repository access | **Only select repositories**，只选 `zyzcfzs/rss` |
+| Repository permissions | **Actions → Read and write**，保留自动附带的 Metadata 只读权限 |
 
-部署权限与工件约束见 [GitHub 自定义 Pages 工作流](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)。
+点击 **Generate token**，复制后用于下一步。Worker 只调用 [创建工作流运行的 API](https://docs.github.com/en/rest/actions/workflows#create-a-workflow-dispatch-event)，无需给令牌添加 Contents 写权限或 Pages 权限。令牌只存入 Cloudflare 的 **Secret**，不要粘贴到代码、配置文件、命令参数或 GitHub 仓库中。
 
-### 3. 手动抓取并验证
+### 3. 部署免费 Worker
 
-打开 **Actions → News and Pages → Run workflow**，选择 `main`，点击运行。若来自 Fork，请先启用 Actions。等待 `build` 和 `deploy` 成功，打开部署记录中的地址，通常为 `https://YOUR_NAME.github.io/relay/`。项目引用的脚本、样式、图片和快照均使用相对路径，可部署到仓库子路径。
+以下方式任选一种。使用 Fork 时，先修改 [worker/index.mjs](worker/index.mjs) 顶部的 `repository`，并授权自己的仓库。
 
-验证时检查以下三处。
+**方式 A · Cloudflare 控制台**
 
-- 仓库的 `main` 分支出现 `data: refresh news snapshot` 提交，变更文件只有 `site/data/news.json`。
-- 线上 `https://YOUR_NAME.github.io/relay/data/news.json` 返回 JSON，`updatedAt` 与本次成功抓取一致。
-- 首页时间按访问者时区换算。尝试切换界面语言、选择英文新闻、搜索来源并打开详情。
+1. 进入 [Workers & Pages](https://dash.cloudflare.com/) → **Create application**，从 Hello World 创建一个名为 `relay-rss-scheduler` 的 Worker。打开 **Edit code**，用 `worker/index.mjs` 的全部内容替换示例代码并部署。
+2. 在 **Settings → Variables and Secrets** 添加类型为 **Secret** 的 `GH_TOKEN`，填入令牌并部署。在 **Domains & Routes** 下关闭公开的 `workers.dev` 和预览地址，无需绑定域名。
+3. 在 **Settings → Triggers → Cron Triggers** 添加 `17 * * * *` 并保存。在 **Observability** 开启 Workers Logs，便于查看运行链接。控制台粘贴代码不会自动读取仓库里的 TOML 文件。
 
-## 调度与发布流程
+**方式 B · Wrangler 命令行**
 
-| 触发方式 | 抓取并提交 JSON | 发布 |
-| --- | --- | --- |
-| 向 `main` 推送 | 否 | 校验并发布仓库当前快照和前端 |
-| 手动运行 `workflow_dispatch` | 是 | 用本次工作的同一份文件发布 |
-| 定时 `schedule` | 是 | 与手动运行相同 |
+准备 Cloudflare 免费账户及 [Node.js LTS 和 npm](https://developers.cloudflare.com/workers/wrangler/install-and-update/)。若账户下已有同名的其他 Worker，先修改 [worker/wrangler.toml](worker/wrangler.toml) 中的 `name`。在仓库根目录执行以下命令，首次登录会打开浏览器。
 
-Cron 为 `17 * * * *`，按 UTC 每小时第 17分钟运行，间隔 60 分钟。例如北京时间 08:07、08:37、09:07。高负载可能推迟或跳过运行。计划任务读取默认分支，公开仓库连续 60 天无活动时可能暂停计划工作流。详见 [GitHub 定时事件](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)。
+```bash
+cd worker
+npx wrangler@4 login
+npx wrangler@4 deploy
+npx wrangler@4 secret put GH_TOKEN
+```
 
-每次运行使用同一并发组，避免两个任务同时写入。工作流先测试再抓取，校验生成的快照，然后只暂存 JSON。有变更时用内置 `GITHUB_TOKEN` 正常推送，不强制覆盖远端。随后打包当前工作目录中的 `site/` 并在依赖作业中部署。自动提交通常不会触发另一次 `push` 工作流，因此抓取和发布在同一次运行内完成。[GitHub 工作流触发说明](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/trigger-a-workflow)
+在最后一条命令的输入提示中粘贴令牌并回车。写入 [Secret](https://developers.cloudflare.com/workers/configuration/secrets/) 会立即发布新版本。首次部署后请马上设置令牌，缺少令牌时定时任务会报错。配置已关闭公开访问并自动注册一条 Cron，无需在控制台重复添加。
 
-修改默认分支名时，要同步修改工作流中的 `push.branches`、`github.ref` 条件、检出分支、推送目标以及 Pages 环境允许的分支。仅修改订阅配置后，要手动运行或等待下一个计划任务才能看到新数据。
+### 4. 确认定时更新生效
+
+[Cron Triggers](https://developers.cloudflare.com/workers/configuration/cron-triggers/) 使用 UTC，配置变更最长可能需要 15 分钟传播。`17 * * * *` 表示每小时第 17 分钟，例如北京时间 08:17、09:17、10:17。每天计划触发 24 次。
+
+| 在哪里看 | 如何判断成功 |
+| --- | --- |
+| Cloudflare → Worker → Settings → Trigger Events → View events | 有本次 Cron 记录。Workers Logs 中的 `GitHub dispatch accepted` 表示 GitHub 已接受请求 |
+| GitHub → Actions → News and Pages | 出现以 `Cloudflare ·` 开头的运行，后面是 UTC 计划时间。确认 `build`、`deploy` 均为绿色 |
+| [线上 JSON](https://zyzcfzs.github.io/rss/data/news.json) 和 [网站](https://zyzcfzs.github.io/rss/) | `updatedAt` 已更新，检查各源的 `status` 和 `lastSuccess`，再刷新网页。自定义域名以 Pages 部署记录中的地址为准 |
+
+手动运行只能验证 GitHub 一侧。要确认定时链路，请至少观察一次带有 Cloudflare 计划时间的运行。Worker 成功只表示请求已被接受，Actions 排队、源站响应和 Pages 发布都可能使网站稍后才更新。
+
+## 运行与维护
+
+- **更新流程**。Worker 按时发送一次 `workflow_dispatch`。手动运行和推送到 `main` 也都会测试、抓取、校验、提交 `site/data/news.json`，再发布同一次构建的 `site/`。GitHub 只保留手动和推送事件，避免两套定时器重复运行。并发组 `relay-pages` 串行执行，推送冲突时不会强制覆盖远端。
+- **费用与限制**。当前 10 个源每次最多读取各 5 MiB。免费 Worker 的 [Cron CPU 限额](https://developers.cloudflare.com/workers/platform/limits/#cpu-time) 为每次 10 毫秒，网络等待时间不计入 CPU。这里只发送一次 API 请求，XML 解析和去重仍由 Python 完成。GitHub Actions 的用量和 Pages 可用性按 GitHub 账户及仓库类型计算。
+- **修改时间**。用 Wrangler 部署时，修改 `worker/wrangler.toml` 的 `crons` 后在 `worker/` 执行 `npx wrangler@4 deploy`。例如 `0 * * * *` 为每小时整点。控制台用户直接编辑已有 Cron。推送 GitHub 只会更新网站，不会重新部署 Worker。仅修改订阅源无需部署 Worker。
+- **轮换令牌**。到期前按第 2 步创建新令牌，在 `worker/` 执行 `npx wrangler@4 secret put GH_TOKEN` 或在控制台更新同名 Secret。确认调度成功后撤销旧令牌。
+- **暂停或回滚**。将 `crons` 改为 `[]` 后重新部署，或在控制台删除 Cron。等变更生效后，如需恢复旧调度，在工作流的 `on:` 下添加以下两行，与 `workflow_dispatch:` 同级并推送。停用 Worker 后撤销专用令牌。
+
+```yaml
+  schedule:
+    - cron: '17 * * * *'
+```
 
 ## 订阅源配置
 
-全部订阅地址集中在 [config/feeds.json](config/feeds.json)。默认包含 14 个订阅，覆盖科技、国际、财经、科学、体育和设计。BBC 等发布方的不同频道分别配置。下面是可独立使用的最小配置示例，实际文件中保留需要的其他来源即可。
+全部订阅地址集中在 [config/feeds.json](config/feeds.json)。当前配置包含 10 个订阅，覆盖科技、国际和财经。下面是可独立使用的最小配置示例，实际文件中保留需要的其他来源即可。
 
 ```json
 {
@@ -153,14 +184,14 @@ Cron 为 `17 * * * *`，按 UTC 每小时第 17分钟运行，间隔 60 分钟�
 | `url` | 可直接返回 RSS 或 Atom XML 的公开 HTTP(S) 地址，优先使用 HTTPS |
 | `language` | 原文语言，一般使用 `zh` 或 `en` |
 | `category` | `technology`、`world`、`business`、`science`、`sports`、`design`。自定义键会回退显示原值，双语名称在 `i18n.js` 的两份 `topics` 中补充 |
-| `keywords` | 可选字符串数组。标题包含任意一个词即保留，忽略大小写。省略或空数组表示全部接收。默认在虎嗅综合源上选取科技主题 |
+| `keywords` | 可选字符串数组。标题包含任意一个词即保留，忽略大小写。省略或空数组表示全部接收。 |
 | `limitPerFeed` | 每源最多保留 1–200 条，默认 24 |
 | `timeoutSeconds` | 网络超时秒数，范围 1–60，默认 12 |
 
 - **新增**时，在 `feeds` 中追加一项并分配全新的 `id`。请使用可公开访问的 XML 地址，避免在 URL 中放入凭据、Cookie 或令牌。
 - **修改**已有来源的名称、分类、语言或同一频道地址时，保留 `id`。若换成另一家媒体，请改用新的 `id`，避免回退到不相关的内容。
 - **删除**时，移除对应对象并检查相邻的逗号。下次成功生成快照时会移除该源的旧条目，本地收藏仍然保留。
-- 修改后执行本地测试和抓取，确认日志及 JSON。提交配置后，在 Actions 中运行 **News and Pages** 即可立即刷新。
+- 修改后执行本地测试和抓取，确认日志及 JSON。推送到 `main` 会自动抓取并发布，无需修改 Worker。
 
 ## 抓取与数据格式
 
@@ -209,18 +240,21 @@ Cron 为 `17 * * * *`，按 UTC 每小时第 17分钟运行，间隔 60 分钟�
 ### 只有一个订阅源抓取失败
 
 1. 在 **Actions → News and Pages → build → Fetch and merge RSS and Atom feeds** 查找该源的 `[id]`。先看是超时、网络异常、HTTP 状态码、XML 错误还是没有有效条目。
-2. 在本地执行下面的诊断命令，将 `verge` 换成目标 ID。观察响应是否为 XML，有无跳转到登录页、HTML 验证页、限流提示或已停用地址。
+2. 在本地执行下面的诊断命令，将 `ssp` 换成目标 ID。观察响应是否为 XML，有无跳转到登录页、HTML 验证页、限流提示或已停用地址。
 
 ```bash
-python3 -c "from scripts.fetch_news import *; f=next(x for x in json.loads(CONFIG.read_text(encoding='utf-8'))['feeds'] if x['id']=='verge'); print(len(download(f, 12)))"
+python3 -c "from scripts.fetch_news import *; f=next(x for x in json.loads(CONFIG.read_text(encoding='utf-8'))['feeds'] if x['id']=='ssp'); print(len(download(f, 12)))"
 ```
 
 3. HTTP 403/429 可能与访问限制或请求频率有关。核对发布方公开的订阅地址及使用条件，必要时更换获准使用的来源。不要把访问密钥写入配置。超时时检查 DNS、证书、站点可用性，再适度调整超时时间。
 4. 本地成功但 Actions 失败时，检查来源是否限制托管运行器所在地区或网络。解析错误时先验证返回内容、编码及 XML 结构，再检查 `keywords`。修复后手动运行并核对 `sources[].status`。
 
-### 工作流没有定时运行，或没有手动按钮
+### 没有按时更新
 
-检查默认分支是否为 `main`，隐藏的 `.github/workflows/news.yml` 是否已推送，以及 Actions 是否启用。手动按钮要求工作流已在默认分支，运行者有写入权限。公开仓库长期未使用时可从 Actions 页面重新启用工作流。
+- **Cloudflare 没有事件**。核对 Worker 和 Cron 表达式，等待配置传播。直接访问 Worker URL 无法触发任务。
+- **Worker 有错误**。`Missing Worker secret` 表示缺少 `GH_TOKEN`。401 检查令牌是否过期，403 检查 Actions 写权限、组织审批和限流，404 检查令牌授权范围、仓库名和工作流文件名，422 检查分支及最新版工作流是否已声明 `scheduled_at`。网络超时后先查 Actions 运行记录，确认没有对应运行再手动补跑，避免重复提交。
+- **Actions 没有手动按钮**。确认已启用 Actions，默认分支为 `main`，其中包含带有 `workflow_dispatch` 的 `.github/workflows/news.yml`，当前用户有仓库写权限。
+- **任务已创建但页面仍旧**。查看 Actions 是否排队、抓取失败或卡在 Pages 审批。对比运行标题里的 UTC 计划时间、实际开始时间和线上 `updatedAt`。
 
 ### 无法提交或发布
 
