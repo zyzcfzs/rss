@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T06:17:27Z",
+  "updatedAt": "2027-01-01T07:17:25Z",
   "sources": [
     {
       "id": "kr",
@@ -8,7 +8,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T06:17:27Z"
+      "lastSuccess": "2027-01-01T07:17:25Z"
     },
     {
       "id": "xiaozhong",
@@ -16,7 +16,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T06:17:27Z"
+      "lastSuccess": "2027-01-01T07:17:25Z"
     },
     {
       "id": "ryf",
@@ -24,7 +24,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T06:17:27Z"
+      "lastSuccess": "2027-01-01T07:17:25Z"
     },
     {
       "id": "ssp",
@@ -32,7 +32,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T06:17:27Z"
+      "lastSuccess": "2027-01-01T07:17:25Z"
     },
     {
       "id": "one",
@@ -40,7 +40,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T06:17:27Z"
+      "lastSuccess": "2027-01-01T07:17:25Z"
     },
     {
       "id": "nytimes",
@@ -48,7 +48,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T06:17:27Z"
+      "lastSuccess": "2027-01-01T07:17:25Z"
     },
     {
       "id": "zhihu",
@@ -56,7 +56,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T06:17:27Z"
+      "lastSuccess": "2027-01-01T07:17:25Z"
     },
     {
       "id": "xueqiu",
@@ -64,7 +64,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T06:17:27Z"
+      "lastSuccess": "2027-01-01T07:17:25Z"
     },
     {
       "id": "zaobao",
@@ -72,7 +72,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T06:17:27Z"
+      "lastSuccess": "2027-01-01T07:17:25Z"
     },
     {
       "id": "wsjw",
@@ -80,10 +80,98 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T06:17:27Z"
+      "lastSuccess": "2027-01-01T07:17:25Z"
     }
   ],
   "articles": [
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "去年8月尼泊尔山洪 马来西亚两遇难者身份已确认",
+      "summary": "2026年8月在尼泊尔山洪灾难中失踪的54名马来西亚人中，据报已有两人的遗骸通过DNA分析确认身份。",
+      "url": "https://www.zaobao.com/news/sea/story20270101-10233781",
+      "publishedAt": "2027-01-01T06:53:16Z",
+      "image": "https://dss0.zbstatic5.com/image/zaobao/357c38d7cfbdefc44f8a5bcdab68e3dc0bc3f20a8878bff0430af1fc5504e40e.jpg?o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "比亚迪电子执行董事江向荣被刑事拘留",
+      "summary": "中国电动车巨企比亚迪旗下子公司比亚迪电子通报，公司执行董事江向荣被刑事拘留。",
+      "url": "https://www.zaobao.com/news/china/story20270101-10233795",
+      "publishedAt": "2027-01-01T06:45:15Z",
+      "image": "https://dss0.zbstatic5.com/image/zaobao/8187c9e9b75ad98b9fc5d633fa4a6b6ebced693e19149d6ef041dc77dc2acb08.jpg?o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "涉在药物影响下开货车撞死五旬妇 56岁男子面控不获保释",
+      "summary": "涉嫌在药物影响下驾驶货车，在巴西立一带失控冲上路中央分界堤，撞倒一名55岁女行人导致对方死亡，56岁新加坡籍男司机被控上法庭。",
+      "url": "https://www.zaobao.com/news/singapore/story20270101-10233368",
+      "publishedAt": "2027-01-01T06:40:11Z",
+      "image": "https://dss0.zbstatic5.com/image/zaobao/4990bbe9487ddbf2d2309fac909793177b2fb7a90591fba82f255191f9c82010.jpg?o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "印度克什米尔地区村落上周日雪崩30死26人仍受困",
+      "summary": "印度政府星期五透露，在印度控制的克什米尔地区一个村庄在上周日（2026年12月27日）遭遇雪崩，紧急救援队连夜作业，已找到30具遗体，至少仍有26名当地居民被困。",
+      "url": "https://www.zaobao.com/news/world/story20270101-10233642",
+      "publishedAt": "2027-01-01T06:19:27Z",
+      "image": "https://dss0.zbstatic5.com/image/zaobao/744e3a393da847864b52aa8bf3c137cc0b77588d8f244237985d339cf192b03f.jpg?o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "有居民瓶罐当垃圾扔 盼私宅区增设回收机",
+      "summary": "饮料瓶罐退费制逐渐普及，但部分私宅居民却因回收机距离住家太远，有的人开车找，有的则宁愿将空瓶罐当垃圾丢弃。受访居民多盼当局在私宅区增设回收机。",
+      "url": "https://www.zaobao.com/news/singapore/story20270101-10233694",
+      "publishedAt": "2027-01-01T06:15:16Z",
+      "image": "https://dss0.zbstatic5.com/image/zaobao-sm/a78353c02ebbfdea33ec6d100f252d5f2fc3f95d2a920f85bff0656fd616f548.jpg?o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "担心自己犯法 男子介绍舅舅当钱骡还抽佣",
+      "summary": "男子想赚外快，但又怀疑工作涉及非法活动，竟将钱骡“工作”介绍给舅舅，从中抽佣赚6000元“中介费”，最终被判坐牢33个月、罚款6000元。",
+      "url": "https://www.zaobao.com/news/singapore/story20270101-10233681",
+      "publishedAt": "2027-01-01T06:11:41Z",
+      "image": "https://dss0.zbstatic5.com/image/zaobao-sm/400554d527cea6f1e22fb716adcb1d118a003bcb124468c5af87bc4f2baba2a0.jpg?o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "狮城客指早上赴马无需填电子入境卡 官员称“系统故障”放行",
+      "summary": "入境马国须填新版电子入境卡的新措施星期五（1月1日）开跑，有国人申诉通过MyNIISe 2.0手机应扫描护照失败导致无法填写，但他星期五早上通关马国时，官员以“系统故障”为由放行。",
+      "url": "https://www.zaobao.com/news/singapore/story20270101-10233680",
+      "publishedAt": "2027-01-01T06:10:21Z",
+      "image": "https://dss0.zbstatic5.com/image/zaobao-sm/1fef33c9901b4ed2e3f3a669d4488a458b57b0aec7d7507449ba3ac96cc06cfb.jpg?o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "疑有聋哑女兜售钥匙扣 公众拍下放上网引议",
+      "summary": "疑有聋哑女出现在熟食中心兜售钥匙扣，被公众拍下后放上网，再次引起热议。",
+      "url": "https://www.zaobao.com/news/singapore/story20270101-10233673",
+      "publishedAt": "2027-01-01T06:07:51Z",
+      "image": "https://dss0.zbstatic5.com/image/zaobao-sm/6cff16576a25b03723ab6567d00040ffd1d4292223515fc9fd241a0183a8b7ba.jpg?o=zbimg&oloc=se"
+    },
     {
       "sourceId": "zaobao",
       "source": "联合早报",
@@ -129,17 +217,6 @@
       "image": "https://eucf.appinn.net/wp-content/uploads/2027/01/unsloth-creative-cover-top.jpg"
     },
     {
-      "sourceId": "zaobao",
-      "source": "联合早报",
-      "language": "zh",
-      "category": "business",
-      "title": "赖清德重申两岸互不隶属 赵少康：台没有追求独立的必要与权利",
-      "summary": "台湾总统赖清德在新年谈话中重申“中华民国和中华人民共和国互不隶属”后，国民党籍资深媒体人赵少康认为，“互不隶属”有挑衅和独立的意味，并称台湾人民有权追求自由、民主与人权，但没有追求独立的必要与权利。",
-      "url": "https://www.zaobao.com/news/china/story20270101-10233522",
-      "publishedAt": "2027-01-01T05:34:00Z",
-      "image": ""
-    },
-    {
       "sourceId": "wsjw",
       "source": "华尔街见闻",
       "language": "zh",
@@ -162,114 +239,15 @@
       "image": "https://wpimg-wscn.awtmt.com/d3c23de6-bbc7-4dd1-aaba-303f1b95f67f.png"
     },
     {
-      "sourceId": "zaobao",
-      "source": "联合早报",
-      "language": "zh",
-      "category": "business",
-      "title": "特朗普：伊朗胡作非为 但美近期不会出手打击",
-      "summary": "美国总统特朗普称，伊朗一直在“胡作非为”，但美国近期不会再次发动袭击。",
-      "url": "https://www.zaobao.com/news/world/story20270101-10233488",
-      "publishedAt": "2027-01-01T05:11:06Z",
-      "image": "https://dss0.zbstatic5.com/image/zaobao/263ba9246162a5b3182e712b005e81808f496ace78c3f5e53595a1f127097dd3.jpg?o=zbimg&oloc=se"
-    },
-    {
-      "sourceId": "zaobao",
-      "source": "联合早报",
-      "language": "zh",
-      "category": "business",
-      "title": "纽森为加州死刑重犯减刑请求 遭州最高法院驳回",
-      "summary": "美国加利福尼亚州州长纽森要为该州所有死刑重犯减刑的请求，被加州最高法院驳回。",
-      "url": "https://www.zaobao.com/news/world/story20270101-10233433",
-      "publishedAt": "2027-01-01T05:08:27Z",
-      "image": "https://dss0.zbstatic5.com/image/zaobao/18ec9540bda0fdea99c554d730ab4e60d946d10f28d3e38fe482ab6b43013cb1.jpg?o=zbimg&oloc=se"
-    },
-    {
-      "sourceId": "zaobao",
-      "source": "联合早报",
-      "language": "zh",
-      "category": "business",
-      "title": "“愚蠢”人类中的精英：Meta汪滔为何挨批？",
-      "summary": "“我们都得承认，人工智能（AI）在赚钱这件事上显然会比我们更强。我们简直就是蠢货，人类太笨了。”",
-      "url": "https://www.zaobao.com/news/world/story20270101-10230988",
-      "publishedAt": "2027-01-01T05:04:11Z",
-      "image": "https://dss0.zbstatic5.com/image/zaobao/782c1cb6bfa173d535c58168cb551e3a9f3a01d458b5ec80e5c3789392d09d51.jpg?o=zbimg&oloc=se"
-    },
-    {
-      "sourceId": "zaobao",
-      "source": "联合早报",
-      "language": "zh",
-      "category": "business",
-      "title": "李家超：香港将总结回归30年来“一国两制”宝贵经验",
-      "summary": "香港特首李家超在新年贺词中说，今年是香港特别行政区成立30周年，港府将借此机会回顾和总结香港回归以来“一国两制”下的成就与宝贵经验，“向世界讲好香港故事”。",
-      "url": "https://www.zaobao.com/news/china/story20270101-10233420",
-      "publishedAt": "2027-01-01T05:03:00Z",
-      "image": "https://dss0.zbstatic5.com/image/zaobao/5526010e03b5d7e030d7ebe60342f54b8a55cc7bff2c214a0bd6434d3edcb0ba.jpg?o=zbimg&oloc=se"
-    },
-    {
-      "sourceId": "zaobao",
-      "source": "联合早报",
-      "language": "zh",
-      "category": "business",
-      "title": "法国跨年营火爆炸20人受伤",
-      "summary": "路透社星期五（1月1日）报道，法国北部在新年前夕一场新年营火活动发生爆炸，造成20人受伤，其中六人伤势严重。",
-      "url": "https://www.zaobao.com/news/world/story20270101-10233380",
-      "publishedAt": "2027-01-01T04:50:18Z",
-      "image": ""
-    },
-    {
       "sourceId": "xueqiu",
       "source": "雪球热门",
       "language": "zh",
       "category": "business",
-      "title": "回复@KcH96: 新年好，第一个帖子还是从硬件谈起从12月中旬，那个硬件的反弹高点开始，当时中美硬件一片祥和，搞得要反弹百分之50以上一样然而市场还是非常自然…",
-      "summary": "回复@KcH96: 新年好，第一个帖子还是从硬件谈起从12月中旬，那个硬件的反弹高点开始，当时中美硬件一片祥和，搞得要反弹百分之50以上一样然而市场还是非常自然的倒向杀eps估值的阶段当时我用了极力克制的字眼，如果市场要选择杀eps估值，硬件将会再次腰斩。现...",
-      "url": "https://xueqiu.com/1192466154/423095373",
-      "publishedAt": "2027-01-01T04:33:30Z",
-      "image": "https://xqimg.imedao.com/1a2913cd5eb351d3fc965478.png!custom.jpg"
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "有很多人是拿不住钱的。如果意外有一笔巨款，例如拆迁款，父母留下的钱或者房子，或者投机意外所得。这些钱他不花出去坐卧不宁。因为这打破了他原来的生活模式。所以就拼命…",
-      "summary": "有很多人是拿不住钱的。如果意外有一笔巨款，例如拆迁款，父母留下的钱或者房子，或者投机意外所得。这些钱他不花出去坐卧不宁。因为这打破了他原来的生活模式。所以就拼命折腾。糟蹋完了，回到原来的模式就舒服了。这就是德不配财，非常常见。一年多前，...",
-      "url": "https://xueqiu.com/1814561925/423095280",
-      "publishedAt": "2027-01-01T04:31:17Z",
+      "title": "《2027年A股7大预测帖》",
+      "summary": "一：上证年内最高点看 3850点 2027 注定属于人形机器人上下游产业链爆发的一年春季行情值得超级期待，会出10倍股 二：全年涨幅最大板块：具身智能 / 大模型 底层逻辑：2023 是光模块（AI 硬件算力），2027 叙事切换到“AI 落地”，人形机器人算力硬件是基础，应用落地才...",
+      "url": "https://xueqiu.com/3662906618/423096884",
+      "publishedAt": "2027-01-01T05:10:41Z",
       "image": ""
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "其实雪球群体真算好的，起码你们关心的是股市，有资格聊股市。你看看那些晒的，先不管盈亏，都是几十万到几百万本金的居多。真正的普通人是啥情况呢。哪怕在一线城市，工作…",
-      "summary": "其实雪球群体真算好的，起码你们关心的是股市，有资格聊股市。你看看那些晒的，先不管盈亏，都是几十万到几百万本金的居多。真正的普通人是啥情况呢。哪怕在一线城市，工作了十年八年，都基本没攒下钱的比比皆是。他/她连投资的资格都没有。而这些人，才是占了真正的大多数。两张图还只是2020年，...",
-      "url": "https://xueqiu.com/3216879181/423095037",
-      "publishedAt": "2027-01-01T04:25:12Z",
-      "image": "https://xqimg.imedao.com/1a2cf7e10371585f3fec6809.jpeg!thumb.jpg"
-    },
-    {
-      "sourceId": "zaobao",
-      "source": "联合早报",
-      "language": "zh",
-      "category": "business",
-      "title": "解放军报：新一年坚定灵活开展军事斗争",
-      "summary": "今年是中国人民解放军建军100周年，《解放军报》元旦发表社论称，要全面推进政治建军、改革强军、科技强军、人才强军、依法治军，如期实现建军一百年奋斗目标，并在新的一年坚定灵活开展军事斗争，以更强大的能力、更可靠的手段捍卫国家主权、安全、发展利益。",
-      "url": "https://www.zaobao.com/news/china/story20270101-10233068",
-      "publishedAt": "2027-01-01T04:24:00Z",
-      "image": ""
-    },
-    {
-      "sourceId": "zaobao",
-      "source": "联合早报",
-      "language": "zh",
-      "category": "business",
-      "title": "美坚持出台新法禁中国车入口 中国商务部：必将反制",
-      "summary": "对于美国坚持出台新法禁止中国制造的汽车入口，中国商务部表明，将采取反制措施，捍卫中企权益。",
-      "url": "https://www.zaobao.com/news/china/story20270101-10233338",
-      "publishedAt": "2027-01-01T04:20:52Z",
-      "image": "https://dss0.zbstatic5.com/image/zaobao/2504cb9c46d08062c402e95950c6976d5e63550bd45b67778dfb651470e6b359.jpg?o=zbimg&oloc=se"
     },
     {
       "sourceId": "xueqiu",
@@ -292,17 +270,6 @@
       "url": "https://xueqiu.com/4533780163/423093559",
       "publishedAt": "2027-01-01T03:52:57Z",
       "image": "https://xqimg.imedao.com/1a2cf5d0ca1161723fccdb06.jpeg!thumb.jpg"
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "热闹了一年的 ai，没想到最后这样收尾：英伟达全年跌28%，腾讯跌41%，阿里跌43%，中际旭创跌40%，谷歌也跌了10%。更魔幻的是存储：闪迪全年涨182%，…",
-      "summary": "热闹了一年的 ai，没想到最后这样收尾： 英伟达 全年跌28%， 腾讯 跌41%， 阿里 跌43%， 中际旭创 跌40%， 谷歌 也跌了10%。更魔幻的是存储： 闪迪 全年涨182%， 美光 涨138%，海力士涨73%，看着像大赢家，可每一只离年内高点都跌了四到七成。所以2026年买 ai 股，赚钱还是亏钱，全...",
-      "url": "https://xueqiu.com/3090671085/423093070",
-      "publishedAt": "2027-01-01T03:43:13Z",
-      "image": ""
     },
     {
       "sourceId": "xueqiu",
@@ -364,11 +331,11 @@
       "source": "雪球热门",
       "language": "zh",
       "category": "business",
-      "title": "特斯拉机器人量产势如破竹！",
-      "summary": "足球场上的量产信号：Optimus Gen3居然可以1VS1对着踢足球，这一把人形零部件的量产预期直接拉满，拉爆！简直，碉堡了！！一台机器人可以演示抓东西、走路，但踢足球是完全不一样的震撼体验标准。足球是动态、随机、带有对抗扰动的任务：球持续滚动、对手会抢断、地面不平、重心随...",
-      "url": "https://xueqiu.com/3662906618/423089384",
-      "publishedAt": "2027-01-01T02:35:50Z",
-      "image": "https://xqimg.imedao.com/1a2cf1a5c4315ff13fc4ad1e.jpg!thumb.jpg"
+      "title": "比亚迪还会涨10倍的理由",
+      "summary": "假期回京跟哥们儿遛弯，他知道我持有$比亚迪股份(01211)$ 十几年了，聊起来 比亚迪 港股的价格比最高点降了2/3，然后在聊的过程中，突然对比亚迪未来十年市值有机会再涨10倍的理由！主要判断就是基于对具身智能，或者叫物理Ai的判断：1.随着Ai大模型的高速发展，现在的具身智能机器人，已经具...",
+      "url": "https://xueqiu.com/7648164477/423090100",
+      "publishedAt": "2027-01-01T02:48:17Z",
+      "image": "https://assets.imedao.com/ugc/images/face/emoji_01_smile.png?v=1"
     },
     {
       "sourceId": "wsjw",
@@ -448,17 +415,6 @@
       "image": ""
     },
     {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "$万科A(SZ000002)$ 金荣总决战开始了，鹰放风六月底前要加息三次，这是看准熊猫地产危机加剧，落井下石，准备来个致命一击，彻底打爆熊猫居民财富和DF负债…",
-      "summary": "$万科A(SZ000002)$ 金荣总决战开始了，鹰放风六月底前要加息三次，这是看准熊猫地产危机加剧，落井下石，准备来个致命一击，彻底打爆熊猫居民财富和DF负债表。可惜咱们应对还是犹犹豫豫，被暴揍的满地找牙。稳不住地产，其他一切都是空谈。拉升房价是肉烂在锅里，增加的是全体居民的财富，为何视之...",
-      "url": "https://xueqiu.com/6224028740/423086515",
-      "publishedAt": "2027-01-01T01:45:38Z",
-      "image": ""
-    },
-    {
       "sourceId": "wsjw",
       "source": "华尔街见闻",
       "language": "zh",
@@ -470,6 +426,17 @@
       "image": "https://wpimg-wscn.awtmt.com/5797940b-031b-41bf-ba36-fc32b52182d0.png"
     },
     {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "流水年华，不知觉47了，即将半百。虽依然不觉自己老，但也感受到了身体机能开始衰退。2026年经历颇多，有很多值得反思回顾。投资首尝败绩。连续7年正收益，第八年亏…",
+      "summary": "流水年华，不知觉47了，即将半百。虽依然不觉自己老，但也感受到了身体机能开始衰退。2026年经历颇多，有很多值得反思回顾。投资首尝败绩。连续7年正收益，第八年亏损近20%，大约480万。赔钱心里确实不舒服，这还是自己在已有很大收益的基础上，也仅仅赔了不到去年利润的一半。可想而知...",
+      "url": "https://xueqiu.com/9949637675/423085482",
+      "publishedAt": "2027-01-01T01:24:58Z",
+      "image": "https://xqimg.imedao.com/1a2ced910e4159d13fefd134.jpeg!thumb.jpg"
+    },
+    {
       "sourceId": "wsjw",
       "source": "华尔街见闻",
       "language": "zh",
@@ -478,6 +445,17 @@
       "summary": "每年年初，博道基金董事长莫泰山都会发文总结过去，展望未来。这篇文章也成为了业内的一个阅读习惯。2027年元旦，莫泰山的新年展望再次如期而至。这次他对宏观经济、产业动向、投资前瞻和AI对人类社会的影响，都做了独到的分析总结，值得关注。全文如下： 2026年，A股市场跌宕起伏，上半年科技板块一枝独秀，气势如虹，下半年却迅速降温。受此影响，沪深300指数全年下跌了13.9%，市场参与者再次对“市场先生”的变化无常，多了一份切身体验。 宏观经济：稳中求进，负重前行 对于2027年，刚刚结束的中央经济工作会议提出，“坚持稳中求进工作总基调”，“把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策，主动适应引领新一轮科技革命和产…",
       "url": "https://wallstreetcn.com/articles/3789364",
       "publishedAt": "2027-01-01T01:15:13Z",
+      "image": ""
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "$实盘记录(ZH2219904)$ 2026年收益率2.7%，与组合显示的差异主要来源于新三板。板块对收益率的贡献情况，A股打平，港股-2%，新三板+4%。由于…",
+      "summary": "$实盘记录(ZH2219904)$ 2026年收益率2.7%，与组合显示的差异主要来源于新三板。板块对收益率的贡献情况，A股打平，港股-2%，新三板+4%。由于新三板平均仓位只占到15%左右，因此盈利效率非常可观，但这块收益主要集中于上半年流动性较好的时段，可复制性还不确定。由于26年是全面转型烟蒂的头...",
+      "url": "https://xueqiu.com/4026867340/423082577",
+      "publishedAt": "2027-01-01T00:18:37Z",
       "image": ""
     },
     {
@@ -716,11 +694,11 @@
       "source": "雪球热门",
       "language": "zh",
       "category": "business",
-      "title": "$Anthropic(ANT)$ 大模型说到底还是重资产。要训练和运行大模型，就得砸大量算力，要么自建数据中心，要么花钱租。海外算力量大管饱，说明已经砸了很多钱…",
-      "summary": "$Anthropic(ANT)$ 大模型说到底还是重资产。要训练和运行大模型，就得砸大量算力，要么自建数据中心，要么花钱租。海外算力量大管饱，说明已经砸了很多钱进去。而且大模型这行，收费就很难真正垄断。就算解决了什么数学难题，也不一定能变成实实在在的收入。海外还要跟 谷歌 、OpenAI 竞争，...",
-      "url": "https://xueqiu.com/3556410627/423069320",
-      "publishedAt": "2026-12-31T15:41:57Z",
-      "image": ""
+      "title": "从搞懂生意到慢慢变富，我2026年的投资顿悟",
+      "summary": "2026年马上就要结束了，我想记录一下，过去这一年在投资中的两次顿悟，这也是我过去一年在投资里最大的收获。第一，搞懂生意 大道说：“买股票就是买公司，买公司就是买其未来现金流。”这个道理我很早就知道了。可过去在研究公司的时候，自己还是很容易被眼前的一些事情干扰，甚至...",
+      "url": "https://xueqiu.com/2330707954/423068910",
+      "publishedAt": "2026-12-31T15:36:22Z",
+      "image": "https://xqimg.imedao.com/1a2ccbcff031fe873fe1f366.png"
     },
     {
       "sourceId": "nytimes",
@@ -767,6 +745,17 @@
       "image": ""
     },
     {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "大家都发漂亮的新年总结，我发个赵姨爆仓经历吧",
+      "summary": "2000万，很多人一辈子也挣不到，还是2000万，可能都买不起北上广一套好一点的房子，对刚刚33岁的我来说，亏损2000万的确是个巨大的打击。沉寂了很久，因为被打击的太重太过颓废，每天躲起来不敢面对，然后在刷抖音的时候看到了这张图，恍惚间，我以为谁把我的故事发到网上去了，一样是做了十...",
+      "url": "https://xueqiu.com/8091517982/423034376",
+      "publishedAt": "2026-12-31T09:53:04Z",
+      "image": "https://xqimg.imedao.com/1a2cb7ecd7e14b643fbf7a33.jpg"
+    },
+    {
       "sourceId": "xiaozhong",
       "source": "小众软件",
       "language": "zh",
@@ -800,6 +789,17 @@
       "image": "https://www.appinn.com/wp-content/uploads/2026/12/ChatGPT-E59BBEE5838F-2026E5B9B412E69C8831E697A5-16_29_26.jpg"
     },
     {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "今天兴业大跌2%，今年收益率离两位数只有一步之遥，但也可以满意了，重仓了一个最差的银行，无论是业绩还是股价，居然还能赚钱，不得不说运气真好，运气果然是我的核心竞…",
+      "summary": "今天兴业大跌2%，今年收益率离两位数只有一步之遥，但也可以满意了，重仓了一个最差的银行，无论是业绩还是股价，居然还能赚钱，不得不说运气真好，运气果然是我的核心竞争力。现在兴业的pb居然低于浦发，无论从哪个角度比较，浦发比兴业差远了，ROE、股息率、核心资本充足率都比兴业差一大截，现...",
+      "url": "https://xueqiu.com/5176441859/423020632",
+      "publishedAt": "2026-12-31T08:10:39Z",
+      "image": ""
+    },
+    {
       "sourceId": "xiaozhong",
       "source": "小众软件",
       "language": "zh",
@@ -820,6 +820,17 @@
       "url": "https://sspai.com/post/121840",
       "publishedAt": "2026-12-31T07:58:46Z",
       "image": ""
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "#2026滚雪球之旅#收官了，收官了，今年亏损3.77%。今年一大失败，一大成功。一大失败，减仓了云南白药加到了同仁堂。一大成功，抵住了科技股两年的诱惑，没机会…",
+      "summary": "#2026滚雪球之旅#收官了，收官了，今年亏损3.77%。今年一大失败，一大成功。一大失败，减仓了 云南白药 加到了 同仁堂 。一大成功，抵住了科技股两年的诱惑，没机会在科技股高岗上站岗，坚守能力圈成功。云南白药 片仔癀 同仁堂2030年12月之前翻倍之旅进行中。大号满仓中药～云南白药（50%仓...",
+      "url": "https://xueqiu.com/6730397932/423013107",
+      "publishedAt": "2026-12-31T07:26:20Z",
+      "image": "https://assets.imedao.com/ugc/images/face/emoji_05_struggle.png?v=1"
     },
     {
       "sourceId": "xiaozhong",
@@ -1068,22 +1079,33 @@
       "source": "纽约时报",
       "language": "zh",
       "category": "world",
-      "title": "特朗普涉台言论暗示重大政策转变？",
-      "summary": "特朗普最近几周内两次表示台湾是中国的一部分，这似乎释放出信号，表明他至少正在考虑推翻美国数十年来的对台与对华政策。特朗普的言论也与习近平推动的议程一致。",
-      "url": "https://cn.nytimes.com/usa/20261229/trump-taiwan-china/",
-      "publishedAt": "2026-12-29T12:41:20Z",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-trump-taiwan-tlqj/28dc-trump-taiwan-tlqj-master1050.jpg"
+      "title": "深圳华强北里的中国梦和美国难题",
+      "summary": "华强北被公认为全球最大的电子市场，见证了许多中国劳动者的抱负与坚韧，他们白手起家创造财富。而这里也为俄罗斯提供武器零部件，被批评者视为技术贸易失控的象征。",
+      "url": "https://cn.nytimes.com/china/20261229/china-russia-shenzhen-chips/",
+      "publishedAt": "2026-12-29T12:00:00Z",
+      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-china-dispatch-glzh/10int-china-dispatch-glzh-thumbLarge.jpg"
     },
     {
       "sourceId": "nytimes",
       "source": "纽约时报",
       "language": "zh",
       "category": "world",
-      "title": "深圳华强北里的中国梦和美国难题",
-      "summary": "华强北被公认为全球最大的电子市场，见证了许多中国劳动者的抱负与坚韧，他们白手起家创造财富。而这里也为俄罗斯提供武器零部件，被批评者视为技术贸易失控的象征。",
-      "url": "https://cn.nytimes.com/china/20261229/china-russia-shenzhen-chips/",
+      "title": "特朗普涉台言论暗示重大政策转变？",
+      "summary": "特朗普最近几周内两次表示台湾是中国的一部分，这似乎释放出信号，表明他至少正在考虑推翻美国数十年来的对台与对华政策。特朗普的言论也与习近平推动的议程一致。",
+      "url": "https://cn.nytimes.com/usa/20261229/trump-taiwan-china/",
       "publishedAt": "2026-12-29T12:00:00Z",
-      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-china-dispatch-glzh/10int-china-dispatch-glzh-thumbLarge.jpg"
+      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-trump-taiwan-tlqj/28dc-trump-taiwan-tlqj-thumbLarge.jpg"
+    },
+    {
+      "sourceId": "nytimes",
+      "source": "纽约时报",
+      "language": "zh",
+      "category": "world",
+      "title": "美国是如何试图推翻古巴政府的",
+      "summary": "美军周一对哈瓦那发动军事打击，标志着特朗普政府推翻古巴政府的企图大幅升级。美国自今年1月以来一直对古巴实施燃料封锁，加剧了该国的人道主义危机。",
+      "url": "https://cn.nytimes.com/world/20261229/us-cuba-blockade/",
+      "publishedAt": "2026-12-29T12:00:00Z",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-Cuba-WTK-bptw/11int-Cuba-WTK-bptw-thumbLarge.jpg"
     },
     {
       "sourceId": "nytimes",
@@ -1117,17 +1139,6 @@
       "url": "https://cn.nytimes.com/world/20261229/taiwan-trump-china-chips/",
       "publishedAt": "2026-12-29T12:00:00Z",
       "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-taiwan-trump-cmhv/28int-taiwan-trump-cmhv-thumbLarge.jpg"
-    },
-    {
-      "sourceId": "nytimes",
-      "source": "纽约时报",
-      "language": "zh",
-      "category": "world",
-      "title": "美国是如何试图推翻古巴政府的",
-      "summary": "美军周一对哈瓦那发动军事打击，标志着特朗普政府推翻古巴政府的企图大幅升级。美国自今年1月以来一直对古巴实施燃料封锁，加剧了该国的人道主义危机。",
-      "url": "https://cn.nytimes.com/world/20261229/us-cuba-blockade/",
-      "publishedAt": "2026-12-29T11:07:53Z",
-      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-Cuba-WTK-bptw/11int-Cuba-WTK-bptw-master1050.jpg"
     },
     {
       "sourceId": "ssp",
@@ -1497,6 +1508,28 @@
       "source": "36氪",
       "language": "zh",
       "category": "technology",
+      "title": "我国完成万米级浮空风电试验验证",
+      "summary": "今天（1月1日），万米级浮空风电验证试验在西藏顺利完成，将我国可利用高空风能的高度边界拓展至海拔万米量级，阶段性验证了高空风力发电的工程可行性。浮空风电系统，是通过充氦浮空平台将发电模块送至高空，利用涵道风轮发电机组捕获稳定强风进行发电，并通过电缆将电能传输至地面。此次云川10000项目试验，最大驻空海拔10017米，刷新系留浮空器稳定驻空高度纪录。试验全面检验了平台运行稳定性与系统可靠性，还同步采集了4000米至10000米高度层的风场参数与气象数据，为后续技术迭代积累了一手实测资料。（央视新闻）",
+      "url": "https://36kr.com/newsflashes/4137175671842563?f=rss",
+      "publishedAt": "2027-01-01 15:00:41  +0800",
+      "image": ""
+    },
+    {
+      "sourceId": "kr",
+      "source": "36氪",
+      "language": "zh",
+      "category": "technology",
+      "title": "美国再次批准太空数据中心项目",
+      "summary": "美国联邦通信委员会2026年12月31日宣布，批准美国初创企业星云公司在低地球轨道建设由8.8万颗卫星组成的太空数据中心。此前，该委员会已批准美国太空探索技术公司建设太空数据中心。据美国媒体报道，美国联邦通信委员会要求星云公司在2033年12月30日前发射该项目的首颗卫星，并在2040年12月30日前完成全部卫星部署。（新华社）",
+      "url": "https://36kr.com/newsflashes/4137175300122120?f=rss",
+      "publishedAt": "2027-01-01 14:32:20  +0800",
+      "image": ""
+    },
+    {
+      "sourceId": "kr",
+      "source": "36氪",
+      "language": "zh",
+      "category": "technology",
       "title": "金饰克价结束连跌，周生生单日上涨18元",
       "summary": "国内品牌金饰克价今日集体上调，此前已连跌4天。周生生金饰克价报1076元，单日上涨18元；老凤祥足金饰品克价报1075元，单日上涨15元；周大福金饰克价报1075元，单日上涨13元。（财联社）",
       "url": "https://36kr.com/newsflashes/4137121024058889?f=rss",
@@ -1597,7 +1630,7 @@
       "language": "zh",
       "category": "technology",
       "title": "上海2026全年二手房成交突破29万套，创下近5年来新高",
-      "summary": "2026年上海楼市保持平稳。安居客上海统计显示，全年内累计网签292418套（含商业），比2025年多卖38303套，同比增长约15%，创下近5年来新高。其中，12月单月二手房成交24183套（含商业），已连续10个月突破2.3万套、连续3个月突破2.4万套。房价方面，国家统计局数据显示，自2026年2月以来，上海二手房价连续10个月环比上涨，并在同年9月首次实现同比回升、到11月同比涨幅扩大至3.3%。（第一财经）",
+      "summary": "2026年上海楼市保持平稳。安居客上海统计显示，全年内累计网签292418套（含商业），比2025年多卖38303套，同比增长约15%，创下近5年来新高。其中，12月单月二手房成交24183套（含商业），已连续10个月突破2.3万套、连续3个月突破2.4万套。房价方面，国家统计局数据显示，自2026年2月以来，上海二手房价连续10个月环比上涨，并在同年9月首次实现同比回升、到11月同比涨幅扩大至3.3%。（第���财经）",
       "url": "https://36kr.com/newsflashes/4136957169657345?f=rss",
       "publishedAt": "2027-01-01 10:50:27  +0800",
       "image": ""
@@ -1622,28 +1655,6 @@
       "summary": "据国家电影局今天发布数据，2026年全年电影票房为341.1亿元，城市院线观影人次为8.69亿。国产影片票房为254.16亿元，占比为74.51%。平均票价39.25元，为2021年以来最低票价。（央视新闻）",
       "url": "https://36kr.com/newsflashes/4136926020708098?f=rss",
       "publishedAt": "2027-01-01 10:18:46  +0800",
-      "image": ""
-    },
-    {
-      "sourceId": "kr",
-      "source": "36氪",
-      "language": "zh",
-      "category": "technology",
-      "title": "小鹏集团：2026年全年累计交付新车454897台",
-      "summary": "36氪获悉，据小鹏集团消息，2026年12月，小鹏集团共交付新车60252台，同比增长61%。连续2个月交付超6万台，连续3个月刷新单月交付纪录，连续5个月环比增长。2026年第四季度，小鹏集团交付新车170530台。全年累计交付454897台。单月、季度、全年交付量均创历史新高。",
-      "url": "https://36kr.com/newsflashes/4136909461432073?f=rss",
-      "publishedAt": "2027-01-01 10:01:55  +0800",
-      "image": ""
-    },
-    {
-      "sourceId": "kr",
-      "source": "36氪",
-      "language": "zh",
-      "category": "technology",
-      "title": "华为乾崑智驾云端智算规模占全国2%",
-      "summary": "华为乾崑智驾2026年研发投入接近200亿元，其中云端训练算力投入80亿元，云端智算规模达60 EFLOPS，约占全国智算总规模的2%。（界面）",
-      "url": "https://36kr.com/newsflashes/4136901824669440?f=rss",
-      "publishedAt": "2027-01-01 09:54:09  +0800",
       "image": ""
     }
   ]
