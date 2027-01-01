@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T03:41:48Z",
+  "updatedAt": "2027-01-01T04:17:23Z",
   "sources": [
     {
       "id": "kr",
@@ -8,7 +8,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T03:41:48Z"
+      "lastSuccess": "2027-01-01T04:17:23Z"
     },
     {
       "id": "xiaozhong",
@@ -16,7 +16,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T03:41:48Z"
+      "lastSuccess": "2027-01-01T04:17:23Z"
     },
     {
       "id": "ryf",
@@ -24,7 +24,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T03:41:48Z"
+      "lastSuccess": "2027-01-01T04:17:23Z"
     },
     {
       "id": "ssp",
@@ -32,7 +32,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T03:41:48Z"
+      "lastSuccess": "2027-01-01T04:17:23Z"
     },
     {
       "id": "one",
@@ -40,7 +40,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T03:41:48Z"
+      "lastSuccess": "2027-01-01T04:17:23Z"
     },
     {
       "id": "nytimes",
@@ -48,7 +48,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T03:41:48Z"
+      "lastSuccess": "2027-01-01T04:17:23Z"
     },
     {
       "id": "zhihu",
@@ -56,7 +56,7 @@
       "category": "world",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T03:41:48Z"
+      "lastSuccess": "2027-01-01T04:17:23Z"
     },
     {
       "id": "xueqiu",
@@ -64,7 +64,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T03:41:48Z"
+      "lastSuccess": "2027-01-01T04:17:23Z"
     },
     {
       "id": "bloomberg",
@@ -72,7 +72,7 @@
       "category": "business",
       "language": "en",
       "status": "ok",
-      "lastSuccess": "2027-01-01T03:41:48Z"
+      "lastSuccess": "2027-01-01T04:17:23Z"
     },
     {
       "id": "ft",
@@ -80,7 +80,7 @@
       "category": "business",
       "language": "en",
       "status": "ok",
-      "lastSuccess": "2027-01-01T03:41:48Z"
+      "lastSuccess": "2027-01-01T04:17:23Z"
     }
   ],
   "articles": [
@@ -138,6 +138,17 @@
       "url": "https://www.bloomberg.com/news/articles/2027-01-01/trump-says-nothing-imminent-iran-worries-new-strikes-middle-east",
       "publishedAt": "2027-01-01T02:21:49Z",
       "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iW1svznYml0k/v0/360x-1.webp"
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "今日事今日毕。2026年发生的，2026年解决。据广州中级人民法院公告，法院于2026年8月21日裁定受理恒大地产集团有限公司破产清算一案，并指定清算组担任管理…",
+      "summary": "今日事今日毕。2026年发生的，2026年解决。据广州中级人民法院公告，法院于2026年8月21日裁定受理恒大地产集团有限公司破产清算一案，并指定清算组担任管理人。经专项审计及实际清查，恒大地产不能清偿到期债务，且资产不足以清偿全部债务，无人提出重整或和解申请。依照《中华人民共和国企业破产...",
+      "url": "https://xueqiu.com/1025819408/423087654",
+      "publishedAt": "2027-01-01T02:06:09Z",
+      "image": "https://xqimg.imedao.com/1a2ceff262316a653fc70f44.jpg!thumb.jpg"
     },
     {
       "sourceId": "ft",
@@ -199,10 +210,10 @@
       "source": "雪球热门",
       "language": "zh",
       "category": "business",
-      "title": "2007、2017、2027，拉长到十年尺度，看看市场有没有一些可循的韵律。2007是大牛市，2017是权重小牛市；紧随其后，2008是大熊市，2018同样是深…",
-      "summary": "2007、2017、2027，拉长到十年尺度，看看市场有没有一些可循的韵律。2007是大牛市，2017是权重小牛市；紧随其后，2008是大熊市，2018同样是深度熊市。照这个节奏推演，2027年应该差不了。2027走出大行情的难度不小，但在前期大幅回撤的基础上，一轮小幅反弹、结构性小牛市是可以期待的。...",
-      "url": "https://xueqiu.com/2150600161/423087084",
-      "publishedAt": "2027-01-01T01:56:04Z",
+      "title": "这几年投资港股的总结和教训",
+      "summary": "昨天大家都在写2026年的投资总结，我已经很多年没有写年度投资总结了，但却忍不住想写一写我这几年投资港股的教训，也算是对这几年的一个总结，也是因为以后不打算再怎么涉及到港股投资了。更是因为，我在港股投资上用大量资金换取的巨大经验教训想和大家一起分享。对现在的我来说，是一...",
+      "url": "https://xueqiu.com/6981947864/423086917",
+      "publishedAt": "2027-01-01T01:52:55Z",
       "image": ""
     },
     {
@@ -228,17 +239,6 @@
       "image": ""
     },
     {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "重磅利好来袭！",
-      "summary": "【将此文转载的投资者，在2027年必会赚大钱】 昨天，监管部门出台重磅利好制度。 A股诞生以来的30多年，由于退市不通畅，导致，有2000家左右的公司在上市之后，经营业绩一直在微利和亏损之间徘徊，形成了A股垃圾股的堰塞湖，他们暴涨暴跌，对A股内在的稳定性形成了巨大威胁。目前...",
-      "url": "https://xueqiu.com/4647860715/423086093",
-      "publishedAt": "2027-01-01T01:37:32Z",
-      "image": "https://xqimg.imedao.com/1a2ceda5b17154143fd176f4.jpeg"
-    },
-    {
       "sourceId": "bloomberg",
       "source": "彭博社",
       "language": "en",
@@ -259,6 +259,17 @@
       "url": "https://www.bloomberg.com/news/articles/2027-01-01/ricardo-martinelli-ex-president-of-panama-convicted-odebrecht-graft-case",
       "publishedAt": "2027-01-01T01:23:40Z",
       "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i1ltAuS.CMzM/v1/360x-1.webp"
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "年度小结及未来展望",
+      "summary": "时间如白驹过隙，一年又匆匆而去。2026年又是犯错大年，好在及时纠错止损出局。55万亏损换来的教训，希望在我未来的投资生涯里不再发生。2026年股票收益45万，期权盈利13万，合计收益58万。能取得这个收益， 盐湖股份 功不可没。而 万科 则是最大的拖累，单账户亏损35万。不过，一笔亏损换来...",
+      "url": "https://xueqiu.com/3357261217/423084749",
+      "publishedAt": "2027-01-01T01:08:57Z",
+      "image": "https://xqimg.imedao.com/1a2ce97cf2b15d553fda3d67.jpeg"
     },
     {
       "sourceId": "xueqiu",
@@ -349,6 +360,17 @@
       "image": "https://assets.imedao.com/ugc/images/face/emoji_41.png?v=1"
     },
     {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "2026年年终总结：老登笑到了最后",
+      "summary": "又到了一年一度的年终总结的时间，2026年一年又过去了。从2018年开始“正式投资”之路 （以前的时间我称之为炒股，资 金规模也较小） ，到今年正好9年时间。我的目标是把这份记录一直持续下去，看看10年会怎么样？20年，30年会取得什么样的成绩？下面是过去几年的年终总结文章连接（还...",
+      "url": "https://xueqiu.com/8534614057/423082049",
+      "publishedAt": "2027-01-01T00:05:15Z",
+      "image": "https://xqimg.imedao.com/1a2cc9c605814f1d3fba51a3.png"
+    },
+    {
       "sourceId": "bloomberg",
       "source": "彭博社",
       "language": "en",
@@ -437,17 +459,6 @@
       "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iyTV6EieZQ1w/v1/360x-1.webp"
     },
     {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "老登小白对于剑桥科技&AI的一些问题！",
-      "summary": "看了一个多星期谈谈自己的一些看法，也积累了一些问题，特发个帖子，就当抛砖引玉，请教于各位长期跟踪和深研之士！技术研究和技术路径这些我就不谈了，因为我也不太懂，所以主要还是谈一些跟市场层面的东西为主！1，光模块的产能扩张并不难， 剑桥科技 2026年底年产能已经达到1200万只，2027...",
-      "url": "https://xueqiu.com/7719925111/423080457",
-      "publishedAt": "2026-12-31T23:12:16Z",
-      "image": ""
-    },
-    {
       "sourceId": "ft",
       "source": "华尔街日报",
       "language": "en",
@@ -474,10 +485,10 @@
       "source": "雪球热门",
       "language": "zh",
       "category": "business",
-      "title": "$比亚迪(SZ002594)$ 比亚迪的李柯，在美国，在欧洲，上他们的电视节目，接受他们的采访，回应那些欧美对中国一直以来的偏见。除了比亚迪，现在有哪个中国企业…",
-      "summary": "$比亚迪(SZ002594)$ 比亚迪 的李柯，在美国，在欧洲，上他们的电视节目，接受他们的采访，回应那些欧美对中国一直以来的偏见。除了比亚迪，现在有哪个中国企业可以直面这些偏见？可以用硬核的产品，数据和逻辑回应他们。有哪个？华为可以吗？被制裁以前的华为可以吗？Deepseek可以吗？扪...",
-      "url": "https://xueqiu.com/1899183984/423079736",
-      "publishedAt": "2026-12-31T22:28:35Z",
+      "title": "新的一年开始了。回望2026年，群友赚60%以上的有很多人。我赚的不多，收益率不及2024年，但金额是历史上按年最高的，也就不说了。大家都发财。犯的错误有很多。…",
+      "summary": "新的一年开始了。回望2026年，群友赚60%以上的有很多人。我赚的不多，收益率不及2024年，但金额是历史上按年最高的，也就不说了。大家都发财。犯的错误有很多。没想到 江苏银行 从年初一直涨到年末，走势那么强。其他也没啥遗憾的。 佐力药业 被人骂了，就不说了。好心被人骂，挺让人痛心。但我想...",
+      "url": "https://xueqiu.com/1972422777/423079586",
+      "publishedAt": "2026-12-31T22:20:07Z",
       "image": ""
     },
     {
@@ -793,22 +804,11 @@
       "source": "雪球热门",
       "language": "zh",
       "category": "business",
-      "title": "2026年投资总结——厚雪藏锋，静待春生",
-      "summary": "#2026投资总结# #2026年投资总结# @今日话题今年的投资，像一场突如其来的大雪。冬天的雪不是白下的，它会盖住喧嚣，让我看清自己走过的路。一、最大的亏损，是$融创中国(01918)$ ，从年初的¥1.31跌到现在的¥0.246，跌去了81%。大概在学校里就学习了分仓在18只股，每只股票5...",
-      "url": "https://xueqiu.com/2698353011/423066066",
-      "publishedAt": "2026-12-31T15:01:31Z",
-      "image": "https://xqimg.imedao.com/1a2cc83700514edd3fdb7842.jpg!thumb.jpg"
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "2026年就这样结束了，总体收益率还是非常不错，但过程中犯了些错误，人总是在挣特别多钱的时候容易迷失自我，放松警惕，7月初侥幸逃跑躲过第一波股灾，第二波股灾却没…",
-      "summary": "2026年就这样结束了，总体收益率还是非常不错，但过程中犯了些错误，人总是在挣特别多钱的时候容易迷失自我，放松警惕，7月初侥幸逃跑躲过第一波股灾，第二波股灾却没逃过，做了许多反思，长远来看，不能一直通过靠准确判断短期趋势来躲过股灾，人总有判断错的时候，判断准确与否很大程度上是靠运...",
-      "url": "https://xueqiu.com/7690311708/423060950",
-      "publishedAt": "2026-12-31T14:15:07Z",
-      "image": ""
+      "title": "2026年投资总结（亏损41%）",
+      "summary": "2026年，是投资巨亏的一年！全年最终以亏损41%结束，经过一年的努力，本金也成功从双百万降到了一百万，在雪球满屏大赚的年度总结中显得异常扎眼，靠运气挣得钱，最终也凭实力亏回去了！总结全年的历程，爬过高，最后摔在了最低谷。年初目标是盈利30%，在四月份最高盈利55%，目标曾经达...",
+      "url": "https://xueqiu.com/3782534243/423068464",
+      "publishedAt": "2026-12-31T15:29:47Z",
+      "image": "https://xqimg.imedao.com/1a2cc89074514e9e3fe9142a.jpeg"
     },
     {
       "sourceId": "nytimes",
@@ -842,17 +842,6 @@
       "url": "https://cn.nytimes.com/business/20261231/nvidia-jensen-huang-megaspeed-china-ai-chips/",
       "publishedAt": "2026-12-31T12:00:00Z",
       "image": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-thumbLarge.jpg"
-    },
-    {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "安全边际实战",
-      "summary": "安全边际，价投理解的主要是价格跟价值的落差，这个部分是价投的基础；接下来投资人还要理解套利；当套利成为合理投资体系模式，最近慢慢进步的地方是还要理解对冲；当对冲理解平衡，在取得长期合理的回报条件下，同时持续提高风险冗余。当安全边际进化到位，对市场不断的变化做出独立思考后...",
-      "url": "https://xueqiu.com/2884740514/423039735",
-      "publishedAt": "2026-12-31T10:45:27Z",
-      "image": ""
     },
     {
       "sourceId": "ssp",
@@ -910,17 +899,6 @@
       "image": "https://www.appinn.com/wp-content/uploads/2026/12/ChatGPT-E59BBEE5838F-2026E5B9B412E69C8831E697A5-16_29_26.jpg"
     },
     {
-      "sourceId": "xueqiu",
-      "source": "雪球热门",
-      "language": "zh",
-      "category": "business",
-      "title": "$中国平安(SH601318)$ 《2026年投资总结》1，资产：2026年初净资产825万，年末净资产720万，亏损105万，亏损12.73%。2，仓位：中国…",
-      "summary": "$中国平安(SH601318)$ 《2026年投资总结》1，资产：2026年初净资产825万，年末净资产720万，亏损105万，亏损12.73%。2，仓位： 中国平安 97%， 平安银行 2.8%， 伊利股份 0.2%，现金0%。3，奇怪：我在现实生活中认识的投资高手王自、执总、狼道、爽姐……全部都拉黑了我，我身边一...",
-      "url": "https://xueqiu.com/6229574056/423022733",
-      "publishedAt": "2026-12-31T08:25:41Z",
-      "image": "https://xqimg.imedao.com/1a2cb299ca014baf3fe93105.jpeg!thumb.jpg"
-    },
-    {
       "sourceId": "xiaozhong",
       "source": "小众软件",
       "language": "zh",
@@ -940,6 +918,17 @@
       "summary": "一起来看看你在这些数字载体上留下的痕迹吧。查看全文",
       "url": "https://sspai.com/post/121840",
       "publishedAt": "2026-12-31T07:58:46Z",
+      "image": ""
+    },
+    {
+      "sourceId": "xueqiu",
+      "source": "雪球热门",
+      "language": "zh",
+      "category": "business",
+      "title": "$MINIMAX-W(00100)$ 必要的时候，可以打持久战。必要的时候，也可以孤军奋战。股价回到了180，极端情况它甚至也可能再回到86，但那又怎样呢？因为…",
+      "summary": "$MINIMAX-W(00100)$ 必要的时候，可以打持久战。必要的时候，也可以孤军奋战。股价回到了180，极端情况它甚至也可能再回到86，但那又怎样呢？因为我们所有人都知道，公司本身已经不再是86之前的那个公司。能力、排位、知名度、收入各方面都已经焕然一新了，股价再怎么冲击，底气是不一样的。<...",
+      "url": "https://xueqiu.com/1831727221/422993579",
+      "publishedAt": "2026-12-31T05:57:03Z",
       "image": ""
     },
     {
@@ -1233,33 +1222,33 @@
       "source": "纽约时报",
       "language": "zh",
       "category": "world",
-      "title": "关于美国军事打击古巴，你需要了解的",
+      "title": "关于美国对古巴的军事打击，你需要了解些什么",
       "summary": "特朗普称打击旨在消除古巴“进攻性无人机和导弹项目”，但没有公开证据证明古巴打算利用遇袭的军事设施攻击美国。民主党人强烈反对袭击，大多数世界领导人也表示不赞同。",
       "url": "https://cn.nytimes.com/world/20261229/cuba-us-attack-strikes/",
-      "publishedAt": "2026-12-29T12:00:00Z",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28cuba-live-wtk-0001/28cuba-live-wtk-0001-thumbLarge.jpg"
+      "publishedAt": "2026-12-29T11:08:54Z",
+      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28cuba-live-wtk-0001/28cuba-live-header-port-cbwh-master1050.jpg"
     },
     {
       "sourceId": "nytimes",
       "source": "纽约时报",
       "language": "zh",
       "category": "world",
-      "title": "新加坡对Megaspeed提起刑事诉讼",
-      "summary": "检方指控Megaspeed与另一家公司合谋“非法转移”装有英伟达芯片的服务器，涉案金额超1.6亿美元。此举标志着新加坡在打击美国技术转移方面的行动显著升级。",
-      "url": "https://cn.nytimes.com/business/20261229/singapore-megaspeed-charges/",
-      "publishedAt": "2026-12-29T12:00:00Z",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28biz-megaspeed-charges-gflq/28biz-megaspeed-charges-gflq-thumbLarge.jpg"
-    },
-    {
-      "sourceId": "nytimes",
-      "source": "纽约时报",
-      "language": "zh",
-      "category": "world",
-      "title": "台湾称特朗普涉台言论“错误”",
+      "title": "特朗普将台湾表述为中国一部分，台湾称其言论“错误”",
       "summary": "特朗普在谈及芯片法案时将台湾表述为中国的一部分，台湾外交部予以驳斥，称台湾和北京“互不隶属”，并表示特朗普的言论无助于台北与华盛顿之间的合作。",
       "url": "https://cn.nytimes.com/world/20261229/taiwan-trump-china-chips/",
-      "publishedAt": "2026-12-29T12:00:00Z",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-taiwan-trump-cmhv/28int-taiwan-trump-cmhv-thumbLarge.jpg"
+      "publishedAt": "2026-12-29T09:14:06Z",
+      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-taiwan-trump-cmhv/28int-taiwan-trump-cmhv-master1050.jpg"
+    },
+    {
+      "sourceId": "nytimes",
+      "source": "纽约时报",
+      "language": "zh",
+      "category": "world",
+      "title": "新加坡检方对Megaspeed提起刑事诉讼",
+      "summary": "检方指控Megaspeed与另一家公司合谋“非法转移”装有英伟达芯片的服务器，涉案金额超1.6亿美元。此举标志着新加坡在打击美国技术转移方面的行动显著升级。",
+      "url": "https://cn.nytimes.com/business/20261229/singapore-megaspeed-charges/",
+      "publishedAt": "2026-12-29T09:07:53Z",
+      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28biz-megaspeed-charges-gflq/28biz-megaspeed-charges-gflq-master1050.jpg"
     },
     {
       "sourceId": "ssp",
@@ -1597,7 +1586,7 @@
       "language": "zh",
       "category": "technology",
       "title": "200元/盒的国产流感新药，比想象中降价更快",
-      "summary": "文丨刘凌果 胡香赟 编辑丨海若镜 国产流感新药，集体降价了。 这个流感季，不少流感患者和提前备药的用户都注意到，济川药业的玛硒洛沙韦片（“济可舒”）、众生药业的昂拉地韦片（“安睿威”）、青峰医药的玛舒拉沙韦片（“伊速达”）3款去年才上市的国产流感特效药，迎来价格“大跳水”。原本300元以上的初始定价，如今在电商上最低130元就能到手。 而它们对标的罗氏进口“流感神药”玛巴洛沙韦（下称“速福达”），即便进医保后��往年也要卖到200多元一片，还曾频频断货，今年在部分电商渠道的售价也已降至160多元。 这批新型流感特效药，多数以全病程只吃一次，且起效速度快为最大卖点，不需要连续服用一周、缓慢康复。对于饱受高烧折磨的患者而言，这颇具吸引力…",
+      "summary": "文丨刘凌果 胡香赟 编辑丨海若镜 国产流感新药，集体降价了。 这个流感季，不少流感患者和提前备药的用户都注意到，济川药业的玛硒洛沙韦片（“济可舒”）、众生药业的昂拉地韦片（“安睿威”）、青峰医药的玛舒拉沙韦片（“伊速达”）3款去年才上市的国产流感特效药，迎来价格“大跳水”。原本300元以上的初始定价，如今在电商上最低130元就能到手。 而它们对标的罗氏进口“流感神药”玛巴洛沙韦（下称“速福达”），即便进医保后，往年也要卖到200多元一片，还曾频频断货，今年在部分电商渠道的售价也已降至160多元。 这批新型流感特效药，多数以全病程只吃一次，且起效速度快为最大卖点，不需要连续服用一周、缓慢康复。对于饱受高烧折磨的患者而言，这颇具吸引力。…",
       "url": "https://36kr.com/p/4134576327943681?f=rss",
       "publishedAt": "2026-12-31 11:43:32  +0800",
       "image": "https://img.36krcdn.com/hsossms/20261230/v2_9d461d3f82c84d57aeb1e6b02f899c4a@6419480_oswg193025oswg1179oswg719_img_jpg?x-oss-process=image/quality,q_100/format,jpg/interlace,1"
@@ -1629,6 +1618,28 @@
       "source": "36氪",
       "language": "zh",
       "category": "technology",
+      "title": "鸿蒙智行：全年交付47.6万台，累计交付达167万台",
+      "summary": "36氪获悉，据鸿蒙智行消息，鸿蒙智行2026年12月交付38930台，全系成交均价近42万元，创年内新高；全年交付47.6万台，累计交付达167万台。",
+      "url": "https://36kr.com/newsflashes/4137026756912902?f=rss",
+      "publishedAt": "2027-01-01 12:01:14  +0800",
+      "image": ""
+    },
+    {
+      "sourceId": "kr",
+      "source": "36氪",
+      "language": "zh",
+      "category": "technology",
+      "title": "Anthropic首席技术官就隐私事件致歉：承诺全面审查数据收集与供应商关系",
+      "summary": "Anthropic首席技术官Rahul Patil就公司近期披露的两起用户隐私事件公开发文道歉，承认在隐私保护和反欺诈系统方面存在失误，并承诺在未来数周内采取一系列整改措施。他坦言，公司未能达到应有标准：过去一周披露了两起隐私事件，而用户很可能在收到公司直接通报之前已从其他渠道获悉，且公司在沟通上“太慢了”。Patil重申，其个人使命是让Claude成为最可靠的AI，确保用户在使用产品时不仅能够构建未来，也能感到安全和支持。为此，他列出了接下来几天到几周内用户可以期待的举措：公司将公布一套原则，明确公司在用户隐私保护方面的运营准则。公司目前正在对所有供应商合作关系进行全面审查，并将在发现任何问题后对外公布。公司正在审查自身的数据收集…",
+      "url": "https://36kr.com/newsflashes/4136994610832905?f=rss",
+      "publishedAt": "2027-01-01 11:47:31  +0800",
+      "image": ""
+    },
+    {
+      "sourceId": "kr",
+      "source": "36氪",
+      "language": "zh",
+      "category": "technology",
       "title": "民用无人机唯一产品识别码国标今起实施",
       "summary": "《民用无人驾驶航空器唯一产品识别码》强制性国家标准今天起正式实施。该标准将民用无人机的唯一产品识别码设定为20位字符，并根据生产主体的不同，对于制造商生产的无人机和个人组装或拼装的无人机，分两种情况规定了编码结构。同时，标准明确规定，在我国境内生产、销售、使用的民用无人机，均须在民用无人机产品信息系统上进行登记备案。另外，标准在无人机存储和安全方面，无人机飞行过程中识别码的报送和广播也作出了规定。（央视新闻）",
       "url": "https://36kr.com/newsflashes/4136995762808576?f=rss",
@@ -1652,7 +1663,7 @@
       "language": "zh",
       "category": "technology",
       "title": "上海2026全年二手房成交突破29万套，创下近5年来新高",
-      "summary": "2026年上海楼市保持平稳。安居客上海统计显示，全年内累计网签292418套（含商业），比2025年多卖38303套，同比增长约15%，创下近5年来新高。其中，12月单月二手房成交24183套（含商业），已连续10个月突破2.3万套、连续3个月突破2.4万套。房价方面，国家统计局数据显示，自2026年2月以来，上海二手房价连续10个月环比上涨，并在同年9月首次实现同比回升、到11月同比涨幅扩大至3.3%。（第一财经）",
+      "summary": "2026年上海楼市保持平稳。安居客上海统计显示，全年内累计网签292418套（含商业），比2025年多卖38303套，同比增长约15%，创下近5年来新高。其中，12月单月二手房成交24183套（含商业），已连续10个月突破2.3万套、连续3个月突破2.4万套。房价方面，国家统计局数据显示，自2026年2月以来，上海二手房价连续10个月环比上涨，并在同年9月首次实现同比回升、到11月同比涨幅扩大至3.3%���（第一财经）",
       "url": "https://36kr.com/newsflashes/4136957169657345?f=rss",
       "publishedAt": "2027-01-01 10:50:27  +0800",
       "image": ""
@@ -1754,28 +1765,6 @@
       "summary": "截至2026年12月31日收盘，共有9家券商推荐70只2027年1月金股，分布于24个行业，电力设备、电子、汽车及食品饮料行业个股数量居前，均不低于5只；传媒、国防军工、有色金属等行业各有1只。从重点推荐情况来看，11只金股获得至少2家券商推荐。恒立液压、美的集团均获得3家券商推荐。另外，北方华创、中航沈飞、海康威视、格力电器等均获得2家机构推荐。（证券时报）",
       "url": "https://36kr.com/newsflashes/4136833312466435?f=rss",
       "publishedAt": "2027-01-01 09:10:24  +0800",
-      "image": ""
-    },
-    {
-      "sourceId": "kr",
-      "source": "36氪",
-      "language": "zh",
-      "category": "technology",
-      "title": "美股三大指数集体收跌，Anthropic跌超5%",
-      "summary": "36氪获悉，12月31日收盘，美股三大指数集体下跌，道指跌0.88%，纳指跌0.96%，标普500指数跌0.9%；今年标普500指数累涨6.14%，纳指累涨5.38%，道指累涨3.03%。大型科技股多数下跌，Anthropic跌超5%，英特尔、英伟达、微软跌超1%，苹果、亚马逊、Meta、谷歌小幅下跌；特斯拉、奈飞小幅上涨。热门中概股涨多跌少，微博涨超3%，哔哩哔哩、理想汽车、名创优品涨超2%，小鹏集团、蔚来涨超1%；爱奇艺、网易小幅下跌。",
-      "url": "https://36kr.com/newsflashes/4136827565614848?f=rss",
-      "publishedAt": "2027-01-01 09:00:00  +0800",
-      "image": ""
-    },
-    {
-      "sourceId": "kr",
-      "source": "36氪",
-      "language": "zh",
-      "category": "technology",
-      "title": "热门中概股美股盘前多数走强，名创优品涨超3%",
-      "summary": "36氪获悉，热门中概股美股盘前多数走强，截至发稿，名创优品涨超3%，哔哩哔哩涨超2%，阿里巴巴涨0.76%，京东涨0.38%，网易涨0.16%；老虎证券跌超1%，拼多多跌0.41%。",
-      "url": "https://36kr.com/newsflashes/4136135660185094?f=rss",
-      "publishedAt": "2026-12-31 20:54:46  +0800",
       "image": ""
     }
   ]
