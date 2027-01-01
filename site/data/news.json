@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T11:17:37Z",
+  "updatedAt": "2027-01-01T12:17:39Z",
   "sources": [
     {
       "id": "kr",
@@ -8,7 +8,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T11:17:37Z"
+      "lastSuccess": "2027-01-01T12:17:39Z"
     },
     {
       "id": "xiaozhong",
@@ -16,7 +16,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T11:17:37Z"
+      "lastSuccess": "2027-01-01T12:17:39Z"
     },
     {
       "id": "ryf",
@@ -24,7 +24,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T11:17:37Z"
+      "lastSuccess": "2027-01-01T12:17:39Z"
     },
     {
       "id": "ssp",
@@ -32,7 +32,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T11:17:37Z"
+      "lastSuccess": "2027-01-01T12:17:39Z"
     },
     {
       "id": "one",
@@ -80,16 +80,27 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T11:17:37Z"
+      "lastSuccess": "2027-01-01T12:17:39Z"
     }
   ],
   "articles": [
+    {
+      "sourceId": "xiaozhong",
+      "source": "小众软件",
+      "language": "zh",
+      "category": "technology",
+      "title": "复古 BASIC：在浏览器里重返 1991 年，写几行代码",
+      "summary": "还记得蓝底白字的 QBasic 吗？ 对于不少老用户来说，BASIC 是他们接触的第一门编程语言。那时候不需要安装一大堆开发工具，写上几行代码，按下 F5，就能让电脑做点什么。 如今，有开发者将这套",
+      "url": "https://www.appinn.com/qbasically/",
+      "publishedAt": "2027-01-01T11:26:34Z",
+      "image": "https://eucf.appinn.net/wp-content/uploads/2027/01/qbasically-1991.jpg"
+    },
     {
       "sourceId": "wsjw",
       "source": "华尔街见闻",
       "language": "zh",
       "category": "business",
-      "title": "美国加征关税，但高库存或抑制进口、令上半年伦铜承压",
+      "title": "美国加征关税，但高库存或抑制进口，上半年伦铜承压",
       "summary": "白宫宣布对精炼铜实施阶梯式关税，但高盛分析师认为美国前期累积了高库存缓冲垫，短期内未必能催生实质性的进口抢货潮，上半年伦铜价格因此面临承压格局。 华尔街见闻提及，美国将自2027年1月1日起对HS 7403阴极铜征收15%关税，并于2028年1月1日升至30%。 12月31日，据高盛分析师Adam Gillard发布的交易台快评及问答，名义税率差并不等同于贸易商可落袋的利润，融资仓储成本、交割摩擦与政策豁免不确定性都会侵蚀套利空间。 Adam Gillard强调，在2025年1月以来累计超额进口约150万至170万吨精炼铜的背景下，买方缺乏为短期缺口追逐高溢价的紧迫感。 对市场而言，最直接的影响是跨市套利窗口关闭与期限结构再定价：上…",
       "url": "https://wallstreetcn.com/articles/3789357",
       "publishedAt": "2027-01-01T10:48:05Z",
@@ -1009,17 +1020,6 @@
       "image": ""
     },
     {
-      "sourceId": "xiaozhong",
-      "source": "小众软件",
-      "language": "zh",
-      "category": "technology",
-      "title": "12 年以后，锤子手机喊你回去取照片",
-      "summary": "你还记得自己用锤子手机的时候，拍过哪些照片吗？ 是时候回去看看了。 多年以后，锤子手机发来了一条通知，提醒那些可能早已换了好几部手机的老用户：我们这里，可能还有你的照片。 2026 年 12 月 29",
-      "url": "https://www.appinn.com/smartisanos-cloud-albums/",
-      "publishedAt": "2026-12-30T06:57:16Z",
-      "image": "https://www.appinn.com/wp-content/uploads/2026/12/E5A49AE5B9B4E4BBA5E5908E-E58F96E59B9EE994A4E5AD90E6898BE69CBA.jpg"
-    },
-    {
       "sourceId": "ssp",
       "source": "少数派",
       "language": "zh",
@@ -1421,7 +1421,7 @@
       "language": "zh",
       "category": "technology",
       "title": "2027年，很可能是AI游戏元年？| 游戏风向标",
-      "summary": "文 | 果脯 2026年的最后一篇文章，我想先提一嘴今年见到的两款AI赛车游戏。 2月2日，OpenAI发布编程工具Codex的桌面应用，曾拿一款叫《Voxel Velocity》的卡丁车游戏作为样例。而12月19日，开发者社区LINUX DO上一位叫「花色毛衣」的网友，也晒了一段八人同屏飙车的演示。 他以前没设计过游戏，这回想趁过年，跟家里人挤在一块儿玩。这俩游���除了对手分别是电脑和玩家，其他设计几乎不存在太大差别。考虑到操作问题，花色毛衣让AI额外设计了一套功能：大家掏出手机，扫个码，手机就能变成手柄。他还把这套手柄和多台设备之间的通信功能单独做成了工具包，打算下一款游戏接着用。 手机手柄 至于新手该怎么上手做游戏，花色毛衣…",
+      "summary": "文 | 果脯 2026年的最后一篇文章，我想先提一嘴今年见到的两款AI赛车游戏。 2月2日，OpenAI发布编程工具Codex的桌面应用，曾拿一款叫《Voxel Velocity》的卡丁车游戏作为样例。而12月19日，开发者社区LINUX DO上一位叫「花色毛衣」的网友，也晒了一段八人同屏飙车的演示。 他以前没设计过游戏，这回想趁过年，跟家里人挤在一块儿玩。这俩游戏除了对手分别是电脑和玩家，其他设计几乎不存在太大差别。考虑到操作问题，花色毛衣让AI额外设计了一套功能：大家掏出手机，扫个码，手机就能变成手柄。他还把这套手柄和多台设备之间的通信功能单独做成了工具包，打算下一款游戏接着用。 手机手柄 至于新手该怎么上手做游戏，花色毛衣倒是…",
       "url": "https://36kr.com/p/4135869922961152?f=rss",
       "publishedAt": "2026-12-31 17:11:49  +0800",
       "image": "https://img.36krcdn.com/hsossms/20261231/v2_ca2a14ae33cb48f3985ef4ff13ef1ad6@6202862_oswg255919oswg600oswg279_img_000?x-oss-process=image/format,jpg/interlace,1"
