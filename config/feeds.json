@@ -6,11 +6,11 @@
     { "id": "xiaozhong", "name": "小众软件", "url": "https://www.appinn.com/feed", "language": "zh", "category": "technology" },
     { "id": "ryf", "name": "阮一峰的网络日志", "url": "http://feeds.feedburner.com/ruanyifeng", "language": "zh", "category": "technology" },
     { "id": "ssp", "name": "少数派", "url": "https://sspai.com/feed", "language": "zh", "category": "technology" },
-    { "id": "one", "name": "ONE · 一个", "url": "https://feed.quanwenrss.com/feed/one-issue.xml", "language": "zh", "category": "world" },
-    { "id": "nytimes", "name": "纽约时报", "url": "https://feed.quanwenrss.com/feed/nytimes-cn.xml", "language": "zh", "category": "world" },
-    { "id": "zhihu", "name": "知乎日报", "url": "https://feed.quanwenrss.com/feed/zhihu-latest.xml", "language": "zh", "category": "world" },
-    { "id": "xueqiu", "name": "雪球热门", "url": "https://feed.quanwenrss.com/feed/xueqiu-hot.xml", "language": "zh", "category": "business" },
-    { "id": "zaobao", "name": "联合早报", "url": "https://feed.quanwenrss.com/feed/zaobao-latest.xml", "language": "zh", "category": "business" },
+    { "id": "one", "name": "ONE · 一个", "url": "https://rsshub.app/wufazhuce/one", "language": "zh", "category": "world" },
+    { "id": "nytimes", "name": "纽约时报", "url": "https://rsshub.rss3.workers.dev/nytimes", "language": "zh", "category": "world" },
+    { "id": "zhihu", "name": "知乎日报", "url": "https://rsshub.app/zhihu/daily", "language": "zh", "category": "world" },
+    { "id": "xueqiu", "name": "雪球热门", "url": "https://www.xueqiu.com/hots/topic/rss", "language": "zh", "category": "business" },
+    { "id": "zaobao", "name": "联合早报", "url": "https://rsshub.app/zaobao/znews/world", "language": "zh", "category": "business" },
     { "id": "wsjw", "name": "华尔街见闻", "url": "https://dedicated.wallstreetcn.com/rss.xml", "language": "zh", "category": "business" }    
   ]
 }
