@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T16:17:47Z",
+  "updatedAt": "2027-01-01T17:17:39Z",
   "sources": [
     {
       "id": "kr",
@@ -8,7 +8,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T16:17:47Z"
+      "lastSuccess": "2027-01-01T17:17:39Z"
     },
     {
       "id": "xiaozhong",
@@ -16,7 +16,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T16:17:47Z"
+      "lastSuccess": "2027-01-01T17:17:39Z"
     },
     {
       "id": "ryf",
@@ -24,7 +24,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T16:17:47Z"
+      "lastSuccess": "2027-01-01T17:17:39Z"
     },
     {
       "id": "afe",
@@ -32,7 +32,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T16:17:47Z"
+      "lastSuccess": "2027-01-01T17:17:39Z"
     },
     {
       "id": "git",
@@ -40,7 +40,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T16:17:47Z"
+      "lastSuccess": "2027-01-01T17:17:39Z"
     },
     {
       "id": "ssp",
@@ -48,7 +48,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T16:17:47Z"
+      "lastSuccess": "2027-01-01T17:17:39Z"
     },
     {
       "id": "xueqiu",
@@ -56,7 +56,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T16:17:47Z"
+      "lastSuccess": "2027-01-01T17:17:39Z"
     },
     {
       "id": "zaobao",
@@ -64,7 +64,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T16:17:47Z"
+      "lastSuccess": "2027-01-01T17:17:39Z"
     },
     {
       "id": "wsjw",
@@ -72,7 +72,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T16:17:47Z"
+      "lastSuccess": "2027-01-01T17:17:39Z"
     },
     {
       "id": "zhihu",
@@ -80,7 +80,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T16:17:47Z"
+      "lastSuccess": "2027-01-01T17:17:39Z"
     },
     {
       "id": "nytime",
@@ -88,7 +88,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T16:17:47Z"
+      "lastSuccess": "2027-01-01T17:17:39Z"
     },
     {
       "id": "return",
@@ -96,7 +96,7 @@
       "category": "business",
       "language": "en",
       "status": "ok",
-      "lastSuccess": "2027-01-01T16:17:47Z"
+      "lastSuccess": "2027-01-01T17:17:39Z"
     },
     {
       "id": "pic",
@@ -104,7 +104,7 @@
       "category": "business",
       "language": "en",
       "status": "ok",
-      "lastSuccess": "2027-01-01T16:17:47Z"
+      "lastSuccess": "2027-01-01T17:17:39Z"
     },
     {
       "id": "upside",
@@ -112,10 +112,21 @@
       "category": "business",
       "language": "en",
       "status": "ok",
-      "lastSuccess": "2027-01-01T16:17:47Z"
+      "lastSuccess": "2027-01-01T17:17:39Z"
     }
   ],
   "articles": [
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "联合国驻黎巴嫩维和部队启动撤离程序 预计年底完成",
+      "summary": "联合国驻黎巴嫩临时部队星期五（1月1日）宣布，已启动分阶段撤离黎巴嫩南部的程序，预计今年底完成撤离。 法新社报道，这支维和部队自1978年起部署在黎巴嫩南部，在以色列与黎巴嫩之间发挥缓冲作用。尽管维和任务授权已于去年底届满，但为避免仓促撤军引发新的安全风险，联合国已授权部队继续执行部分任务，直至2027年底。 联合国驻黎巴嫩临时部队在社媒发文说，部队将安全有序地分阶段缩减规模，并按照联合国程序撤走或移交人员、装备及设施。 部队正与黎巴嫩当局，尤其是黎巴嫩武装部队密切合作，协助黎政府扩大和巩固对境内地区的管控。 撤离期间，维和部队将继续执行四项任务，包括协助黎巴嫩陆军排雷、支援黎巴嫩海军、向联合国安全理事会提供信息，以及维持黎以两国军…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270101-10235632",
+      "publishedAt": "2027-01-01T15:27:53Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/342e2b0832457462b1deed8750b2f2f62cd646edf14055801be417e5822f737d?f=webp&o=zbimg&oloc=se"
+    },
     {
       "sourceId": "zaobao",
       "source": "联合早报",
@@ -577,17 +588,6 @@
       "url": "https://www.zaobao.com.sg/news/world/story20270101-10233433",
       "publishedAt": "2027-01-01T05:08:27Z",
       "image": "https://cassette.sphdigital.com.sg/image/zaobao/18ec9540bda0fdea99c554d730ab4e60d946d10f28d3e38fe482ab6b43013cb1?f=webp&o=zbimg&oloc=se"
-    },
-    {
-      "sourceId": "zaobao",
-      "source": "联合早报",
-      "language": "zh",
-      "category": "business",
-      "title": "“愚蠢”人类中的精英：Meta汪滔为何挨批？",
-      "summary": "“我们都得承认，人工智能（AI）在赚钱这件事上显然会比我们更强。我们简直就是蠢货，人类太笨了。” 脸书母公司Meta的首席AI官汪滔（Alexandr Wang）在2026年夏季一场科技初创公司领袖闭门会议上，将全人类痛骂了一番。 道歉同时辩解 网民并不买账 《纽约时报》近日披露此事后，汪滔迅速遭舆论批评。他12月30日在X平台发文承认失言，为此表示歉意，同时指责《纽约时报》的报道断章取义。 他辩称：“ 我当时是在一个小型私人场合，受邀探讨关于AI未来的‘挑衅性’设想，想要挑战与会者的思维。” Hey everyone, I apologize for language I used at a private event last…",
-      "url": "https://www.zaobao.com.sg/news/world/story20270101-10230988",
-      "publishedAt": "2027-01-01T05:04:11Z",
-      "image": "https://cassette.sphdigital.com.sg/image/zaobao/782c1cb6bfa173d535c58168cb551e3a9f3a01d458b5ec80e5c3789392d09d51?f=webp&o=zbimg&oloc=se"
     },
     {
       "sourceId": "wsjw",
