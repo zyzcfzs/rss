@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T18:17:39Z",
+  "updatedAt": "2027-01-01T19:17:27Z",
   "sources": [
     {
       "id": "kr",
@@ -8,7 +8,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T18:17:39Z"
+      "lastSuccess": "2027-01-01T19:17:27Z"
     },
     {
       "id": "xiaozhong",
@@ -16,7 +16,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T18:17:39Z"
+      "lastSuccess": "2027-01-01T19:17:27Z"
     },
     {
       "id": "ryf",
@@ -24,7 +24,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T18:17:39Z"
+      "lastSuccess": "2027-01-01T19:17:27Z"
     },
     {
       "id": "afe",
@@ -32,7 +32,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T18:17:39Z"
+      "lastSuccess": "2027-01-01T19:17:27Z"
     },
     {
       "id": "git",
@@ -40,7 +40,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T18:17:39Z"
+      "lastSuccess": "2027-01-01T19:17:27Z"
     },
     {
       "id": "ssp",
@@ -48,7 +48,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T18:17:39Z"
+      "lastSuccess": "2027-01-01T19:17:27Z"
     },
     {
       "id": "xueqiu",
@@ -56,7 +56,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T18:17:39Z"
+      "lastSuccess": "2027-01-01T19:17:27Z"
     },
     {
       "id": "zaobao",
@@ -64,7 +64,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T18:17:39Z"
+      "lastSuccess": "2027-01-01T19:17:27Z"
     },
     {
       "id": "wsjw",
@@ -72,7 +72,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T18:17:39Z"
+      "lastSuccess": "2027-01-01T19:17:27Z"
     },
     {
       "id": "zhihu",
@@ -80,15 +80,15 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-01T18:17:39Z"
+      "lastSuccess": "2027-01-01T19:17:27Z"
     },
     {
       "id": "nytime",
       "name": "纽约时报",
       "category": "business",
       "language": "zh",
-      "status": "cached",
-      "lastSuccess": "2027-01-01T17:17:39Z"
+      "status": "ok",
+      "lastSuccess": "2027-01-01T19:17:27Z"
     },
     {
       "id": "return",
@@ -96,7 +96,7 @@
       "category": "business",
       "language": "en",
       "status": "ok",
-      "lastSuccess": "2027-01-01T18:17:39Z"
+      "lastSuccess": "2027-01-01T19:17:27Z"
     },
     {
       "id": "pic",
@@ -104,7 +104,7 @@
       "category": "business",
       "language": "en",
       "status": "ok",
-      "lastSuccess": "2027-01-01T18:17:39Z"
+      "lastSuccess": "2027-01-01T19:17:27Z"
     },
     {
       "id": "upside",
@@ -112,10 +112,32 @@
       "category": "business",
       "language": "en",
       "status": "ok",
-      "lastSuccess": "2027-01-01T18:17:39Z"
+      "lastSuccess": "2027-01-01T19:17:27Z"
     }
   ],
   "articles": [
+    {
+      "sourceId": "wsjw",
+      "source": "华尔街见闻",
+      "language": "zh",
+      "category": "business",
+      "title": "Meta租用谷歌TPU，替掉了多少英伟达订单？",
+      "summary": "Meta大举租用谷歌AI芯片，正在给英伟达的AI芯片霸权带来新的竞争压力。但这是否意味着英伟达已经丢失了Meta的订单？ 目前公开信息尚不足以得出这一结论。Meta已同意租用谷歌与黑石支持的合资企业Crux AI明年大部分TPU算力，另有与谷歌云的算力租赁安排正在推进。相关交易规模可能达到数百亿美元，显示Meta正加快AI算力供应多元化。 但关键问题在于：这些新增TPU算力究竟用于训练下一代大模型，还是承担现有模型的推理任务？更重要的是，Meta是否因此取消或推迟了原本计划采购的英伟达GPU？ 目前能够确认的是，Meta已经在生产环境中使用谷歌TPU执行推理任务，同时仍在推进与英伟达覆盖数百万颗Blackwell和Rubin GPU…",
+      "url": "https://wallstreetcn.com/articles/3789380",
+      "publishedAt": "2027-01-01T18:11:54Z",
+      "image": ""
+    },
+    {
+      "sourceId": "wsjw",
+      "source": "华尔街见闻",
+      "language": "zh",
+      "category": "business",
+      "title": "中国移动万卡集采点名平头哥：两档显存对应四种整机配置，交付责任压向整机厂",
+      "summary": "中国移动启动平头哥八卡服务器资格预审，1375台订单不仅考验整机厂的芯片适配能力，也将检验其从硬件组装到机房交付的全链条能力。 此前公布的配置表显示，两档显存对应四种风冷、液冷及卡间互联组合，部分带宽要求甚至出现反差；交付文件还明确了液冷接口改装、现场调试的责任归属。与此同时，过往服务器销售记录在技术评分草案中最高占18分，可能拉开厂商竞争差距。 据中国移动采购与招标网，2026年12月30日，中国移动启动2027年至2028年人工智能服务器（类CUDA生态）集中采购项目资格预审，拟采购1375台搭载平头哥PPU 1.5加速卡的八卡服务器。其中，96GB显存版本1000台、144GB版本375台，合计对应1.1万张加速卡。资格预审申…",
+      "url": "https://wallstreetcn.com/articles/3789379",
+      "publishedAt": "2027-01-01T17:23:21Z",
+      "image": ""
+    },
     {
       "sourceId": "zaobao",
       "source": "联合早报",
@@ -788,17 +810,6 @@
       "image": "https://wpimg-wscn.awtmt.com/7957959d-3986-4570-9d2f-7e64852f6e4c.png"
     },
     {
-      "sourceId": "wsjw",
-      "source": "华尔街见闻",
-      "language": "zh",
-      "category": "business",
-      "title": "2026年美股赢家输家大洗牌，能源股狂飙40%领跑，AI交易退烧、价值股逆袭",
-      "summary": "2026年的美股可谓跌宕起伏。 受伊朗战争影响，四大股指在3月下旬几乎同时触底（纳斯达克100指数下跌9%，标普500指数下跌7%），随后一路飙升。 罗素2000指数率先见顶，在8月中旬上涨24%，纳斯达克100指数在10月6日与标普500指数创下历史新高后也紧随其后，但随后人工智能的冲击使其在11月20日之前回落至接近平局。 最终收盘时，涨幅最高和最低的指数之间的差距仅为5点：纳斯达克100指数上涨7.8%，标普500指数上涨6.0%，罗素2000指数上涨5.6%，道琼斯指数上涨2.9%。 板块方面，伊朗战事冲击全球能源供应，推动能源股成为全年最大赢家，能源板块累涨约40%；医疗保健、必需消费品这类防御型板块两位数大涨。与之形成鲜…",
-      "url": "https://wallstreetcn.com/articles/3789347",
-      "publishedAt": "2026-12-31T23:02:53Z",
-      "image": "https://wpimg-wscn.awtmt.com/9da3b60f-86cc-47a0-af86-7b9f547f26b2.jpeg"
-    },
-    {
       "sourceId": "afe",
       "source": "爱范儿",
       "language": "zh",
@@ -808,17 +819,6 @@
       "url": "https://www.ifanr.com/1705951?utm_source=rss&utm_medium=rss&utm_campaign",
       "publishedAt": "2026-12-31T23:00:30Z",
       "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1798712320820-1.jpg"
-    },
-    {
-      "sourceId": "wsjw",
-      "source": "华尔街见闻",
-      "language": "zh",
-      "category": "business",
-      "title": "特朗普将加拿大汽车关税提高至35%，赴美扩产可享10%优惠税率",
-      "summary": "在新年到来之际，特朗普对汽车行业祭出关税“大棒”和投资“胡萝卜”。 当地时间12月31日，美国白宫发布两份由特朗普签署的总统公告，宣布将加拿大乘用车及核心汽车零部件的关税提高至35%，同时推出新的投资激励计划，鼓励汽车制造商扩大美国本土汽车及发动机产能。 根据新规，承诺扩大美国本土产能并获得批准的企业可享受关税减免，包括将部分进口产品的综合关税税率降至10%，或对符合美墨加协定（USMCA）条件的汽车，仅就其非美国含量部分征收20%的关税。优惠期限与美国本土新增产能的建设及形成周期挂钩，具体由美国商务部长确定。 特朗普还在公告中透露，美国与加拿大正接近达成一项贸易协议，但强调维持关税是确保加拿大留在谈判桌前的必要手段。 周四截至发稿…",
-      "url": "https://wallstreetcn.com/articles/3789351",
-      "publishedAt": "2026-12-31T22:21:18Z",
-      "image": "https://wpimg-wscn.awtmt.com/bea1d0cd-144e-4088-bb34-3ea9fbe501fe.png"
     },
     {
       "sourceId": "return",
