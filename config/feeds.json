@@ -13,6 +13,8 @@
     { "id": "wsjw", "name": "华尔街见闻", "url": "https://dedicated.wallstreetcn.com/rss.xml", "language": "zh", "category": "business" },
     { "id": "zhihu", "name": "知乎日报", "url": "https://plink.anyfeeder.com/zhihu/daily", "language": "zh", "category": "business" },
     { "id": "nytime", "name": "纽约时报", "url": "https://cn.nytimes.com/rss.html", "language": "zh", "category": "business" },
-    { "id": "return", "name": "Abnormal Returns", "url": "https://abnormalreturns.com/feed", "language": "en", "category": "business" }
+    { "id": "return", "name": "Abnormal Returns", "url": "https://abnormalreturns.com/feed", "language": "en", "category": "business" },
+    { "id": "pic", "name": "The Big Picture", "url": "https://ritholtz.com/feed/", "language": "en", "category": "business" },
+    { "id": "upside", "name": "The Daily Upside", "url": "https://www.thedailyupside.com/feed", "language": "en", "category": "business" }
   ]
 }
