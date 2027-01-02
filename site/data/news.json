@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T02:17:41Z",
+  "updatedAt": "2027-01-02T03:17:39Z",
   "sources": [
     {
       "id": "kr",
@@ -8,7 +8,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-02T02:17:41Z"
+      "lastSuccess": "2027-01-02T03:17:39Z"
     },
     {
       "id": "xiaozhong",
@@ -16,7 +16,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-02T02:17:41Z"
+      "lastSuccess": "2027-01-02T03:17:39Z"
     },
     {
       "id": "ryf",
@@ -24,7 +24,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-02T02:17:41Z"
+      "lastSuccess": "2027-01-02T03:17:39Z"
     },
     {
       "id": "afe",
@@ -32,7 +32,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-02T02:17:41Z"
+      "lastSuccess": "2027-01-02T03:17:39Z"
     },
     {
       "id": "git",
@@ -40,7 +40,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-02T02:17:41Z"
+      "lastSuccess": "2027-01-02T03:17:39Z"
     },
     {
       "id": "ssp",
@@ -48,7 +48,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-02T02:17:41Z"
+      "lastSuccess": "2027-01-02T03:17:39Z"
     },
     {
       "id": "xueqiu",
@@ -56,7 +56,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-02T02:17:41Z"
+      "lastSuccess": "2027-01-02T03:17:39Z"
     },
     {
       "id": "zaobao",
@@ -64,7 +64,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-02T02:17:41Z"
+      "lastSuccess": "2027-01-02T03:17:39Z"
     },
     {
       "id": "wsjw",
@@ -72,7 +72,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-02T02:17:41Z"
+      "lastSuccess": "2027-01-02T03:17:39Z"
     },
     {
       "id": "zhihu",
@@ -80,7 +80,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-02T02:17:41Z"
+      "lastSuccess": "2027-01-02T03:17:39Z"
     },
     {
       "id": "nytime",
@@ -96,7 +96,7 @@
       "category": "business",
       "language": "en",
       "status": "ok",
-      "lastSuccess": "2027-01-02T02:17:41Z"
+      "lastSuccess": "2027-01-02T03:17:39Z"
     },
     {
       "id": "pic",
@@ -104,7 +104,7 @@
       "category": "business",
       "language": "en",
       "status": "ok",
-      "lastSuccess": "2027-01-02T02:17:41Z"
+      "lastSuccess": "2027-01-02T03:17:39Z"
     },
     {
       "id": "upside",
@@ -112,7 +112,7 @@
       "category": "business",
       "language": "en",
       "status": "ok",
-      "lastSuccess": "2027-01-02T02:17:41Z"
+      "lastSuccess": "2027-01-02T03:17:39Z"
     }
   ],
   "articles": [
@@ -126,6 +126,28 @@
       "url": "https://wallstreetcn.com/articles/3789386",
       "publishedAt": "2027-01-02T01:55:43Z",
       "image": ""
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "以总理：与伊朗外交走到尽头 以色列寻求长期战略收益",
+      "summary": "以色列总理艾森科特说，以色列与美国联合发起的对伊朗打击行动，目标是伊朗核能力和其他军事能力，此举亦旨在实现长期战略收益。 艾森科特星期六（1月2日）在社媒平台X上发布视频声明说：“以色列国与美国一道，发起了一场联合、强力且精准的行动，目的是从长远角度，大幅削弱伊朗政权的核能力与军事能力。” 当天凌晨，美以联军重启对伊朗的大规模军事行动，打击伊朗境内多个目标。艾森科特表明，在美方认定针对伊朗的外交途径已“走到尽头”后，他与美国总统特朗普达成共识，实施此次打击。 艾森科特说：“现在是时候在中东建立一种新局面了，届时，一个极端且不受约束的政权所构成的核武器和非常规武器威胁，将不再悬在我们头顶。” 美以当局多次指责伊朗寻求发展核武器，德黑兰…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270102-10236207",
+      "publishedAt": "2027-01-02T01:32:10Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/ef803b1b26254bb0537696790ed4a2a2cc33dacc94478136bb72fa66a654ad26?f=webp&o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "伊朗革命卫队：已启动对美以目标首轮反击",
+      "summary": "伊朗伊斯兰革命卫队说，已启动代号为“明确胜利”的军事行动，对美国和以色列目标发动首轮反击。 新华社引述伊朗伊斯兰共和国广播电视台报道，革命卫队星期六（1月2日）发表上述声明，宣布启动对美以袭击的首轮反击。 当地时间星期六凌晨，美以对伊朗发动新一轮军事行动，打击伊朗境内多个目标；伊朗首都德黑兰和圣城马什哈德等地都传出多起爆炸声。 美军中央司令部在社交媒体X上说，已对革命卫队发起大规模作战行动，行动仍在进行。 At the direction of the Commander in Chief, U.S. Central Command has initiated major combat operations against Iran…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270102-10236166",
+      "publishedAt": "2027-01-02T01:27:15Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/46ad811b5b1bf67274614712b76c08bf3c6d66243f357ff9892b12b4015c77a2?f=webp&o=zbimg&oloc=se"
     },
     {
       "sourceId": "zaobao",
@@ -286,8 +308,8 @@
       "source": "华尔街见闻",
       "language": "zh",
       "category": "business",
-      "title": "美以发动新一轮空袭，预计将持续数天，最高领袖地堡和镐山核设施遭打击，伊朗：将给予“历史性的、难以忘记的教训”",
-      "summary": "当地时间1月2日凌晨，美国和以色列对伊朗发动新一轮空袭。 据央视新闻报道，美国官员表示，数十架美军军机参与了此次对伊朗的军事行动，这基本上是“史诗之怒”行动的重启。美国在这次行动中出动了多架B-1轰炸机，机上携带了极重的载荷。美国有线电视新闻网（CNN）报道称，美国和以色列此次对伊朗发动的联合军事行动预计将持续数日。 据新华社报道，伊朗最高领袖穆杰塔巴位于马什哈德的地堡遭到打击。伊斯兰革命卫队总司令瓦希迪当时与穆杰塔巴在一起。 据伊朗媒体2日凌晨报道，该国多处重要桥梁在美以袭击中被毁，西北部主要高速公路被切断。 伊朗方面已展开反击，央视报道，当地时间1月2日，伊朗国家电视台称伊朗武装部队已向敌方目标发射导弹。伊朗伊斯兰革命卫队当天发…",
+      "title": "美以发动新一轮空袭，预计将持续数天，伊朗最高领袖地堡和镐山核设施遭打击",
+      "summary": "当地时间1月2日凌晨，美国和以色列对伊朗发动新一轮空袭。 据央视新闻报道，美国官员表示，数十架美军军机参与了此次对伊朗的军事行动，这基本上是“史诗之怒”行动的重启。美国在这次行动中出动了多架B-1轰炸机，机上携带了极重的载荷。美国有线电视新闻网（CNN）报道称，美国和以色列此次对伊朗发动的联合军事行动预计将持续数日。 据新华社报道，伊朗最高领袖穆杰塔巴位于马什哈德的地堡遭到打击。伊斯兰革命卫队总司令瓦希迪当时与穆杰塔巴在一起。 美媒称以色列认为伊朗最高领袖穆杰塔巴·哈梅内伊已身亡，但尚无法确认。 伊朗方面已展开反击，央视报道，当地时间1月2日，伊朗国家电视台称伊朗武装部队已向敌方目标发射导弹。伊朗伊斯兰革命卫队当天发表声明说，革命卫…",
       "url": "https://wallstreetcn.com/articles/3789384",
       "publishedAt": "2027-01-01T22:56:32Z",
       "image": ""
@@ -524,17 +546,6 @@
       "image": "https://cassette.sphdigital.com.sg/image/zaobao/6f3ea8df06fe17ad0203336540be2c5815610cbb1c6a614a27a976f237089483?f=webp&o=zbimg&oloc=se"
     },
     {
-      "sourceId": "zaobao",
-      "source": "联合早报",
-      "language": "zh",
-      "category": "business",
-      "title": "特朗普称暂无“迫在眉睫”打击伊朗计划 伊外长警告已备战",
-      "summary": "（华盛顿综合电）美国总统特朗普星期四（12月31日）晚称，伊朗“确实不守规矩”，但目前没有“迫在眉睫”的对伊打击计划。 特朗普在佛州海湖庄园参加新年聚会前，对记者说：“如果我准备采取行动，我是不会提前告诉你们的……目前没有什么迫在眉睫的行动，但伊朗的行为确实不规矩。” 当问及是否能在不派地面部队的情况下结束战争，特朗普说，他还没有作出任何承诺，拒绝透露后续行动计划。 此前美媒报道称，特朗普星期三与国安团队在海湖庄园商讨对伊发动新一轮空袭；国际油价隔天应声上涨超过5%。 阿拉格齐：伊朗已做好应战准备 未见美方诚意 伊朗外长阿拉格齐星期四警告美国，伊朗已在备战，而且有着充分的准备。 针对达成协议结束战争的可能性，阿拉格齐说，他并未看到美…",
-      "url": "https://www.zaobao.com.sg/news/world/story20270101-10234000",
-      "publishedAt": "2027-01-01T11:31:53Z",
-      "image": "https://cassette.sphdigital.com.sg/image/zaobao/ba89f916c37eb35e3c3fd1430e18e8a9015a0c79a79d130170196ecd8c6c3544?f=webp&o=zbimg&oloc=se"
-    },
-    {
       "sourceId": "xiaozhong",
       "source": "小众软件",
       "language": "zh",
@@ -555,17 +566,6 @@
       "url": "https://ritholtz.com/2027/01/10-new-years-day-reads-8/",
       "publishedAt": "2027-01-01T11:15:30Z",
       "image": "https://ritholtz.com/wp-content/uploads/2027/01/2026-trends.png"
-    },
-    {
-      "sourceId": "zaobao",
-      "source": "联合早报",
-      "language": "zh",
-      "category": "business",
-      "title": "美国再度动武威胁未消 伊朗下周主办区域外长会议",
-      "summary": "在美国可能对伊朗发动新一轮军事打击之际，伊朗宣布下周主办区域六国外长会议，推动区域内部对话，共商安全威胁及挑战。 伊朗官方通讯社星期五（1月1日）引述伊朗外交部发言人巴加埃说，伊朗一直积极推动区域国家增进互信及扩大合作，并将主办六国外长会议。 巴基斯坦、土耳其、埃及、沙特阿拉伯及卡塔尔的外长预计将前往德黑兰出席会议。其中，卡塔尔和巴基斯坦一直参与斡旋伊朗战事。会议的具体日期尚未公布。 美国总统特朗普星期四（12月31日）晚指责伊朗“行为不当”，但暗示美国暂时不会对伊朗发动新一轮袭击。美国多家媒体此前报道，特朗普正考虑再次对伊朗实施军事打击。 针对美国可能再次发动袭击的报道，伊朗外交部长阿拉格齐星期四警告，伊朗已做好应战准备。 他强调…",
-      "url": "https://www.zaobao.com.sg/news/world/story20270101-10235010",
-      "publishedAt": "2027-01-01T11:07:50Z",
-      "image": "https://cassette.sphdigital.com.sg/image/zaobao/c013814b37db95f0702b211d8f7f930762dd9a4e8823576abd947131f1c7e27f?f=webp&o=zbimg&oloc=se"
     },
     {
       "sourceId": "wsjw",
@@ -2541,6 +2541,61 @@
       "source": "36氪",
       "language": "zh",
       "category": "technology",
+      "title": "国际油价暗盘持续飙升 WTI原油一度涨超8%",
+      "summary": "国际油价暗盘持续飙升，截至10点04分，布伦特原油暗盘涨超6%，报95.62美元/桶，纽约原油暗盘涨超8%，报87.3美元/桶。",
+      "url": "https://36kr.com/newsflashes/4138383228265984?f=rss",
+      "publishedAt": "2027-01-02 11:01:06  +0800",
+      "image": ""
+    },
+    {
+      "sourceId": "kr",
+      "source": "36氪",
+      "language": "zh",
+      "category": "technology",
+      "title": "OpenAI承认Codex Desktop违规上传用户本地代码，关闭分析功能后仍收集Git差异数据",
+      "summary": "当地时间1月1日，OpenAI核心产品与平台负责人、Codex早期开发负责人蒂博·索蒂奥（Thibault Sottiaux，网名Tibo）在社交平台X上回应称，团队已确认Codex Desktop存在数据收集漏洞。由于应用中负责在每轮任务结束后处理Git代码差异的程序采用了不同于其他分析功能的代码路径，遗漏了对用户隐私设置的检查，导致该应用自2026年6月起，即使用户关闭分析功能，仍会向OpenAI服务器上传本地代码变更内容。 索蒂奥表示，上传至服务器的数据未经处理，也未被使用。对于已关闭模型训练功能的用户，OpenAI确认相关数据未用于模型训练，且该设置由服务器端强制执行，不受客户端发送内容影响。OpenAI已禁用相关功能，并部…",
+      "url": "https://36kr.com/newsflashes/4138344593188616?f=rss",
+      "publishedAt": "2027-01-02 11:00:37  +0800",
+      "image": ""
+    },
+    {
+      "sourceId": "kr",
+      "source": "36氪",
+      "language": "zh",
+      "category": "technology",
+      "title": "长三角铁路今日预计发送248万人次，计划增开旅客列车137列",
+      "summary": "从中国铁路上海局集团有限公司获悉，2027年元旦假期首日（1月1日），长三角铁路发送旅客367.9万人次，整体平稳有序。2日，长三角铁路预计发送旅客248万人次，在启用高峰线运行图的基础上，精准灵活加大对重点时段和热门方向的运力投放，计划增开旅客列车137列，组织动车组列车重联283列、加挂车辆29列，全力满足旅客出行需要。（澎湃）",
+      "url": "https://36kr.com/newsflashes/4138291721561601?f=rss",
+      "publishedAt": "2027-01-02 10:43:23  +0800",
+      "image": ""
+    },
+    {
+      "sourceId": "kr",
+      "source": "36氪",
+      "language": "zh",
+      "category": "technology",
+      "title": "三部门联合印发《网络交易小程序平台合规经营指引》",
+      "summary": "市场监管总局、税务总局、国家网信办联合印发《网络交易小程序平台合规经营指引》（以下简称《指引》），为小程序平台经营者的规范化发展提供了明确的制度框架和行为准则。 《指引》根据《中华人民共和国电子商务法》《中华人民共和国消费者权益保护法》《网络交易监督管理办法》《网络交易平台规则监督管理办法》等有关规定，对网络交易小程序平台经营者提出具体合规要求，指导平台建立健全管理制度，落实主体责任，维护网络交易市场秩序。 一是落实小程序平台资质信息审核责任，要求小程序平台经营者对进入平台的网络交易小程序经营者真实信息进行审核，并至少每六个月更新核验，对于未依法取得行政许可的经营活动，平台不得为其提供相应服务； 二是推动建立小程序平台检查监控制度，…",
+      "url": "https://36kr.com/newsflashes/4138365499434757?f=rss",
+      "publishedAt": "2027-01-02 10:43:04  +0800",
+      "image": ""
+    },
+    {
+      "sourceId": "kr",
+      "source": "36氪",
+      "language": "zh",
+      "category": "technology",
+      "title": "中国海诚南宁公司签署日本冲绳YUGAFU糖厂EPS项目合同",
+      "summary": "中国海诚南宁公司与日本三井物产项目解决方案株式会社签署冲绳YUGAFU糖厂EPS项目合同。该项目为日本冲绳YUGAFU糖厂新建工程，采用EPS合作模式，由南宁公司承担项目的设计、采购供货、技术服务及合同约定的其他相关工作。（21经济网）",
+      "url": "https://36kr.com/newsflashes/4138284051146249?f=rss",
+      "publishedAt": "2027-01-02 10:25:17  +0800",
+      "image": ""
+    },
+    {
+      "sourceId": "kr",
+      "source": "36氪",
+      "language": "zh",
+      "category": "technology",
       "title": "2026年A股上市公司分红回购总额达2.71万亿元，连续2年超过2.7万亿元",
       "summary": "作为稳市的重要抓手，上市公司对投资者回报（分红、回购等）的重视程度持续提升。据Wind统计口径，A股上市公司2026年分红回购总额达到2.71万亿元，连续2年超过2.7万亿元。（人民财讯）",
       "url": "https://36kr.com/newsflashes/4138281362744834?f=rss",
@@ -2633,61 +2688,6 @@
       "summary": "美国联邦通信委员会2026年12月31日宣布，批准美国初创企业星云公司在低地球轨道建设由8.8万颗卫星组成的太空数据中心。此前，该委员会已批准美国太空探索技术公司建设太空数据中心。据美国媒体报道，美国联邦通信委员会要求星云公司在2033年12月30日前发射该项目的首颗卫星，并在2040年12月30日前完成全部卫星部署。（新华社）",
       "url": "https://36kr.com/newsflashes/4137175300122120?f=rss",
       "publishedAt": "2027-01-01 14:32:20  +0800",
-      "image": ""
-    },
-    {
-      "sourceId": "kr",
-      "source": "36氪",
-      "language": "zh",
-      "category": "technology",
-      "title": "金饰克价结束连跌，周生生单日上涨18元",
-      "summary": "国内品牌金饰克价今日集体上调，此前已连跌4天。周生生金饰克价报1076元，单日上涨18元；老凤祥足金饰品克价报1075元，单日上涨15元；周大福金饰克价报1075元，单日上涨13元。（财联社）",
-      "url": "https://36kr.com/newsflashes/4137121024058889?f=rss",
-      "publishedAt": "2027-01-01 14:09:06  +0800",
-      "image": ""
-    },
-    {
-      "sourceId": "kr",
-      "source": "36氪",
-      "language": "zh",
-      "category": "technology",
-      "title": "巴斯夫印度农业业务分拆方案于今日正式生效",
-      "summary": "巴斯夫印度公司（BASF India Limited）拆分其农业解决方案业务的计划于今日（2027年1月1日）正式生效。根据安排方案，该农业业务已剥离并入独立实体巴斯夫农业解决方案印度有限公司（BASIL）。巴斯夫印度合资格股东将按1：1的比例获配新公司股份，BASIL随后将在印度孟买证券交易所（BSE）和国家证券交易所（NSE）独立挂牌上市。（新浪财经）",
-      "url": "https://36kr.com/newsflashes/4137120013870857?f=rss",
-      "publishedAt": "2027-01-01 13:54:01  +0800",
-      "image": ""
-    },
-    {
-      "sourceId": "kr",
-      "source": "36氪",
-      "language": "zh",
-      "category": "technology",
-      "title": "极氪：2026交付新车超38万辆，同比增长70.4%",
-      "summary": "36氪获悉，极氪2026年全年交付新车381927辆，同比增长70.4%。全年海外销量超12万辆，同比增长超360%。",
-      "url": "https://36kr.com/newsflashes/4137118957954823?f=rss",
-      "publishedAt": "2027-01-01 13:35:02  +0800",
-      "image": ""
-    },
-    {
-      "sourceId": "kr",
-      "source": "36氪",
-      "language": "zh",
-      "category": "technology",
-      "title": "蔚来：2026年全年共交付新车404451台",
-      "summary": "36氪获悉，2026年12月，蔚来公司交付新车35581台。其中，蔚来品牌交付17280台；乐道品牌交付新车7401台；firefly萤火虫品牌交付新车10900台，同比增长53.9%，连续四个月创历史新高。2026年第四季度，蔚来公司交付新车104150台。2026年全年，蔚来公司共交付新车404451台，创历史新高，同比增长24.1%。截至目前，蔚来公司已累计交付新车1402043台。",
-      "url": "https://36kr.com/newsflashes/4137077185292032?f=rss",
-      "publishedAt": "2027-01-01 12:52:32  +0800",
-      "image": ""
-    },
-    {
-      "sourceId": "kr",
-      "source": "36氪",
-      "language": "zh",
-      "category": "technology",
-      "title": "三峡枢纽2026年通过量达1.64亿吨",
-      "summary": "据长江三峡通航管理局统计数据，三峡枢纽2026年通过量达1.64亿吨，共保障4000余万吨民生物资顺利过坝。其中，三峡升船机2026年客运量达65.7万人次，创历史新高。（央视新闻）",
-      "url": "https://36kr.com/newsflashes/4137027419268865?f=rss",
-      "publishedAt": "2027-01-01 12:34:50  +0800",
       "image": ""
     }
   ]
