@@ -3,2335 +3,1852 @@
   "timeoutSeconds": 12,
   "feeds": [
     {
-      "id": "finance-001",
-      "name": "财联社",
-      "url": "https://wechat2rss.bestblogs.dev/feed/8e9c7dfaf07013f4da379dd0f87c3a298f2ed501.xml",
+      "id": "news-001",
+      "name": "爱范儿",
+      "url": "https://www.ifanr.com/feed",
       "language": "zh",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-002",
-      "name": "央视财经",
-      "url": "https://wechat2rss.bestblogs.dev/feed/f53a1ab575594fbfdcb65815157c1eccf2de048a.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-003",
-      "name": "凤凰网财经",
-      "url": "https://wechat2rss.bestblogs.dev/feed/404573560480142fd2322430f3c1efe696cc89af.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-004",
-      "name": "猫笔刀",
-      "url": "https://wechat2rss.bestblogs.dev/feed/21762bfa023b817580db467d80c446ec0dd752fe.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-005",
-      "name": "刘润",
-      "url": "https://wechat2rss.bestblogs.dev/feed/c1354f67c314d25d6e236a58724043bdc46d6079.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-006",
-      "name": "吴晓波频道",
-      "url": "https://wechat2rss.bestblogs.dev/feed/604fd0bfbb0214958f7fd2718509e4ea038c6afc.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-007",
-      "name": "腾讯财经",
-      "url": "https://wechat2rss.bestblogs.dev/feed/2bbef5993740fcd6ed968d19203962f24db7b442.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-008",
-      "name": "香帅的金融江湖",
-      "url": "https://wechat2rss.bestblogs.dev/feed/14cb1167539ceb3e3b235e1fb01e478056244e23.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-009",
-      "name": "中国金融四十人论坛",
-      "url": "https://wechat2rss.bestblogs.dev/feed/effdfffc5993e7260f3766aaafafc5536b685a54.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-010",
-      "name": "雪球",
-      "url": "https://wechat2rss.bestblogs.dev/feed/9d5320cc173fb50df6aadf7e7756d30e5fefa1c3.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-011",
-      "name": "第一财经",
-      "url": "https://wechat2rss.bestblogs.dev/feed/e2cc4ff2ae914ebfd4150420ece80dd93be7a6d9.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-012",
-      "name": "财经早餐",
-      "url": "https://wechat2rss.bestblogs.dev/feed/fa79da40977d8741fa9ec8a24989718f0707cfcf.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-013",
-      "name": "银行螺丝钉",
-      "url": "https://wechat2rss.bestblogs.dev/feed/06bb878110fe389ca828db3bacaec38630c7ddc7.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-014",
-      "name": "每日经济新闻",
-      "url": "https://wechat2rss.bestblogs.dev/feed/2a223faf5b8fdf7b95e2ad2f7ab8bfb8e21e5075.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-015",
-      "name": "投资界",
-      "url": "https://wechat2rss.bestblogs.dev/feed/94251955e48961a24956ccb721652d02c75a75d0.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-016",
-      "name": "半导体行业观察",
-      "url": "https://wechat2rss.bestblogs.dev/feed/39f625822b35f7573a7e70d3b27a735a3c0d24a4.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-017",
-      "name": "钛媒体",
-      "url": "https://wechat2rss.bestblogs.dev/feed/3d5672d87be7aba570671c8cb2fdbda36a5dfd9e.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-018",
-      "name": "券商中国",
-      "url": "https://wechat2rss.bestblogs.dev/feed/eb2d4afb6b3f89a5dda9f796a95ca5372bd83621.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-019",
-      "name": "界面新闻",
-      "url": "https://wechat2rss.bestblogs.dev/feed/8fb942f54d4395888e787210c710e58631d2dacc.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-020",
-      "name": "Barrons巴伦",
-      "url": "https://wechat2rss.bestblogs.dev/feed/707728196d05deab425a8dfa96f0084b6946f8cf.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-021",
-      "name": "格隆汇APP",
-      "url": "https://wechat2rss.bestblogs.dev/feed/379ce45e27b2c096121d11c0eccdda4cc15511de.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-022",
-      "name": "财新",
-      "url": "https://wechat2rss.bestblogs.dev/feed/871af46d93b7b7370c4ab65330e5d9599f7f540c.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-023",
-      "name": "财经杂志",
-      "url": "https://wechat2rss.bestblogs.dev/feed/746c29d98c0bec3969f2613b04c4755fd4786f53.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-024",
-      "name": "经纬创投",
-      "url": "https://wechat2rss.bestblogs.dev/feed/05efb1c4cf91e5a37443cc323150ea38a838e9fd.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-025",
-      "name": "中金点睛",
-      "url": "https://wechat2rss.bestblogs.dev/feed/5d4eef298108dd63ce77f40257436e0585bab425.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-026",
-      "name": "证券时报",
-      "url": "https://wechat2rss.bestblogs.dev/feed/34f94a9519d93c7b0b08a0fe81bee43d37ba962a.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-027",
-      "name": "半导体芯闻",
-      "url": "https://wechat2rss.bestblogs.dev/feed/4fc48280ce744be49ad16f889b3f558c44c83018.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-028",
-      "name": "经济观察报",
-      "url": "https://wechat2rss.bestblogs.dev/feed/d930069e140c08f249e636f46a2c1f03182b3d0f.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-029",
-      "name": "海豚研究",
-      "url": "https://wechat2rss.bestblogs.dev/feed/60b1f9007c87ab75cd83314bf5cfede30addd40a.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-030",
-      "name": "孟岩",
-      "url": "https://wechat2rss.bestblogs.dev/feed/625e18375243cf380f7f1bcec4b0b3d79e5a3dea.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-031",
-      "name": "Wind万得",
-      "url": "https://wechat2rss.bestblogs.dev/feed/db72a8e611d59e9184668bbdf5089fb298cde97d.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-032",
-      "name": "东方财富网",
-      "url": "https://wechat2rss.bestblogs.dev/feed/704303062c285fa1417079b9c95c5c143378bbd8.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-033",
-      "name": "格兰投研",
-      "url": "https://wechat2rss.bestblogs.dev/feed/fdb968fa04c741aee954dc36c25d3dee8063ecee.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-034",
-      "name": "集思录",
-      "url": "https://wechat2rss.bestblogs.dev/feed/bfc272e0503b84b5f0283ff9042ba105990655ed.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-035",
-      "name": "功夫财经",
-      "url": "https://wechat2rss.bestblogs.dev/feed/6471fce0de540deb1b8b977824aab1c86487fcfd.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-036",
-      "name": "一天一篇经济学人",
-      "url": "https://wechat2rss.bestblogs.dev/feed/fc75f34053a2d04d099e2e797b88df189f0cd76a.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-037",
-      "name": "ETF进化论",
-      "url": "https://wechat2rss.bestblogs.dev/feed/0f497c4aabdb12a8831aaa266d595e971962bb68.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-038",
-      "name": "雷递",
-      "url": "https://wechat2rss.bestblogs.dev/feed/04bf7d000671f32be98622058c43a00f61a353ac.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-039",
-      "name": "真格基金",
-      "url": "https://wechat2rss.bestblogs.dev/feed/47798a14d51da72e68fae4f7a259f096750cf03e.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-040",
-      "name": "聪明投资者",
-      "url": "https://wechat2rss.bestblogs.dev/feed/d141c2a7c08d56f573b32c7e2f09b6ee779dc51d.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-041",
-      "name": "思想钢印",
-      "url": "https://wechat2rss.bestblogs.dev/feed/9c25c03fc6a13471a096f0737d1cdfe62a7e95bc.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-042",
-      "name": "方伟看十年",
-      "url": "https://wechat2rss.bestblogs.dev/feed/eaf95898f79359a2e689481c249e4009cde21bd6.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-043",
-      "name": "泽平宏观",
-      "url": "https://wechat2rss.bestblogs.dev/feed/4457d527901114d399a081ba4cf74688617a0ff4.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-044",
-      "name": "老张投研",
-      "url": "https://wechat2rss.bestblogs.dev/feed/90d66a1550113ac5ee878490529a3bf9f3da8c74.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-045",
-      "name": "张湧说财经",
-      "url": "https://wechat2rss.bestblogs.dev/feed/ca54330be89d40f35f8ec253a253d32fdb9d5549.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-046",
-      "name": "点拾投资",
-      "url": "https://wechat2rss.bestblogs.dev/feed/e460ce1e8b48d9c4baa4fb762e93e4409c7a14fd.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-047",
-      "name": "棱镜",
-      "url": "https://wechat2rss.bestblogs.dev/feed/ebf208faff5c5ad865ab5e5a30548633f3b51da7.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-048",
-      "name": "心木微笔",
-      "url": "https://wechat2rss.bestblogs.dev/feed/c4be152d8568cb0de06dbf97f164579b80fe614f.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-049",
-      "name": "叶檀财经",
-      "url": "https://wechat2rss.bestblogs.dev/feed/6c0b8961f68734b500af357c85e31bd77b9107e9.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-050",
-      "name": "刘备教授",
-      "url": "https://wechat2rss.bestblogs.dev/feed/1491cf7d5d9179503e809e6e9ffb1da27fed027d.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-051",
-      "name": "中新经纬",
-      "url": "https://wechat2rss.bestblogs.dev/feed/18ab9603c5594c8d8c91e60b5016d96cd6f21445.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-052",
-      "name": "红杉汇",
-      "url": "https://wechat2rss.bestblogs.dev/feed/fb9c7a3ba3666dc1b0956b0dac916cd5c56ecf9f.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-053",
-      "name": "老钱日日谈",
-      "url": "https://wechat2rss.bestblogs.dev/feed/6e8528014a81863ccd43207355399c224314e405.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-054",
-      "name": "区块链头条",
-      "url": "https://wechat2rss.bestblogs.dev/feed/f071affb5e43886a3ad54df80568942d645558af.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-055",
-      "name": "中信建投证券研究",
-      "url": "https://wechat2rss.bestblogs.dev/feed/4333cc90548e4754ab32907072938420c5b064ab.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-056",
-      "name": "中国经营报",
-      "url": "https://wechat2rss.bestblogs.dev/feed/c8871fbdd11a759b52232e067c7a7d8e4be8f24c.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-057",
-      "name": "饭统戴老板",
-      "url": "https://wechat2rss.bestblogs.dev/feed/5f4c620560bd63023df9fb7d330aeee524e41676.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-058",
-      "name": "大力如山",
-      "url": "https://wechat2rss.bestblogs.dev/feed/e725f176952cae77a5af36a3384eceb4db9b8450.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-059",
-      "name": "LLMQuant",
-      "url": "https://wechat2rss.bestblogs.dev/feed/e6b2df973681eedb8c0b380909a7e4167c92f0cb.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-060",
-      "name": "上海未来产业基金",
-      "url": "https://wechat2rss.bestblogs.dev/feed/6dfa2f018676c14a44aca11a7e51fd18df3442f7.xml",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-061",
-      "name": "三折人生",
-      "url": "https://wechat2rss.bestblogs.dev/feed/70169da59e7e342ec7b63c90351b224b50cf7cb7.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-002",
+      "name": "The New Yorker",
+      "url": "https://www.newyorker.com/feed/rss",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-062",
-      "name": "毛有话说",
-      "url": "https://wechat2rss.bestblogs.dev/feed/4d8e24304b901d974a773c00c12bc87f1c7eaf4d.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-003",
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/uk/rss",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-063",
-      "name": "卓哥投研笔记",
-      "url": "https://wechat2rss.bestblogs.dev/feed/fa3350fd979ba5d41538ae08921fac83a3360346.xml",
+      "id": "news-004",
+      "name": "华尔街见闻",
+      "url": "https://dedicated.wallstreetcn.com/rss.xml",
       "language": "zh",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-064",
-      "name": "美投investing",
-      "url": "https://wechat2rss.bestblogs.dev/feed/4acbe6023ccc17458dbdc6e5e17e25e1308d0a4f.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-005",
+      "name": "CGTN World News",
+      "url": "https://www.cgtn.com/subscribe/rss/section/world.xml",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-065",
-      "name": "力的期权工作室",
-      "url": "https://wechat2rss.bestblogs.dev/feed/ad25f795c0c88fc123b6665a6b1dd5ac79ef0806.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-006",
+      "name": "Weekly Wisereads",
+      "url": "https://wise.readwise.io/feed/",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-066",
-      "name": "韭圈儿",
-      "url": "https://wechat2rss.bestblogs.dev/feed/6c02c76139e1ca604f323465ee5ec7cc7323a619.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-007",
+      "name": "Stratechery by Ben Thompson",
+      "url": "https://stratechery.com/feed/",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-067",
-      "name": "佩妮Penny的世界",
-      "url": "https://wechat2rss.bestblogs.dev/feed/f171d0866123d3659dd64d3d97007f81c4e0dfac.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-008",
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/feed/",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-068",
-      "name": "社哥讲基",
-      "url": "https://wechat2rss.bestblogs.dev/feed/c294eb56a336bef65fd7193ec89825f717a5b274.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-009",
+      "name": "kottke.org",
+      "url": "https://feeds.kottke.org/main",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-069",
-      "name": "New Economist",
-      "url": "https://wechat2rss.bestblogs.dev/feed/59fdf1ee87dd4b9e39f417cbcb7379282856c0ca.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-010",
+      "name": "The New Yorker Full Feed",
+      "url": "https://www.newyorker.com/feed/everything",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-070",
-      "name": "常春藤资本",
-      "url": "https://wechat2rss.bestblogs.dev/feed/6b099aeb43acd74c8d9e1ad0deaa572f39979116.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-011",
+      "name": "The Verge",
+      "url": "https://www.theverge.com/rss/index.xml",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-071",
-      "name": "也谈钱",
-      "url": "https://wechat2rss.bestblogs.dev/feed/c89b83a7d10ad638414aed3a3524e2a32566a8fa.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-012",
+      "name": "BBC News · World",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-072",
-      "name": "高瓴创投",
-      "url": "https://wechat2rss.bestblogs.dev/feed/c678fe78920139132d57163ee5612dc880566ce4.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-013",
+      "name": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/feed/",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-073",
-      "name": "投资实习所",
-      "url": "https://wechat2rss.bestblogs.dev/feed/1324caa248157b73a64412393f5612931368dd52.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-014",
+      "name": "FA RSS",
+      "url": "https://www.foreignaffairs.com/rss.xml",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-074",
-      "name": "光远看经济",
-      "url": "https://wechat2rss.bestblogs.dev/feed/b1ea48835d4a69d455f0b124bae363b9058c1c30.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-015",
+      "name": "Semafor",
+      "url": "https://www.semafor.com/rss.xml",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-075",
-      "name": "财富FORTUNE",
-      "url": "https://wechat2rss.bestblogs.dev/feed/c1785b2ac8f74424c44194a75135d4f113f68e07.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-016",
+      "name": "Foreign Policy",
+      "url": "https://foreignpolicy.com/feed/",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-076",
-      "name": "大滑头",
-      "url": "https://wechat2rss.bestblogs.dev/feed/b8d8874585040ba5a674b54225f1de0365685f56.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-017",
+      "name": "Hacker News: Front Page",
+      "url": "https://hnrss.org/frontpage",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-077",
-      "name": "世界银行",
-      "url": "https://wechat2rss.bestblogs.dev/feed/8914290fa6b113568831e7e8ae52a3c9cbd061e4.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-018",
+      "name": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/rss/feed/nar",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-078",
-      "name": "芒格书院",
-      "url": "https://wechat2rss.bestblogs.dev/feed/f2b88534192b444cceb4393d382ebb8e0aead31c.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-019",
+      "name": "Deadline",
+      "url": "https://deadline.com/feed/",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-079",
-      "name": "李大霄",
-      "url": "https://wechat2rss.bestblogs.dev/feed/9f3353c071f19713b964e585f97b04130a50cf2a.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-020",
+      "name": "Digiday",
+      "url": "https://digiday.com/feed/",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-080",
-      "name": "复利先生",
-      "url": "https://wechat2rss.bestblogs.dev/feed/0c03bf483fa1e838f221bdb633d0622e937d9949.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-021",
+      "name": "Variety",
+      "url": "https://variety.com/feed/",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-081",
-      "name": "美股投资客",
-      "url": "https://wechat2rss.bestblogs.dev/feed/1b0ae6a815d85332dd1cbf043064508b5e906175.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-022",
+      "name": "Ars Technica",
+      "url": "https://feeds.arstechnica.com/arstechnica/index",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-082",
-      "name": "樱桃大房子",
-      "url": "https://wechat2rss.bestblogs.dev/feed/28f5e14d39ec0b4e33a3c6ca9818ee2e5f3bf16a.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-023",
+      "name": "Vox",
+      "url": "https://www.vox.com/rss/index.xml",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-083",
-      "name": "峰瑞资本",
-      "url": "https://wechat2rss.bestblogs.dev/feed/add0d6261e87b188e868179f1dc5afc0a5d06c3f.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-024",
+      "name": "Mediagazer",
+      "url": "https://www.mediagazer.com/feed.xml",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-084",
-      "name": "小倍养基",
-      "url": "https://wechat2rss.bestblogs.dev/feed/eb1a6d1f35c2250fe2864839f4aea9a81148e501.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-025",
+      "name": "ProPublica",
+      "url": "https://www.propublica.org/feeds/propublica/main",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-085",
-      "name": "奔波儿r",
-      "url": "https://wechat2rss.bestblogs.dev/feed/c0b783b2ba444ea10816ed5c088a5d8a1be5a06f.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-026",
+      "name": "Just Security",
+      "url": "https://www.justsecurity.org/feed/",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-086",
-      "name": "英为财情Investing",
-      "url": "https://wechat2rss.bestblogs.dev/feed/206a36e9c568dbf30acbc342886ba74358ab342e.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-027",
+      "name": "BBC Mundo",
+      "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+      "language": "es",
+      "category": "news"
     },
     {
-      "id": "finance-087",
-      "name": "Michael的美投日记",
-      "url": "https://wechat2rss.bestblogs.dev/feed/8a28239ffbe34207770b13b90e8d561f3a0bad0d.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-028",
+      "name": "IndieWire",
+      "url": "https://www.indiewire.com/feed/",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-088",
-      "name": "A视野",
-      "url": "https://wechat2rss.bestblogs.dev/feed/38092d7c956100a340daa22391dc35be66a59fba.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-029",
+      "name": "Defector",
+      "url": "https://defector.com/feed",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-089",
-      "name": "山行资本",
-      "url": "https://wechat2rss.bestblogs.dev/feed/76787a745daab4bbc83fe3155aa74aaa1d54c7a0.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-030",
+      "name": "Snopes.com",
+      "url": "https://www.snopes.com/feed/",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-090",
-      "name": "高瓴时间",
-      "url": "https://wechat2rss.bestblogs.dev/feed/48cf51f4ce98b1a44be820caf6bec3f7e40fae0c.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-031",
+      "name": "The Bulwark",
+      "url": "https://www.thebulwark.com/feed",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-091",
-      "name": "越女事务所",
-      "url": "https://wechat2rss.bestblogs.dev/feed/dad50cc1dae43c1154ef7e7c3aa05aeb4d1c99aa.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-032",
+      "name": "Columbia Journalism Review",
+      "url": "https://www.cjr.org/feed",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-092",
-      "name": "丹湖渔翁",
-      "url": "https://wechat2rss.bestblogs.dev/feed/f99601a1572687eda1a324c2f79e041eda1b23f0.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-033",
+      "name": "Pew Research Center",
+      "url": "https://www.pewresearch.org/feed/",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-093",
-      "name": "美股大数据StockWe",
-      "url": "https://wechat2rss.bestblogs.dev/feed/7d72cbc1f50f9ca576460788dfce2a058fe3e328.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-034",
+      "name": "404 Media",
+      "url": "https://www.404media.co/rss/",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-094",
-      "name": "唐僧的碎碎念",
-      "url": "https://wechat2rss.bestblogs.dev/feed/d8aa59df7d446e21bf181a1cbe7f6db8b4b1fd50.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-035",
+      "name": "UnHerd",
+      "url": "https://unherd.com/feed/",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-095",
-      "name": "investguru",
-      "url": "https://wechat2rss.bestblogs.dev/feed/4fb41730a2fa1140fef4d0c1e8e8e70780c7a2c8.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-036",
+      "name": "Sifted",
+      "url": "https://sifted.eu/feed",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-096",
-      "name": "郑立涛",
-      "url": "https://wechat2rss.bestblogs.dev/feed/14fb6a008b286103e05bc153c9dc37d7f5d42c36.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-037",
+      "name": "Nieman Lab",
+      "url": "https://www.niemanlab.org/feed/",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-097",
-      "name": "华泰证券海外研究",
-      "url": "https://wechat2rss.bestblogs.dev/feed/27e320f12357a5e0dc9cb78ca2384c2b67812a39.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-038",
+      "name": "CNET",
+      "url": "https://www.cnet.com/rss/news/",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-098",
-      "name": "美股滚雪球",
-      "url": "https://wechat2rss.bestblogs.dev/feed/cde5c1b6d1b4614a5897accd0cd922ad71a4abd0.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-039",
+      "name": "The Dispatch",
+      "url": "https://thedispatch.com/feed/",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-099",
-      "name": "美股大牛眼",
-      "url": "https://wechat2rss.bestblogs.dev/feed/3c8493ee4d3166e6f2bfdd1843cc8ccb07a53644.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-040",
+      "name": "New York Magazine -- Intelligencer",
+      "url": "http://feeds.feedburner.com/nymag/intelligencer",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-100",
-      "name": "咸蛋黄的存钱罐",
-      "url": "https://wechat2rss.bestblogs.dev/feed/fb836d2e44980bf4ab6f6ea4df54c43b9fd9ced6.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-041",
+      "name": "The Intercept",
+      "url": "https://theintercept.com/feed/",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-101",
-      "name": "圆方你怎么看啊",
-      "url": "https://wechat2rss.bestblogs.dev/feed/ca2902e8cd94400e80b6415ba4452eacea24f8f4.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-042",
+      "name": "Jacobin",
+      "url": "https://jacobin.com/feed",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-102",
-      "name": "高工人形机器人",
-      "url": "https://wechat2rss.bestblogs.dev/feed/a4edf800faa798345e192b1634d93313ad0271f6.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-043",
+      "name": "Aftermath",
+      "url": "https://aftermath.site/rss/",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-103",
-      "name": "第四维的梦想",
-      "url": "https://wechat2rss.bestblogs.dev/feed/b9376612a0466a1a2c5149e05da39730ddf61224.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-044",
+      "name": "FactCheck.org",
+      "url": "https://www.factcheck.org/feed/",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-104",
-      "name": "妙投APP",
-      "url": "https://wechat2rss.bestblogs.dev/feed/007c8240e83552954dc66a61bd2c2d54b837833a.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-045",
+      "name": "The Wire China",
+      "url": "https://www.thewirechina.com/feed/",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-105",
-      "name": "逻辑与现实经济",
-      "url": "https://wechat2rss.xlab.app/feed/07cd3971227a35b5c35cd94d1961790dad9a87c7.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-046",
+      "name": "Letters from an American",
+      "url": "https://heathercoxrichardson.substack.com/feed",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-106",
-      "name": "E起来养基",
-      "url": "https://wechat2rss.bestblogs.dev/feed/46bf0311f70e708a123751cda81f1e866868934f.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-047",
+      "name": "Tangle",
+      "url": "https://www.readtangle.com/archive/rss/",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-107",
-      "name": "麒元纵论",
-      "url": "https://wechat2rss.bestblogs.dev/feed/65ee79ec0c91866981dc0b70a248ba5fbe302370.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-048",
+      "name": "bellingcat",
+      "url": "https://www.bellingcat.com/feed",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-108",
-      "name": "美股投资网",
-      "url": "https://wechat2rss.bestblogs.dev/feed/6de052588a396e3836b3a4f368c677f7714099a4.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-049",
+      "name": "Longreads",
+      "url": "https://longreads.com/feed/",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-109",
-      "name": "贝叶斯之剑",
-      "url": "https://wechat2rss.bestblogs.dev/feed/36221d410b5c291beae0c1ba1bb23b4895957fca.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-050",
+      "name": "PR Daily",
+      "url": "https://www.prdaily.com/feed/",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-110",
-      "name": "阿尔法工场研究院",
-      "url": "https://wechat2rss.bestblogs.dev/feed/abadb90a0ca497003389b81cf1d99845c7f57f57.xml",
+      "id": "news-051",
+      "name": "联合早报",
+      "url": "https://rsshub.bestblogs.dev/zaobao/realtime/china",
       "language": "zh",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-111",
-      "name": "中国银行保险资产管理业协会",
-      "url": "https://wechat2rss.bestblogs.dev/feed/5b0d9baebed41d4a65f4920b054d54feda3dd6e3.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-052",
+      "name": "Drop Site News",
+      "url": "https://www.dropsitenews.com/feed",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-112",
-      "name": "Spread Trading",
-      "url": "https://wechat2rss.bestblogs.dev/feed/c26a2534ce5ce5cd9e9023612b47546cbbbe8aa6.xml",
+      "id": "news-053",
+      "name": "端傳媒 Initium Media",
+      "url": "https://theinitium.com/rss/",
       "language": "zh",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-113",
-      "name": "Ray Dalio(@RayDalio)",
-      "url": "https://api.xgo.ing/rss/user/4838204097ed422eac24ad48e68dc3ff",
+      "id": "news-054",
+      "name": "Pekingnology",
+      "url": "https://www.pekingnology.com/feed",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-114",
-      "name": "Mr. Ping(@MrPingChecks)",
-      "url": "https://api.xgo.ing/rss/user/c00c6ef40b5a4eb3a34bc24bb76ccd7c",
+      "id": "news-055",
+      "name": "ICIJ",
+      "url": "https://www.icij.org/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-115",
-      "name": "Lydia(@freedom6863)",
-      "url": "https://api.xgo.ing/rss/user/1570b9319fd44b97a1f59634a2595e37",
+      "id": "news-056",
+      "name": "WAN-IFRA",
+      "url": "https://wan-ifra.org/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-116",
-      "name": "Market Decoded(@ReZigong)",
-      "url": "https://api.xgo.ing/rss/user/6890856a5cb44a31a121287c8c17d28d",
+      "id": "news-057",
+      "name": "Journalism UK",
+      "url": "https://www.journalism.co.uk/rss/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-117",
-      "name": "Lady Syndicate(@LadySyndicate1)",
-      "url": "https://api.xgo.ing/rss/user/782f6cfa1a8a4cb78f16e47c964d33fa",
+      "id": "news-058",
+      "name": "The long read | The Guardian",
+      "url": "https://www.theguardian.com/news/series/the-long-read/rss",
       "language": "en",
-      "category": "business"
-    },
-    {
-      "id": "finance-118",
-      "name": "Kylie Kim | 蓝鸟会🕊️(@0xkyliekim)",
-      "url": "https://api.xgo.ing/rss/user/291f869cc8624e588fc5c34b0eda1720",
-      "language": "zh",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-119",
-      "name": "Fitch Ratings(@FitchRatings)",
-      "url": "https://api.xgo.ing/rss/user/8a5de32d68c645a08ac5ef6dde4cb8e5",
+      "id": "news-059",
+      "name": "Adweek Feed",
+      "url": "https://www.adweek.com/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-120",
-      "name": "EIA(@EIAgov)",
-      "url": "https://api.xgo.ing/rss/user/b3684de2f22145f99b1f0ca06a2aa94a",
+      "id": "news-060",
+      "name": "WordPress.com News",
+      "url": "https://wordpress.com/blog/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-121",
-      "name": "Meb Faber(@MebFaber)",
-      "url": "https://api.xgo.ing/rss/user/7ac3b882d0fb4069a2b1a817aaf6e174",
+      "id": "news-061",
+      "name": "Meta Newsroom",
+      "url": "https://about.fb.com/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-122",
-      "name": "Javier Blas(@JavierBlas)",
-      "url": "https://api.xgo.ing/rss/user/0d706e3b11b34f92a6b8d8048a9f7a3c",
+      "id": "news-062",
+      "name": "Sinocism",
+      "url": "https://sinocism.com/feed",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-123",
-      "name": "Aon(@Aon_plc)",
-      "url": "https://api.xgo.ing/rss/user/f5bb51b6a4d24fc29f01285d3f1d6c20",
+      "id": "news-063",
+      "name": "Social Media Examiner",
+      "url": "https://www.socialmediaexaminer.com/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-124",
-      "name": "John Kemp(@JKempEnergy)",
-      "url": "https://api.xgo.ing/rss/user/eacd878f335247bba38ac6f974453d14",
+      "id": "news-064",
+      "name": "Popular Information",
+      "url": "https://popular.info/feed",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-125",
-      "name": "Nassim Nicholas Taleb(@nntaleb)",
-      "url": "https://api.xgo.ing/rss/user/2a40941af99441f29b104085dc8c2360",
+      "id": "news-065",
+      "name": "A Media Operator",
+      "url": "https://www.amediaoperator.com/feed/",
       "language": "en",
-      "category": "business"
-    },
-    {
-      "id": "finance-126",
-      "name": "知行小酒馆",
-      "url": "https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/6013f9f58e2f7ee375cf4216",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-127",
-      "name": "第一财经",
-      "url": "https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/64c75555e8176c3ff81de98c",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-128",
-      "name": "搞钱女孩",
-      "url": "https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/63d945ece725b5378a158d29",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-129",
-      "name": "起朱楼宴宾客",
-      "url": "https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/61dd99a47b29652ff572257b",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-130",
-      "name": "面基",
-      "url": "https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/6388760f22567e8ea6ad070f",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-131",
-      "name": "常青藤漫步",
-      "url": "https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/629c69c27aac8e587fc0369c",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-132",
-      "name": "厚雪长波",
-      "url": "https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/646d6bfa53a5e5ea14e69c7c",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-133",
-      "name": "听懂涨声",
-      "url": "https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/6543750424e7ad2107e8b0b5",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-134",
-      "name": "大方谈钱",
-      "url": "https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/66ed1e69dbf9bb012f843e39",
-      "language": "zh",
-      "category": "business"
-    },
-    {
-      "id": "finance-135",
-      "name": "投资ABC",
-      "url": "https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/64b0bfde585daadfc82f3b12",
-      "language": "zh",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-136",
-      "name": "巴黎能源人",
-      "url": "https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/64e11ce678dbd2e1bf35b502",
-      "language": "zh",
-      "category": "business"
+      "id": "news-066",
+      "name": "Public Notice",
+      "url": "https://www.publicnotice.co/feed",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-137",
-      "name": "虫虫说电力改革",
-      "url": "https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/61cb01e6f2bb50cf01cf2af5",
-      "language": "zh",
-      "category": "business"
+      "id": "news-067",
+      "name": "Marketing Brew",
+      "url": "https://www.marketingbrew.com/feed.xml",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-138",
-      "name": "风险密码 · Eric的金融x保险深度对话",
-      "url": "https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/69e0f0abb8ecddaf611f621a",
-      "language": "zh",
-      "category": "business"
+      "id": "news-068",
+      "name": "Platformer",
+      "url": "https://www.platformer.news/rss/",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-139",
-      "name": "Visual Capitalist",
-      "url": "https://www.visualcapitalist.com/feed/",
+      "id": "news-069",
+      "name": "The Status Kuo",
+      "url": "https://statuskuo.substack.com/feed",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-140",
-      "name": "经济观察网",
-      "url": "https://www.eeo.com.cn/rss.xml",
-      "language": "zh",
-      "category": "business"
+      "id": "news-070",
+      "name": "Slow Boring",
+      "url": "https://www.slowboring.com/feed",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-141",
-      "name": "Marginal REVOLUTION",
-      "url": "https://marginalrevolution.com/feed",
+      "id": "news-071",
+      "name": "Street Fight",
+      "url": "https://streetfightmag.com/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-142",
-      "name": "US Top News and Analysis",
-      "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+      "id": "news-072",
+      "name": "Garry's List",
+      "url": "https://garryslist.org/posts/feed",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-143",
-      "name": "ChinaTalk",
-      "url": "https://www.chinatalk.media/feed",
+      "id": "news-073",
+      "name": "Digital Content Next",
+      "url": "https://digitalcontentnext.org/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-144",
-      "name": "A Wealth of Common Sense",
-      "url": "https://awealthofcommonsense.com/feed/",
+      "id": "news-074",
+      "name": "CalMatters",
+      "url": "https://calmatters.org/?feed=rss2&cat=-34464",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-145",
-      "name": "Liberty Street Economics",
-      "url": "https://libertystreeteconomics.newyorkfed.org/feed/",
+      "id": "news-075",
+      "name": "Simon Owens's Media Newsletter",
+      "url": "https://simonowens.substack.com/feed",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-146",
-      "name": "Noahpinion",
-      "url": "https://www.noahpinion.blog/feed",
+      "id": "news-076",
+      "name": "Media Nation",
+      "url": "https://dankennedy.net/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-147",
-      "name": "Stocktwits News Feed",
-      "url": "https://stocktwits.com/sitemap/rss_feed.xml",
+      "id": "news-077",
+      "name": "The Fix",
+      "url": "https://thefix.media/rss/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-148",
-      "name": "Chartbook",
-      "url": "https://adamtooze.substack.com/feed",
+      "id": "news-078",
+      "name": "CT Mirror",
+      "url": "https://ctmirror.org/?feed=rss2&cat=-54158",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-149",
-      "name": "經濟日報：不僅新聞速度 更有脈絡深度",
-      "url": "https://money.udn.com/rssfeed/news/1001/5591?ch=money",
-      "language": "zh",
-      "category": "business"
+      "id": "news-079",
+      "name": "Behind the Craft",
+      "url": "https://creatoreconomy.so/feed",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-150",
-      "name": "Wolf Street",
-      "url": "https://wolfstreet.com/feed/",
+      "id": "news-080",
+      "name": "The Browser",
+      "url": "https://thebrowser.com/free/rss/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-151",
-      "name": "Econbrowser",
-      "url": "https://econbrowser.com/feed",
+      "id": "news-081",
+      "name": "The Latest",
+      "url": "https://freedom.press/issues/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-152",
-      "name": "Musings on Markets",
-      "url": "https://aswathdamodaran.blogspot.com/rss.xml",
+      "id": "news-082",
+      "name": "The Texas Tribune",
+      "url": "https://feeds.texastribune.org/feeds/main/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-153",
-      "name": "📈 TKer by Sam Ro",
-      "url": "https://www.tker.co/feed",
+      "id": "news-083",
+      "name": "Chalkbeat",
+      "url": "https://www.chalkbeat.org/arc/outboundfeeds/rss/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-154",
-      "name": "MBI Deep Dives",
-      "url": "https://www.mbi-deepdives.com/rss/",
+      "id": "news-084",
+      "name": "Minnesota Reformer",
+      "url": "https://minnesotareformer.com/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-155",
-      "name": "Alpha Architect",
-      "url": "https://alphaarchitect.com/feed/",
+      "id": "news-085",
+      "name": "Full Fact",
+      "url": "https://fullfact.org/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-156",
-      "name": "Bankless News, Research and Analysis",
-      "url": "https://www.bankless.com/rss/feed",
+      "id": "news-086",
+      "name": "Sinification",
+      "url": "https://www.sinification.org/feed",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-157",
-      "name": "Klement on Investing",
-      "url": "https://klementoninvesting.substack.com/feed",
+      "id": "news-087",
+      "name": "User Mag",
+      "url": "https://www.usermag.co/feed",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-158",
-      "name": "FRB: Speeches",
-      "url": "https://www.federalreserve.gov/feeds/speeches.xml",
-      "language": "en",
-      "category": "business"
+      "id": "news-088",
+      "name": "财新网 · 首页新闻",
+      "url": "https://rsshub.bestblogs.dev/caixin/article",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-159",
-      "name": "Net Interest",
-      "url": "https://www.netinterest.co/feed",
+      "id": "news-089",
+      "name": "American Press Institute",
+      "url": "https://americanpressinstitute.org/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-160",
-      "name": "Doomberg",
-      "url": "https://newsletter.doomberg.com/feed",
+      "id": "news-090",
+      "name": "Grist",
+      "url": "https://grist.org/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-161",
-      "name": "SSIR Blog",
-      "url": "https://ssir.org/blog/rss",
+      "id": "news-091",
+      "name": "Local News Shortage Leads to $1.1 Billion in Extra Borrowing Costs for Local Governments and Taxpayers - American Journalism Project",
+      "url": "https://www.theajp.org/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-162",
-      "name": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/rssfeedsdefault.cms",
+      "id": "news-092",
+      "name": "TLDR RSS Feed",
+      "url": "https://tldr.tech/api/rss/tech",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-163",
-      "name": "Sitewide RSS Feed",
-      "url": "https://www.ark-invest.com/feed",
+      "id": "news-093",
+      "name": "Rest of World",
+      "url": "https://restofworld.org/feed/latest",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-164",
-      "name": "Behind the Balance Sheet",
-      "url": "https://behindthebalancesheet.substack.com/feed",
+      "id": "news-094",
+      "name": "The City Reporter",
+      "url": "https://www.thecityreporter.nyc/?feed=rss2&cat=-1593",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-165",
-      "name": "Of Dollars And Data",
-      "url": "https://ofdollarsanddata.com/feed/",
+      "id": "news-095",
+      "name": "The Maine Monitor",
+      "url": "https://themainemonitor.org/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-166",
-      "name": "The Irrelevant Investor",
-      "url": "https://rss.beehiiv.com/feeds/BJES4OT2HF.xml",
+      "id": "news-096",
+      "name": "The Long Game with Jake Sullivan & Jon Finer",
+      "url": "https://thelonggame.substack.com/feed",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-167",
-      "name": "The Generalist",
-      "url": "https://www.generalist.com/feed",
+      "id": "news-097",
+      "name": "Link in Bio",
+      "url": "https://www.milkkarten.net/feed",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-168",
-      "name": "Clever Dude Personal Finance & Money",
-      "url": "https://www.cleverdude.com/feed/",
+      "id": "news-098",
+      "name": "On Substack",
+      "url": "https://on.substack.com/feed",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-169",
-      "name": "FRB: Press Release - All Releases",
-      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "id": "news-099",
+      "name": "YouTube Official Blog",
+      "url": "https://blog.youtube/rss/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-170",
-      "name": "TSOH Investment Research (Alex Morris)",
-      "url": "https://thescienceofhitting.com/feed",
+      "id": "news-100",
+      "name": "Wisconsin Watch",
+      "url": "https://wisconsinwatch.org/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-171",
-      "name": "The Overshoot",
-      "url": "https://theovershoot.co/feed",
+      "id": "news-101",
+      "name": "Science Media Centre",
+      "url": "https://www.sciencemediacentre.org/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-172",
-      "name": "UncoverAlpha",
-      "url": "https://www.uncoveralpha.com/feed",
-      "language": "en",
-      "category": "business"
+      "id": "news-102",
+      "name": "BBC 中文",
+      "url": "https://feeds.bbci.co.uk/zhongwen/simp/rss.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-173",
-      "name": "Phenomenal World",
-      "url": "https://phenomenalworld.org/feed/",
+      "id": "news-103",
+      "name": "MendoLocal.News",
+      "url": "https://www.mendolocal.news/rss/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-174",
-      "name": "Recent VoxEU Content",
-      "url": "https://cepr.org/rss/vox-content",
+      "id": "news-104",
+      "name": "RJI",
+      "url": "https://rjionline.org/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-175",
-      "name": "Monevator",
-      "url": "https://monevator.com/feed/",
+      "id": "news-105",
+      "name": "inewsource",
+      "url": "https://inewsource.org/?feed=rss2&cat=-801",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-176",
-      "name": "Citrini Research",
-      "url": "https://www.citriniresearch.com/feed",
+      "id": "news-106",
+      "name": "Inside Climate News · Politics & Policy",
+      "url": "https://insideclimatenews.org/category/politics-policy/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-177",
-      "name": "The Transcript",
-      "url": "https://thetranscript.substack.com/feed",
-      "language": "en",
-      "category": "business"
+      "id": "news-107",
+      "name": "灼見名家",
+      "url": "https://www.master-insight.com/feed",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-178",
-      "name": "FRED Blog",
-      "url": "https://fredblog.stlouisfed.org/feed/",
+      "id": "news-108",
+      "name": "BBC News · Top Stories",
+      "url": "https://feeds.bbci.co.uk/news/rss.xml",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-179",
-      "name": "The Bear Cave",
-      "url": "https://thebearcave.substack.com/feed",
+      "id": "news-109",
+      "name": "The Trace",
+      "url": "https://www.thetrace.org/?feed=atom&cat=-14125",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-180",
-      "name": "Reinsurance News",
-      "url": "https://www.reinsurancene.ws/feed/",
+      "id": "news-110",
+      "name": "High Country News",
+      "url": "https://www.hcn.org/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-181",
-      "name": "Tax Foundation",
-      "url": "https://taxfoundation.org/feed/",
+      "id": "news-111",
+      "name": "The 19th",
+      "url": "https://19thnews.org/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-182",
-      "name": "MacroMicro 財經M平方",
-      "url": "https://www.macromicro.me/feed",
-      "language": "zh",
-      "category": "business"
+      "id": "news-112",
+      "name": "The Lens",
+      "url": "https://thelensnola.org/?feed=rss2&cat=-2728",
+      "language": "en",
+      "category": "news"
     },
     {
-      "id": "finance-183",
-      "name": "Money Crashers",
-      "url": "https://www.moneycrashers.com/feed/",
+      "id": "news-113",
+      "name": "Today in Tabs",
+      "url": "https://rss.beehiiv.com/feeds/ZRiesnGI0u.xml",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-184",
-      "name": "Global News · Money",
-      "url": "https://globalnews.ca/category/money/feed/",
+      "id": "news-114",
+      "name": "Top Stories",
+      "url": "https://www.abc.net.au/news/feed/45910/rss.xml",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-185",
-      "name": "Capital Gains",
-      "url": "https://rss.beehiiv.com/feeds/JyXsSUwlAE.xml",
+      "id": "news-115",
+      "name": "Investigate Midwest",
+      "url": "https://www.investigatemidwest.org/rss/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-186",
-      "name": "arXiv 交易与市场微观结构",
-      "url": "https://rss.arxiv.org/rss/q-fin.TR",
+      "id": "news-116",
+      "name": "VTDigger · Education",
+      "url": "https://vtdigger.org/category/education/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-187",
-      "name": "Novel Investor",
-      "url": "https://novelinvestor.com/feed",
+      "id": "news-117",
+      "name": "LSE British Politics",
+      "url": "https://blogs.lse.ac.uk/politicsandpolicy/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-188",
-      "name": "Financial Freedom Countdown",
-      "url": "https://financialfreedomcountdown.com/feed/",
+      "id": "news-118",
+      "name": "New Mandala",
+      "url": "https://www.newmandala.org/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-189",
-      "name": "Artemis",
-      "url": "https://www.artemis.bm/feed/",
-      "language": "en",
-      "category": "business"
+      "id": "news-119",
+      "name": "Documented 中文",
+      "url": "https://documentedny.com/category/chinese-community-chinese-language/feed/",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-190",
-      "name": "Current Federal Tax Developments",
-      "url": "https://www.currentfederaltaxdevelopments.com/blog?format=rss",
+      "id": "news-120",
+      "name": "Tell Me How This Ends",
+      "url": "https://chrisbray.substack.com/feed",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-191",
-      "name": "BMPI",
-      "url": "https://www.bmpi.dev/index.xml",
+      "id": "news-121",
+      "name": "Creator Science",
+      "url": "https://creatorscience.com/rss/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-192",
-      "name": "Don't Mess With Taxes",
-      "url": "https://dontmesswithtaxes.com/feed/",
+      "id": "news-122",
+      "name": "Better News",
+      "url": "https://betternews.org/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-193",
-      "name": "鉅亨網",
-      "url": "https://news.cnyes.com/rss/v1/news/category/headline",
+      "id": "news-123",
+      "name": "星島頭條網",
+      "url": "https://www.stheadline.com/rss",
       "language": "zh",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-194",
-      "name": "Collaborative Fund",
-      "url": "https://collabfund.com/feed",
+      "id": "news-124",
+      "name": "MediaVoices",
+      "url": "https://voices.media/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-195",
-      "name": "The Macro Compass",
-      "url": "https://themacrocompass.substack.com/feed",
+      "id": "news-125",
+      "name": "LION Publishers",
+      "url": "https://lionpublishers.com/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-196",
-      "name": "Resolution Foundation",
-      "url": "https://www.resolutionfoundation.org/feed/",
+      "id": "news-126",
+      "name": "Technopolitik | Technology Geopolitics from an Indian Lens",
+      "url": "https://hightechir.substack.com/feed",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-197",
-      "name": "Julian Jessop",
-      "url": "https://julianhjessop.substack.com/feed",
+      "id": "news-127",
+      "name": "newsroom",
+      "url": "https://newsroom.snap.com/feed",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-198",
-      "name": "The Macro Insight",
-      "url": "https://macroinsight360.substack.com/feed",
+      "id": "news-128",
+      "name": "Democracy for Sale",
+      "url": "https://democracyforsale.substack.com/feed",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-199",
-      "name": "Belanger Trading Squawk",
-      "url": "https://belangertrading.substack.com/feed",
+      "id": "news-129",
+      "name": "Dave Levinthal",
+      "url": "https://davelevinthal.substack.com/feed",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-200",
-      "name": "The Capitalist",
-      "url": "https://www.thecapitalistmag.com/feed",
+      "id": "news-130",
+      "name": "NEWSGIRLS",
+      "url": "https://newsgirls.substack.com/feed",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-201",
-      "name": "Groww Digest",
-      "url": "https://digest.groww.in/feed",
+      "id": "news-131",
+      "name": "Nieman Reports",
+      "url": "https://niemanreports.org/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-202",
-      "name": "The Central Banks' Watcher",
-      "url": "https://gianlucabenigno.substack.com/feed",
+      "id": "news-132",
+      "name": "Original Journalism from OpenSecrets News",
+      "url": "https://www.opensecrets.org/news/feed",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-203",
-      "name": "The Best Interest",
-      "url": "https://bestinterest.blog/feed/",
+      "id": "news-133",
+      "name": "The Markup",
+      "url": "https://themarkup.org/feeds/rss.xml",
       "language": "en",
-      "category": "business"
-    },
-    {
-      "id": "finance-204",
-      "name": "Michael 的美股研究",
-      "url": "https://michaelmchang.substack.com/feed",
-      "language": "zh",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-205",
-      "name": "Sherwood News | RSS Feed",
-      "url": "https://sherwood.news/rss.xml",
+      "id": "news-134",
+      "name": "Harper's Magazine",
+      "url": "https://harpers.org/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-206",
-      "name": "Wealth & Worth",
-      "url": "https://yourfinancegirl.substack.com/feed",
+      "id": "news-135",
+      "name": "Anticipating the Unintended",
+      "url": "https://publicpolicy.substack.com/feed",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-207",
-      "name": "The Daily Brief by Zerodha",
-      "url": "https://thedailybrief.zerodha.com/feed",
+      "id": "news-136",
+      "name": "The Media Today – Columbia Journalism Review",
+      "url": "https://www.cjr.org/the_media_today/feed",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-208",
-      "name": "The Tax Adviser",
-      "url": "https://www.thetaxadviser.com/feed/",
+      "id": "news-137",
+      "name": "Governance Matters",
+      "url": "https://davidmclaughlin2025.substack.com/feed",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-209",
-      "name": "Simon Wren-Lewis",
-      "url": "https://sjwrenlewis.substack.com/feed",
+      "id": "news-138",
+      "name": "The Effective State",
+      "url": "https://theeffectivestate.substack.com/feed",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-210",
-      "name": "Platypus Economics",
-      "url": "https://newsletter.platypuseconomics.com/feed",
+      "id": "news-139",
+      "name": "yahoo.com/news Top Stories",
+      "url": "https://news.yahoo.com/rss/topstories",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-211",
-      "name": "The Finance Buff",
-      "url": "https://thefinancebuff.com/feed",
-      "language": "en",
-      "category": "business"
+      "id": "news-140",
+      "name": "浙江日报",
+      "url": "https://rsshub.bestblogs.dev/zjol/paper/zjrb",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-212",
-      "name": "Macroeconomic Policy Nexus · Ample Reserves",
-      "url": "https://macroeconomicpolicynexus.substack.com/feed?tag=ample-reserves",
+      "id": "news-141",
+      "name": "The Journalist's Resource",
+      "url": "https://journalistsresource.org/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-213",
-      "name": "Infrastructure Capital’s Substack",
-      "url": "https://infrastructurecapital.substack.com/feed",
+      "id": "news-142",
+      "name": "Storybench",
+      "url": "https://www.storybench.org/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-214",
-      "name": "BIS 金融稳定学院",
-      "url": "https://www.bis.org/doclist/bis_fsi_publs.rss",
+      "id": "news-143",
+      "name": "Reuters Institute for the Study of Journalism",
+      "url": "https://reutersinstitute.politics.ox.ac.uk/rss.xml",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-215",
-      "name": "Hussman Funds",
-      "url": "https://www.hussmanfunds.com/feed/",
+      "id": "news-144",
+      "name": "The Watchdog · News",
+      "url": "https://www.thewatchdog.ca/tag/news/rss/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-216",
-      "name": "Markus' Academy",
-      "url": "https://markusacademy.substack.com/feed",
+      "id": "news-145",
+      "name": "Geopolitical Insight",
+      "url": "https://geopoliticalinsight.substack.com/feed",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-217",
-      "name": "Bitfinex Blog",
-      "url": "https://blog.bitfinex.com/feed/",
+      "id": "news-146",
+      "name": "Expana",
+      "url": "https://www.expanamarkets.com/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-218",
-      "name": "Apricitas Economics",
-      "url": "https://www.apricitas.io/feed",
+      "id": "news-147",
+      "name": "Knight Lab Studio",
+      "url": "https://studio.knightlab.com/feed.xml",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-219",
-      "name": "The White Coat Investor – Investing & Personal Finance for Doctors",
-      "url": "https://www.whitecoatinvestor.com/feed/",
+      "id": "news-148",
+      "name": "News Revenue Hub",
+      "url": "https://fundjournalism.org/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-220",
-      "name": "Kitces · Weekend Reading for Financial Planners",
-      "url": "https://feeds.kitces.com/KitcesNerdsEyeView/tag/Weekend%20Reading",
+      "id": "news-149",
+      "name": "Injustice Watch",
+      "url": "https://www.injusticewatch.org/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-221",
-      "name": "Head Start by InCred Money",
-      "url": "https://headsstart.substack.com/feed",
+      "id": "news-150",
+      "name": "Pursuit Magazine",
+      "url": "https://pursuitmag.com/?feed=rss2&cat=-1230",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-222",
-      "name": "The BondEconomics Newsletter",
-      "url": "https://bondeconomics.substack.com/feed",
+      "id": "news-151",
+      "name": "欧洲数据保护委员会 · EDPB News",
+      "url": "https://www.edpb.europa.eu/feed/news_en",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-223",
-      "name": "Alea Research",
-      "url": "https://alearesearch.substack.com/feed",
+      "id": "news-152",
+      "name": "Caribbean Journalism",
+      "url": "https://wesleygibbings.blogspot.com/feeds/posts/default?alt=rss",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-224",
-      "name": "Barbara Friedberg",
-      "url": "https://barbarafriedbergpersonalfinance.com/feed/",
+      "id": "news-153",
+      "name": "News/Media Alliance · Press Releases",
+      "url": "https://www.newsmediaalliance.org/category/press-releases/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-225",
-      "name": "Mission Economics by Mariana Mazzucato",
-      "url": "https://marianamazzucato.substack.com/feed",
+      "id": "news-154",
+      "name": "Asia Research News",
+      "url": "https://www.asiaresearchnews.com/rss.xml",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-226",
-      "name": "National Institute of Economic and Social Research",
-      "url": "https://niesr.ac.uk/feed",
+      "id": "news-155",
+      "name": "Data & Society",
+      "url": "https://datasociety.net/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-227",
-      "name": "Boomer & Echo",
-      "url": "https://feeds.feedburner.com/BoomerEcho",
+      "id": "news-156",
+      "name": "FT Magazine",
+      "url": "https://www.ft.com/magazine?format=rss",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-228",
-      "name": "RIA Blog",
-      "url": "https://blog.acadviser.com/rss.xml",
+      "id": "news-157",
+      "name": "Marketing Dive - Latest News",
+      "url": "https://www.marketingdive.com/feeds/news/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-229",
-      "name": "SavingAdvice.com Blog",
-      "url": "https://www.savingadvice.com/feed/",
+      "id": "news-158",
+      "name": "Social Media Today - Latest News",
+      "url": "https://www.socialmediatoday.com/feeds/news/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-230",
-      "name": "Federal Reserve Bank of San Francisco",
-      "url": "https://www.frbsf.org/feed/",
+      "id": "news-159",
+      "name": "De Facto Journalism Co-op · Newsletters",
+      "url": "https://www.defactomedia.ca/tag/newsletters/rss/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-231",
-      "name": "FT Alphaville",
-      "url": "https://ftav.substack.com/feed",
-      "language": "en",
-      "category": "business"
+      "id": "news-160",
+      "name": "澎湃 · 澎湃明查",
+      "url": "https://rsshub.bestblogs.dev/thepaper/list/122904",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-232",
-      "name": "Dividend Power",
-      "url": "https://www.dividendpower.org/feed/",
-      "language": "en",
-      "category": "business"
+      "id": "news-161",
+      "name": "CCTV 新闻联播",
+      "url": "https://rsshub.bestblogs.dev/cctv/xwlb",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-233",
-      "name": "Joe Kaye Research",
-      "url": "https://joekayeresearch.com/feed",
+      "id": "news-162",
+      "name": "DUNIA",
+      "url": "https://dunia-asia.org/rss/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-234",
-      "name": "Personal Finance Club",
-      "url": "https://personalfinanceclub.com/feed/",
+      "id": "news-163",
+      "name": "Karl's Notes",
+      "url": "https://www.karlsnotes.com/rss/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-235",
-      "name": "Hidden Gems Investing",
-      "url": "https://www.hiddengemsinvesting.com/feed",
+      "id": "news-164",
+      "name": "Poynter",
+      "url": "https://www.poynter.org/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-236",
-      "name": "Bank of England",
-      "url": "https://www.bankofengland.co.uk/rss/news",
+      "id": "news-165",
+      "name": "Press Gazette",
+      "url": "https://pressgazette.co.uk/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-237",
-      "name": "Chubb",
-      "url": "https://investors.chubb.com/rss/pressrelease.aspx",
+      "id": "news-166",
+      "name": "We Are Social Global",
+      "url": "https://wearesocial.com/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-238",
-      "name": "Coinstack",
-      "url": "https://coinstack.substack.com/feed",
+      "id": "news-167",
+      "name": "Blog – Delayed Gratification",
+      "url": "https://www.slow-journalism.com/blog/feed",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-239",
-      "name": "Full Signal by Max Avery",
-      "url": "https://maxavery.substack.com/feed",
+      "id": "news-168",
+      "name": "Free Press Fail · News",
+      "url": "https://www.freepressfail.com/category/latest/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-240",
-      "name": "Insights by Beat The Street",
-      "url": "https://insightsbybeatthestreet.substack.com/feed",
+      "id": "news-169",
+      "name": "Better Govs",
+      "url": "https://bettergovs.org/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-241",
-      "name": "Interop Markets",
-      "url": "https://interopmarkets.substack.com/feed",
+      "id": "news-170",
+      "name": "Investigative Reporting Workshop",
+      "url": "https://investigativereportingworkshop.org/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-242",
-      "name": "Mind Over Markets by Zerodha Varsity",
-      "url": "https://zerodhavarsity.substack.com/feed",
+      "id": "news-171",
+      "name": "NPR Health News",
+      "url": "https://feeds.npr.org/1128/rss.xml",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-243",
-      "name": "Rule Investment Newesletter",
-      "url": "https://realrickrule.substack.com/feed",
+      "id": "news-172",
+      "name": "Rappler · Investigative",
+      "url": "https://www.rappler.com/newsbreak/investigative/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-244",
-      "name": "Seyi's Investing Journal",
-      "url": "https://investingjournalbyseyi.substack.com/feed",
+      "id": "news-173",
+      "name": "The Fund for Investigative Journalism",
+      "url": "https://fij.org/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-245",
-      "name": "Unusualwhales Newsletter",
-      "url": "https://unusualwhales.substack.com/feed",
-      "language": "en",
-      "category": "business"
+      "id": "news-174",
+      "name": "中国网信网 · 网信发布",
+      "url": "https://rsshub.bestblogs.dev/gov/cac/wxzw/wxfb",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-246",
-      "name": "VeradiVerdict",
-      "url": "https://www.veradiverdict.com/feed",
+      "id": "news-175",
+      "name": "\"when:24h site:apnews.com\" - Google News",
+      "url": "https://news.google.com/rss/search?q=when:24h+site:apnews.com&hl=en-US&gl=US&ceid=US:en",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-247",
-      "name": "Bitcoin Optech",
-      "url": "https://bitcoinops.org/feed.xml",
+      "id": "news-176",
+      "name": "\"when:24h site:cnn.com\" - Google News",
+      "url": "https://news.google.com/rss/search?q=when:24h+site:cnn.com&hl=en-US&gl=US&ceid=US:en",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-248",
-      "name": "Alezor Research",
-      "url": "https://access.alezor-research.com/rss/",
+      "id": "news-177",
+      "name": "\"when:24h site:reuters.com\" - Google News",
+      "url": "https://news.google.com/rss/search?q=when:24h+site:reuters.com&hl=en-US&gl=US&ceid=US:en",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-249",
-      "name": "Beyond Passive Investing",
-      "url": "https://beyondpassive.substack.com/feed",
+      "id": "news-178",
+      "name": "CBC | Top Stories News",
+      "url": "https://www.cbc.ca/webfeed/rss/rss-topstories",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-250",
-      "name": "Carlos Chavez",
-      "url": "https://carloschavezp29.substack.com/feed",
+      "id": "news-179",
+      "name": "Decoder Ring (Slate)",
+      "url": "https://feeds.acast.com/public/shows/696572d375c092ac4e159c27",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-251",
-      "name": "Econofact",
-      "url": "https://econofact.org/feed",
+      "id": "news-180",
+      "name": "Deutsche Welle",
+      "url": "https://rss.dw.com/rdf/rss-en-all",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-252",
-      "name": "General Situations & Co.",
-      "url": "https://generalsituations.substack.com/feed",
+      "id": "news-181",
+      "name": "Eating Policy",
+      "url": "https://www.eatingpolicy.com/feed",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-253",
-      "name": "Odd Lots (Bloomberg)",
-      "url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/982f5071-765c-403d-969d-ae27003a8d83/podcast.rss",
+      "id": "news-182",
+      "name": "European Journalism Observatory – EJO",
+      "url": "https://en.ejo.ch/feed",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-254",
-      "name": "The College Investor",
-      "url": "https://thecollegeinvestor.com/feed/",
+      "id": "news-183",
+      "name": "Finance & economics",
+      "url": "https://www.economist.com/rss/finance_and_economics_rss.xml",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-255",
-      "name": "Vitor Constancio’s MacroViews",
-      "url": "https://vconstancio.substack.com/feed",
+      "id": "news-184",
+      "name": "Financial Times - Home",
+      "url": "https://www.ft.com/rss/home",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-256",
-      "name": "Afford Anything",
-      "url": "https://affordanything.com/feed/",
+      "id": "news-185",
+      "name": "Inside-Out, political commentary from Philip Stephens",
+      "url": "https://philipstephens.substack.com/feed",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-257",
-      "name": "Business Breakdowns",
-      "url": "https://feeds.megaphone.fm/breakdowns",
+      "id": "news-186",
+      "name": "Invisible Threads · Georgetown",
+      "url": "https://katewoodsome.substack.com/feed?tag=georgetown",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-258",
-      "name": "China Banking News",
-      "url": "https://www.chinabankingnews.com/feed",
+      "id": "news-187",
+      "name": "Media Helping Media",
+      "url": "https://mediahelpingmedia.org/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-259",
-      "name": "Financial Samurai",
-      "url": "https://www.financialsamurai.com/feed/",
+      "id": "news-188",
+      "name": "News - NYU Journalism",
+      "url": "https://journalism.nyu.edu/about-us/news/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-260",
-      "name": "Merkor Research",
-      "url": "https://merkorresearch.substack.com/feed",
+      "id": "news-189",
+      "name": "NHS England News",
+      "url": "https://www.england.nhs.uk/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-261",
-      "name": "Modern Value Investing",
-      "url": "https://modernvalueinvesting.substack.com/feed",
+      "id": "news-190",
+      "name": "Online Journalism Blog",
+      "url": "https://onlinejournalismblog.com/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-262",
-      "name": "Money Tips Money Hacks",
-      "url": "https://www.moneytipsmoneyhacks.com/feed",
+      "id": "news-191",
+      "name": "Robb Montgomery",
+      "url": "https://robbmontgomery.com/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-263",
-      "name": "Planet Money (NPR)",
-      "url": "https://feeds.npr.org/510289/podcast.xml",
+      "id": "news-192",
+      "name": "Sky News - World",
+      "url": "https://feeds.skynews.com/feeds/rss/world.xml",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-264",
-      "name": "A Long Time in Finance",
-      "url": "https://alongtimeinfinance.substack.com/feed",
+      "id": "news-193",
+      "name": "The Editor's Desk",
+      "url": "https://editdesk.wordpress.com/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-265",
-      "name": "APRA",
-      "url": "https://www.apra.gov.au/rss.xml",
+      "id": "news-194",
+      "name": "Throughline (NPR)",
+      "url": "https://feeds.npr.org/510333/podcast.xml",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-266",
-      "name": "BG2Pod",
-      "url": "https://anchor.fm/s/f06c2370/podcast/rss",
+      "id": "news-195",
+      "name": "Top stories - Google News",
+      "url": "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-267",
-      "name": "Bitcoin Core Announcements",
-      "url": "https://bitcoincore.org/en/announcements.xml",
+      "id": "news-196",
+      "name": "Undark Magazine",
+      "url": "https://undark.org/feed/",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-268",
-      "name": "Blockware Intelligence Newsletter",
-      "url": "https://newsletter.blockwareintelligence.com/feed",
+      "id": "news-197",
+      "name": "WSJ.com: World News",
+      "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-269",
-      "name": "Bridgewater Research & Insights",
-      "url": "https://www.bridgewater.com/research-and-insights.rss",
-      "language": "en",
-      "category": "business"
+      "id": "news-198",
+      "name": "纽约时报中文网",
+      "url": "https://rsshub.bestblogs.dev/nytimes/zh-hans",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-270",
-      "name": "Capital Allocators",
-      "url": "https://rss.libsyn.com/shows/94820/destinations/482814.xml",
-      "language": "en",
-      "category": "business"
+      "id": "news-199",
+      "name": "人民日报",
+      "url": "https://wechat2rss.bestblogs.dev/feed/492cbcab81fba00ffe2d16199c2170f8c1830bb3.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-271",
-      "name": "East8’s Newsletter · 五仁随笔",
-      "url": "https://east8.substack.com/feed?section=621",
+      "id": "news-200",
+      "name": "央视网",
+      "url": "https://wechat2rss.bestblogs.dev/feed/d2731f73d40fb0b4bac0536080ba43203d96134e.xml",
       "language": "zh",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-272",
-      "name": "EconTalk",
-      "url": "https://feeds.simplecast.com/wgl4xEgL",
-      "language": "en",
-      "category": "business"
+      "id": "news-201",
+      "name": "南方周末",
+      "url": "https://wechat2rss.bestblogs.dev/feed/eeb58b367f5515e9e3b56a8517aac4f7a71ce821.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-273",
-      "name": "Energy-Storage.news",
-      "url": "https://www.energy-storage.news/feed/",
-      "language": "en",
-      "category": "business"
+      "id": "news-202",
+      "name": "新周刊",
+      "url": "https://wechat2rss.bestblogs.dev/feed/caded2232a667e519168abd292ed0784d1442c69.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-274",
-      "name": "enRICHed with Your Rich BFF",
-      "url": "https://yourrichbff.substack.com/feed",
-      "language": "en",
-      "category": "business"
+      "id": "news-203",
+      "name": "凤凰网",
+      "url": "https://wechat2rss.bestblogs.dev/feed/884b4351f91518b48d4e763d4afe94eee728966b.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-275",
-      "name": "Epic Retirement UK",
-      "url": "https://uk.epicretirement.net/feed",
-      "language": "en",
-      "category": "business"
+      "id": "news-204",
+      "name": "虎嗅APP",
+      "url": "https://wechat2rss.bestblogs.dev/feed/804d04874a3bbfce3cdc4ad0a0b5520943b9f551.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-276",
-      "name": "FINMA",
-      "url": "https://www.finma.ch/en/rss/news/",
-      "language": "en",
-      "category": "business"
+      "id": "news-205",
+      "name": "新华社",
+      "url": "https://wechat2rss.bestblogs.dev/feed/6671f30c6010d2efdd1338836e6063748b5f1e0e.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-277",
-      "name": "Fintech Business Weekly",
-      "url": "https://fintechbusinessweekly.substack.com/feed",
-      "language": "en",
-      "category": "business"
+      "id": "news-206",
+      "name": "人物",
+      "url": "https://wechat2rss.bestblogs.dev/feed/ffd27daeb694ea7d39b113aa143deb3669d4a4a4.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-278",
-      "name": "Grid Status Exports",
-      "url": "https://blog.gridstatus.io/rss/",
-      "language": "en",
-      "category": "business"
+      "id": "news-207",
+      "name": "人民网",
+      "url": "https://wechat2rss.bestblogs.dev/feed/5fd28dd56817044bc6bca1fda2babf1aab34c2ea.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-279",
-      "name": "Hump 🐪 Days",
-      "url": "https://humpdays.substack.com/feed",
-      "language": "en",
-      "category": "business"
+      "id": "news-208",
+      "name": "央视新闻",
+      "url": "https://wechat2rss.bestblogs.dev/feed/3ab1b6ca312f460cef0a80a0e2dd757c6104dd46.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-280",
-      "name": "Invest Like the Best with Patrick O'Shaughnessy",
-      "url": "https://feeds.megaphone.fm/CLS2859450455",
-      "language": "en",
-      "category": "business"
+      "id": "news-209",
+      "name": "21世纪经济报道",
+      "url": "https://wechat2rss.bestblogs.dev/feed/c6a39cae0e7e0979ed9f2eece16695c5f664f147.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-281",
-      "name": "Investigative Economics · Macroeconomics",
-      "url": "https://www.investigativeeconomics.org/feed?tag=macroeconomics",
-      "language": "en",
-      "category": "business"
+      "id": "news-210",
+      "name": "中国新闻周刊",
+      "url": "https://wechat2rss.bestblogs.dev/feed/d54b08f4e62345d5516c26fbff3de9e499f18cfb.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-282",
-      "name": "Investing.com",
-      "url": "https://www.investing.com/rss/news.rss",
-      "language": "en",
-      "category": "business"
+      "id": "news-211",
+      "name": "环球时报",
+      "url": "https://wechat2rss.bestblogs.dev/feed/9a99611016a68f3d04407bbbd5f6ace3d00fda11.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-283",
-      "name": "J.P. Morgan Making Sense",
-      "url": "https://feed.podbean.com/marketmatters/feed.xml",
-      "language": "en",
-      "category": "business"
+      "id": "news-212",
+      "name": "雷峰网",
+      "url": "https://wechat2rss.bestblogs.dev/feed/5e4d00adff41e5f5b2bd823215c9949e7e678bd5.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-284",
-      "name": "Kairos Research",
-      "url": "https://kairosresearch.substack.com/feed",
-      "language": "en",
-      "category": "business"
+      "id": "news-213",
+      "name": "央广网",
+      "url": "https://wechat2rss.bestblogs.dev/feed/2d579b20439bc8e6bb94a3cac7877425a10c85f3.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-285",
-      "name": "Macro Voices",
-      "url": "https://feeds.feedburner.com/macrovoices",
-      "language": "en",
-      "category": "business"
+      "id": "news-214",
+      "name": "澎湃新闻",
+      "url": "https://wechat2rss.bestblogs.dev/feed/ed85189b22405227e975c12f106949b0b6b6e0a6.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-286",
-      "name": "Making Sense Of Cents",
-      "url": "https://www.makingsenseofcents.com/feed",
-      "language": "en",
-      "category": "business"
+      "id": "news-215",
+      "name": "澎湃思想市场",
+      "url": "https://wechat2rss.bestblogs.dev/feed/96795edb72b7a9580b24e6662c46be99dd9a905a.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-287",
-      "name": "Marketplace",
-      "url": "https://feeds.publicradio.org/public_feeds/marketplace",
-      "language": "en",
-      "category": "business"
+      "id": "news-216",
+      "name": "南风窗",
+      "url": "https://wechat2rss.bestblogs.dev/feed/ae718c0cb66cf853eb83a435dc99341942948878.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-288",
-      "name": "MetLife",
-      "url": "https://investor.metlife.com/rss/pressrelease.aspx",
-      "language": "en",
-      "category": "business"
+      "id": "news-217",
+      "name": "新榜",
+      "url": "https://wechat2rss.bestblogs.dev/feed/16647c855b3c08c6406fb029f3cd9bb826e70d0c.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-289",
-      "name": "Money Box (BBC)",
-      "url": "https://podcasts.files.bbci.co.uk/b006qjnv.rss",
-      "language": "en",
-      "category": "business"
+      "id": "news-218",
+      "name": "一席",
+      "url": "https://wechat2rss.bestblogs.dev/feed/4f8c07cc1c9eee6998b27eb99d7f134778871f0f.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-290",
-      "name": "Money Saving Mom®",
-      "url": "https://moneysavingmom.com/feed/",
-      "language": "en",
-      "category": "business"
+      "id": "news-219",
+      "name": "科普中国",
+      "url": "https://wechat2rss.bestblogs.dev/feed/54afcdd9db381d5e4a9469d08479b34b8a59d78c.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-291",
-      "name": "Money Under 30",
-      "url": "https://www.moneyunder30.com/feed",
-      "language": "en",
-      "category": "business"
+      "id": "news-220",
+      "name": "人民日报评论",
+      "url": "https://wechat2rss.bestblogs.dev/feed/3f9af2e0fa36e1305f82f6c7e482dff731e17de9.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-292",
-      "name": "MoneyMuscle",
-      "url": "https://www.moneymuscle.in/feed",
-      "language": "en",
-      "category": "business"
+      "id": "news-221",
+      "name": "知识分子",
+      "url": "https://wechat2rss.bestblogs.dev/feed/e32f65752d69e5ddab37891db2849a93bde4447b.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-293",
-      "name": "MoneyNing",
-      "url": "https://feeds.feedburner.com/MoneyNing",
-      "language": "en",
-      "category": "business"
+      "id": "news-222",
+      "name": "远川研究所",
+      "url": "https://wechat2rss.bestblogs.dev/feed/fae262a71b2c0f867011d3c40e02bff3272d90df.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-294",
-      "name": "Morgan Housel Podcast",
-      "url": "https://anchor.fm/s/104219ecc/podcast/rss",
-      "language": "en",
-      "category": "business"
+      "id": "news-223",
+      "name": "长安街知事",
+      "url": "https://wechat2rss.bestblogs.dev/feed/f77bc9c4af3ab5b29022e76e695eed7b38151c2d.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-295",
-      "name": "NerdWallet",
-      "url": "https://www.nerdwallet.com/blog/feed/",
-      "language": "en",
-      "category": "business"
+      "id": "news-224",
+      "name": "观察者网",
+      "url": "https://wechat2rss.bestblogs.dev/feed/1d891d631b524c815e99f7da29f780c796f757f5.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-296",
-      "name": "Prime Time",
-      "url": "https://www.primetimers.net/feed",
-      "language": "en",
-      "category": "business"
+      "id": "news-225",
+      "name": "俄罗斯卫星通讯社",
+      "url": "https://wechat2rss.bestblogs.dev/feed/4faa46f45a5bb0fd875192d12880f8f9fafc5e4f.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-297",
-      "name": "Re7 Research",
-      "url": "https://re7research.substack.com/feed",
-      "language": "en",
-      "category": "business"
+      "id": "news-226",
+      "name": "轻松科普站",
+      "url": "https://wechat2rss.bestblogs.dev/feed/b2c1c9d9adb7f7308b55b04ad8f8590b690a3f6e.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-298",
-      "name": "Regulatory Assistance Project",
-      "url": "https://www.raponline.org/feed/",
-      "language": "en",
-      "category": "business"
+      "id": "news-227",
+      "name": "Vista看天下",
+      "url": "https://wechat2rss.bestblogs.dev/feed/133085522fb7a540f694b3d56a02a97c2c2ae0b0.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-299",
-      "name": "RenaissanceRe",
-      "url": "https://investor.renre.com/news-events/press-releases/rss",
-      "language": "en",
-      "category": "business"
+      "id": "news-228",
+      "name": "商务微新闻",
+      "url": "https://wechat2rss.bestblogs.dev/feed/640bba895bd5744afc7d7d509636208a87d9c98e.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-300",
-      "name": "So Money with Farnoosh Torabi",
-      "url": "https://feeds.megaphone.fm/somoney",
-      "language": "en",
-      "category": "business"
+      "id": "news-229",
+      "name": "上海公平贸易",
+      "url": "https://wechat2rss.bestblogs.dev/feed/f24ef9b6850fbd2a7ae000d92dd6db37ea49ebc1.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-301",
-      "name": "Stephen Leeb, PhD > Turbulent Times Investor News",
-      "url": "https://drstephenleebphd.substack.com/feed",
-      "language": "en",
-      "category": "business"
+      "id": "news-230",
+      "name": "视觉志",
+      "url": "https://wechat2rss.bestblogs.dev/feed/bb0910db43f6e7dd5ea9f3a65b34013a746cf163.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-302",
-      "name": "Stripe Economics",
-      "url": "https://www.stripeeconomics.com/feed",
-      "language": "en",
-      "category": "business"
+      "id": "news-231",
+      "name": "合肥产业政策平台",
+      "url": "https://wechat2rss.bestblogs.dev/feed/ffcca5b51b93a06cddd7c9f0399af18fb1594b60.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-303",
-      "name": "The 5-Minute Finance",
-      "url": "https://5minutefinance.substack.com/feed",
-      "language": "en",
-      "category": "business"
+      "id": "news-232",
+      "name": "刚果金锋",
+      "url": "https://wechat2rss.bestblogs.dev/feed/ddcd19bb7f1a47267ce6c0b99cc3ec91e6787a0e.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-304",
-      "name": "The Clark Howard Podcast",
-      "url": "https://feeds.megaphone.fm/clarkhoward",
-      "language": "en",
-      "category": "business"
+      "id": "news-233",
+      "name": "江淮观察",
+      "url": "https://wechat2rss.bestblogs.dev/feed/23cfdb0261d96fa37a23aecea00cdbaea34a0437.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-305",
-      "name": "The Geneva Association",
-      "url": "https://www.genevaassociation.org/rss.xml",
-      "language": "en",
-      "category": "business"
+      "id": "news-234",
+      "name": "新京报",
+      "url": "https://wechat2rss.bestblogs.dev/feed/19549573119e06cfd0e558fd5adc0e1e3c0bea26.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-306",
-      "name": "The Grumpy Economist",
-      "url": "https://www.grumpy-economist.com/feed",
-      "language": "en",
-      "category": "business"
+      "id": "news-235",
+      "name": "caoz的梦呓",
+      "url": "https://wechat2rss.bestblogs.dev/feed/8e2047ef236238b91abf91562b79ef4a1e7ba39d.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-307",
-      "name": "The Indicator from Planet Money",
-      "url": "https://feeds.npr.org/510325/podcast.xml",
-      "language": "en",
-      "category": "business"
+      "id": "news-236",
+      "name": "上海发布",
+      "url": "https://wechat2rss.bestblogs.dev/feed/f31efd214864ee2d8530d6c95fca231fc0cae1c6.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-308",
-      "name": "The Insurance Black Box · Gilts",
-      "url": "https://gordonmaitken.substack.com/feed?tag=gilts",
-      "language": "en",
-      "category": "business"
+      "id": "news-237",
+      "name": "出口管制和制裁",
+      "url": "https://wechat2rss.bestblogs.dev/feed/08514f3b5e5d7e6abbf803cc9b7a970511d1e9b0.xml",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-309",
-      "name": "The Intellectual Investor · Investing",
-      "url": "https://vitaliy.substack.com/feed?section=investing",
+      "id": "news-238",
+      "name": "TED",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCAuUUnT6oDeKwE6v1NGQxug",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-310",
-      "name": "The Long View (Morningstar)",
-      "url": "https://feeds.simplecast.com/5SEwkJYi",
+      "id": "news-239",
+      "name": "Business Insider",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcyq283he07B7_KUX07mmtA",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-311",
-      "name": "The Pomp Letter",
-      "url": "https://pomp.substack.com/feed",
+      "id": "news-240",
+      "name": "ColdFusion",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4QZ_LsYcvcq7qOsOhpAX4A",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-312",
-      "name": "The Price of Risk",
-      "url": "https://thepriceofrisk.substack.com/feed",
+      "id": "news-241",
+      "name": "PBS NewsHour",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6ZFN9Tx6xh-skXCuRHCDpQ",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-313",
-      "name": "The Ramsey Show",
-      "url": "https://daveramsey.libsyn.com/rss",
+      "id": "news-242",
+      "name": "Ed Zitron(@edzitron)",
+      "url": "https://api.xgo.ing/rss/user/a7a716ccadeb4267a409194eab1d73ba",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-314",
-      "name": "The Stacking Benjamins Show",
-      "url": "https://rss.art19.com/stacking-benjamins",
+      "id": "news-243",
+      "name": "Donald J. Trump(@realDonaldTrump)",
+      "url": "https://api.xgo.ing/rss/user/ce1a4a7085c94eada73c95866e4c596b",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-315",
-      "name": "Todd H Baker's Fintech and Banking Blog",
-      "url": "https://toddhbaker.substack.com/feed",
+      "id": "news-244",
+      "name": "BBC Breaking News(@BBCBreaking)",
+      "url": "https://api.xgo.ing/rss/user/527795bf47974f88b6b5da2d3d9a2ca5",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-316",
-      "name": "Well Kept Wallet",
-      "url": "https://wellkeptwallet.com/feed/",
-      "language": "en",
-      "category": "business"
+      "id": "news-245",
+      "name": "RFI 华语 - 法国国际广播电台(@RFI_Cn)",
+      "url": "https://api.xgo.ing/rss/user/879eb06c9a3a492b8feb345d4561492f",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-317",
-      "name": "Wise Bread",
-      "url": "http://feeds.killeraces.com/wisebread",
+      "id": "news-246",
+      "name": "South China Morning Post(@SCMPNews)",
+      "url": "https://api.xgo.ing/rss/user/882ed1cab86c4d86b5ad0f0198d9860d",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-318",
-      "name": "研究工程笔记",
-      "url": "https://timyefi.github.io/feed.xml",
+      "id": "news-247",
+      "name": "自由亚洲电台(@RFA_Chinese)",
+      "url": "https://api.xgo.ing/rss/user/6de5bd38ef644ed2bc8b30c22bc29fb5",
       "language": "zh",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-319",
-      "name": "退休研究室",
-      "url": "https://potawang.substack.com/feed",
+      "id": "news-248",
+      "name": "Sixth Tone(@SixthTone)",
+      "url": "https://api.xgo.ing/rss/user/393c7b60b59e49879f7f757d80b20964",
+      "language": "en",
+      "category": "news"
+    },
+    {
+      "id": "news-249",
+      "name": "DW 中文- 德国之声(@dw_chinese)",
+      "url": "https://api.xgo.ing/rss/user/de2515edbc6a4519bb35fe144b60eb36",
       "language": "zh",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-320",
-      "name": "Patrick Boyle",
-      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCASM0cgfkJxQ1ICmRilfHLw",
-      "language": "en",
-      "category": "business"
+      "id": "news-250",
+      "name": "联合早报 Lianhe Zaobao(@zaobaosg)",
+      "url": "https://api.xgo.ing/rss/user/b718f6ad36dc4e47b2fb6159dadef1cd",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-321",
-      "name": "20VC with Harry Stebbings",
-      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf0PBRjhf0rF8fWBIxTuoWA",
-      "language": "en",
-      "category": "business"
+      "id": "news-251",
+      "name": "Reuters China(@ReutersChina)",
+      "url": "https://api.xgo.ing/rss/user/c64f53b7735f4047a7abc509ebce66cd",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-322",
-      "name": "Invest Like The Best",
-      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpQBb0fToph3jrDulwz1iUQ",
-      "language": "en",
-      "category": "business"
+      "id": "news-252",
+      "name": "纽约时报中文网(@nytchinese)",
+      "url": "https://api.xgo.ing/rss/user/72222502222448879558918285df33ee",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-323",
-      "name": "小Lin说",
-      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCilwQlk62k1z7aUEZPOB6yw",
+      "id": "news-253",
+      "name": "BBC News 中文(@bbcchinese)",
+      "url": "https://api.xgo.ing/rss/user/99c9972bd4ac44c5a6881586bbbbaf80",
       "language": "zh",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-324",
-      "name": "Prof G Markets",
-      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCp4CBeq4nzeg9smAvdjPrig",
+      "id": "news-254",
+      "name": "Caixin Global(@caixin)",
+      "url": "https://api.xgo.ing/rss/user/8f30b8874c0f49ceb9ec373a8d000410",
       "language": "en",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-325",
-      "name": "IBHS",
-      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbpE9lffxgy_0H0fMU8fKwA",
-      "language": "en",
-      "category": "business"
+      "id": "news-255",
+      "name": "中国数字时代(@CDTChinese)",
+      "url": "https://api.xgo.ing/rss/user/9dbce130d07341aeac1f4bd62ec50643",
+      "language": "zh",
+      "category": "news"
+    },
+    {
+      "id": "news-256",
+      "name": "一席",
+      "url": "https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/5e285326418a84a04627343f",
+      "language": "zh",
+      "category": "news"
     },
     {
-      "id": "finance-326",
-      "name": "美投讲美股",
-      "url": "https://rsshub.bestblogs.dev/bilibili/user/video/500159532/0",
+      "id": "news-257",
+      "name": "资讯早7点",
+      "url": "https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/67891a429407dcd1bfbfcfcb",
       "language": "zh",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-327",
-      "name": "巫师财经",
-      "url": "https://rsshub.bestblogs.dev/bilibili/user/video/472747194/0",
+      "id": "news-258",
+      "name": "罗翔说刑法",
+      "url": "https://rsshub.bestblogs.dev/bilibili/user/video/517327498/0",
       "language": "zh",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-328",
-      "name": "David邓博士金融学长",
-      "url": "https://rsshub.bestblogs.dev/bilibili/user/video/3546824916863652/0",
+      "id": "news-259",
+      "name": "阿Test正经比比",
+      "url": "https://rsshub.bestblogs.dev/bilibili/user/video/434376696/0",
       "language": "zh",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-329",
-      "name": "中国基金报",
-      "url": "https://rsshub.bestblogs.dev/bilibili/user/video/2019119547/0",
+      "id": "news-260",
+      "name": "中国科普博览",
+      "url": "https://rsshub.bestblogs.dev/bilibili/user/video/73842852/0",
       "language": "zh",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-330",
-      "name": "凤凰网财经",
-      "url": "https://rsshub.bestblogs.dev/bilibili/user/video/511158615/0",
+      "id": "news-261",
+      "name": "共青团中央",
+      "url": "https://rsshub.bestblogs.dev/bilibili/user/video/20165629/0",
       "language": "zh",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-331",
-      "name": "林姐财经-财经林妹妹",
-      "url": "https://rsshub.bestblogs.dev/bilibili/user/video/2058242755/0",
+      "id": "news-262",
+      "name": "央视新闻",
+      "url": "https://rsshub.bestblogs.dev/bilibili/user/video/456664753/0",
       "language": "zh",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-332",
-      "name": "汤山老王",
-      "url": "https://rsshub.bestblogs.dev/bilibili/user/video/1112568165/0",
+      "id": "news-263",
+      "name": "柴知道",
+      "url": "https://rsshub.bestblogs.dev/bilibili/user/video/26798384/0",
       "language": "zh",
-      "category": "business"
+      "category": "news"
     },
     {
-      "id": "finance-333",
-      "name": "财经杂志",
-      "url": "https://rsshub.bestblogs.dev/bilibili/user/video/438117314/0",
+      "id": "news-264",
+      "name": "赛雷三分钟",
+      "url": "https://rsshub.bestblogs.dev/bilibili/user/video/26108626/0",
       "language": "zh",
-      "category": "business"
+      "category": "news"
     }
   ]
 }
