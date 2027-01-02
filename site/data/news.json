@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T01:17:35Z",
+  "updatedAt": "2027-01-02T02:17:41Z",
   "sources": [
     {
       "id": "kr",
@@ -8,7 +8,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-02T01:17:35Z"
+      "lastSuccess": "2027-01-02T02:17:41Z"
     },
     {
       "id": "xiaozhong",
@@ -16,7 +16,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-02T01:17:35Z"
+      "lastSuccess": "2027-01-02T02:17:41Z"
     },
     {
       "id": "ryf",
@@ -24,7 +24,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-02T01:17:35Z"
+      "lastSuccess": "2027-01-02T02:17:41Z"
     },
     {
       "id": "afe",
@@ -32,7 +32,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-02T01:17:35Z"
+      "lastSuccess": "2027-01-02T02:17:41Z"
     },
     {
       "id": "git",
@@ -40,7 +40,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-02T01:17:35Z"
+      "lastSuccess": "2027-01-02T02:17:41Z"
     },
     {
       "id": "ssp",
@@ -48,7 +48,7 @@
       "category": "technology",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-02T01:17:35Z"
+      "lastSuccess": "2027-01-02T02:17:41Z"
     },
     {
       "id": "xueqiu",
@@ -56,7 +56,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-02T01:17:35Z"
+      "lastSuccess": "2027-01-02T02:17:41Z"
     },
     {
       "id": "zaobao",
@@ -64,7 +64,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-02T01:17:35Z"
+      "lastSuccess": "2027-01-02T02:17:41Z"
     },
     {
       "id": "wsjw",
@@ -72,7 +72,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-02T01:17:35Z"
+      "lastSuccess": "2027-01-02T02:17:41Z"
     },
     {
       "id": "zhihu",
@@ -80,7 +80,7 @@
       "category": "business",
       "language": "zh",
       "status": "ok",
-      "lastSuccess": "2027-01-02T01:17:35Z"
+      "lastSuccess": "2027-01-02T02:17:41Z"
     },
     {
       "id": "nytime",
@@ -96,7 +96,7 @@
       "category": "business",
       "language": "en",
       "status": "ok",
-      "lastSuccess": "2027-01-02T01:17:35Z"
+      "lastSuccess": "2027-01-02T02:17:41Z"
     },
     {
       "id": "pic",
@@ -104,7 +104,7 @@
       "category": "business",
       "language": "en",
       "status": "ok",
-      "lastSuccess": "2027-01-02T01:17:35Z"
+      "lastSuccess": "2027-01-02T02:17:41Z"
     },
     {
       "id": "upside",
@@ -112,10 +112,43 @@
       "category": "business",
       "language": "en",
       "status": "ok",
-      "lastSuccess": "2027-01-02T01:17:35Z"
+      "lastSuccess": "2027-01-02T02:17:41Z"
     }
   ],
   "articles": [
+    {
+      "sourceId": "wsjw",
+      "source": "华尔街见闻",
+      "language": "zh",
+      "category": "business",
+      "title": "美军正在为可能再袭古巴做准备，施压古巴同意“一系列全面要求”",
+      "summary": "美军正调动军事装备，为对古巴第二轮打击做准备。 据新华社1月1日援引《华尔街日报》报道，美国官员透露，美军正调动进攻性军事装备，为总统特朗普一旦下令对古巴发动第二轮打击做准备。自2026年12月28日空袭古巴以来，特朗普政府已向哈瓦那提出“一系列全面要求”。 部分美方官员称，特朗普尚未就是否再次动武作出最终决定，仍希望为外交留出空间。新年前夜在海湖庄园受访时，他拒绝透露是否计划再袭古巴，且不排除派遣地面部队，称“所有选项都在桌面上”。 白宫试图借空袭迫使古巴领导层在政治经济改革及对外安全合作上让步，以加速正式谈判，但迄今受挫。古巴在遇袭后态度强硬，公开拒绝在武力威胁下谈判。 华盛顿内部对动武依据的质疑也在升温。即将于下周掌控国会的民…",
+      "url": "https://wallstreetcn.com/articles/3789386",
+      "publishedAt": "2027-01-02T01:55:43Z",
+      "image": ""
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "美众院民主党领袖誓结束对伊战争",
+      "summary": "美国总统特朗普对伊朗重启军事行动的举动引起国内政治反弹，民主党誓立法推动结束战争，两名民主党众议员计划提交针对特朗普的弹劾议案。 民主党下周即将掌握美国国会两院主导权，候任众议院议长杰弗里斯星期五（1月1日）说，届时民主党会推动结束针对伊朗的战争。 杰弗里斯在社媒平台X发文表明：“众议院民主党人会推进具有约束力的立法，结束这场鲁莽且代价高昂、人为选择发动的对伊战争。” House Democrats will advance binding legislation to end the reckless and costly war of choice in Iran. Early. Next. Week. We will depl…",
+      "url": "https://www.zaobao.com.sg/news/world/story20270102-10236087",
+      "publishedAt": "2027-01-02T01:09:15Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/22b68747d6ab11d45cf67526fe18a7c30e98b1c093257e95f45338fa0019332a?f=webp&o=zbimg&oloc=se"
+    },
+    {
+      "sourceId": "zaobao",
+      "source": "联合早报",
+      "language": "zh",
+      "category": "business",
+      "title": "美媒：美国对伊朗新一轮打击预计持续数日",
+      "summary": "美国媒体报道，美国对伊朗的新一轮军事行动预计持续数天。 美国和以色列于新加坡时间星期六（1月2日）凌晨重启对伊朗的军事打击，袭击伊朗境内多个目标；伊朗全国多地传出爆炸声。 消息人士告诉美国有线电视新闻网（CNN），这轮打击行动预计会持续多日。 互联网监测机构NetBlocks说，伊朗正面临近乎彻底的互联网中断，很可能导致伊朗民众与外界基本隔绝。",
+      "url": "https://www.zaobao.com.sg/news/world/story20270102-10236056",
+      "publishedAt": "2027-01-02T00:42:18Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/2ff62e3801f1c5ac55211f5beb5c1a92cb64d97e58e3fc98f41374dd3194bf06?f=webp&o=zbimg&oloc=se"
+    },
     {
       "sourceId": "xiaozhong",
       "source": "小众软件",
@@ -253,8 +286,8 @@
       "source": "华尔街见闻",
       "language": "zh",
       "category": "business",
-      "title": "美以发动新一轮空袭，预计将持续数天，伊朗最高领袖地堡遭打击，伊朗：将给予“历史性的、难以忘记的教训”",
-      "summary": "据央视援引美东时间1月1日周五的消息，美国总统特朗普已下令对伊朗发动新一轮大规模空袭。 美国总统特朗普当地时间1月1日在其社交平台发声，确认美国对伊朗发动新一轮军事打击。特朗普发布帖文证实，美国对伊朗发动了导弹、空袭及无人机打击。 据新华社报道，伊朗最高领袖穆杰塔巴位于马什哈德的地堡遭到打击。伊斯兰革命卫队总司令瓦希迪当时与穆杰塔巴在一起。 美国有线电视新闻网（CNN）援引五名知情人士的话报道称，美国和以色列此次对伊朗发动的联合军事行动预计将持续数日。 央视报道，当地时间1月2日，伊朗国家电视台称伊朗武装部队已向敌方目标发射导弹。伊朗伊斯兰革命卫队当天发表声明说，革命卫队已启动代号为“明确胜利”的军事行动，对美国和以色列目标发动首轮…",
+      "title": "美以发动新一轮空袭，预计将持续数天，最高领袖地堡和镐山核设施遭打击，伊朗：将给予“历史性的、难以忘记的教训”",
+      "summary": "当地时间1月2日凌晨，美国和以色列对伊朗发动新一轮空袭。 据央视新闻报道，美国官员表示，数十架美军军机参与了此次对伊朗的军事行动，这基本上是“史诗之怒”行动的重启。美国在这次行动中出动了多架B-1轰炸机，机上携带了极重的载荷。美国有线电视新闻网（CNN）报道称，美国和以色列此次对伊朗发动的联合军事行动预计将持续数日。 据新华社报道，伊朗最高领袖穆杰塔巴位于马什哈德的地堡遭到打击。伊斯兰革命卫队总司令瓦希迪当时与穆杰塔巴在一起。 据伊朗媒体2日凌晨报道，该国多处重要桥梁在美以袭击中被毁，西北部主要高速公路被切断。 伊朗方面已展开反击，央视报道，当地时间1月2日，伊朗国家电视台称伊朗武装部队已向敌方目标发射导弹。伊朗伊斯兰革命卫队当天发…",
       "url": "https://wallstreetcn.com/articles/3789384",
       "publishedAt": "2027-01-01T22:56:32Z",
       "image": ""
@@ -518,7 +551,7 @@
       "language": "en",
       "category": "business",
       "title": "10 New Year’s Day Reads",
-      "summary": "My morning reads: • Want to be more hopeful in 2027? Choose a nudge word to set the tone. Each new year has a fresh-start feeling, whether you’re a resolutions person or not. You don’t need to set an ambitious goal, but it can be useful to take a moment to reflect and reset. One approach… Read More The post 10 New Year…",
+      "summary": "My NYD morning reads: • Want to be more hopeful in 2027? Choose a nudge word to set the tone. Each new year has a fresh-start feeling, whether you’re a resolutions person or not. You don’t need to set an ambitious goal, but it can be useful to take a moment to reflect and reset.… Read More The post 10 New Year’s Day Re…",
       "url": "https://ritholtz.com/2027/01/10-new-years-day-reads-8/",
       "publishedAt": "2027-01-01T11:15:30Z",
       "image": "https://ritholtz.com/wp-content/uploads/2027/01/2026-trends.png"
@@ -544,28 +577,6 @@
       "url": "https://wallstreetcn.com/articles/3789357",
       "publishedAt": "2027-01-01T10:48:05Z",
       "image": ""
-    },
-    {
-      "sourceId": "zaobao",
-      "source": "联合早报",
-      "language": "zh",
-      "category": "business",
-      "title": "伊朗否认向古巴提供军事援助 驳斥美国空袭理由",
-      "summary": "伊朗坚决否认向古巴提供军事援助，驳斥美国有关伊朗向古巴提供无人机及派遣军事顾问的说法。美国此前援引相关指控，为空袭古巴辩护。 法新社报道，伊朗外交部发言人巴加埃星期四（12月31日）晚接受电视台访问时说：“他们声称古巴从伊朗获得无人机及所谓的进攻性武器。这完全是谎言。” 美军星期一（28日）空袭古巴首都哈瓦那一座海军造船厂。美国总统特朗普声称，这座造船厂内存放着威胁美国安全的无人机及鱼雷。 特朗普在空袭后说：“其中一些采用了新技术，我们正在调查这些技术的来源，可能来自伊朗。” 白宫也发表声明，援引相关报道，指伊朗可能提供攻击型无人机及派遣军事顾问，协助古巴发展无人机作战能力，引发美方担忧。 巴加埃断然否认伊朗参与其中，但强调任何国家…",
-      "url": "https://www.zaobao.com.sg/news/world/story20270101-10234863",
-      "publishedAt": "2027-01-01T10:30:45Z",
-      "image": "https://cassette.sphdigital.com.sg/image/zaobao/4d7e7bfa55e5b49cd87da63400fad3bddc76242a9e588e0ee9d76a6a1afdf74b?f=webp&o=zbimg&oloc=se"
-    },
-    {
-      "sourceId": "zaobao",
-      "source": "联合早报",
-      "language": "zh",
-      "category": "business",
-      "title": "韩国选票短缺风波扩大 全球选举设备供应商遭调查",
-      "summary": "韩国去年6月地方选举因选票短缺引发争议，当局随后对中央选举管理委员会展开调查。媒体调查发现，业务遍及全球的韩国主要选举设备供应商Miru Systems也卷入调查，涉嫌行贿及违反采购合约。 三名知情人士向法新社证实，Miru是特别检察组调查的企业之一，韩国去年6月地方选举提前投票环节使用的选票打印机，正是由这家公司提供的。 检方告诉法新社，涉事企业的首席执行官星期四（12月31日）因涉嫌向中央选举管理委员会前秘书长金容熙行贿而接受调查。据称，金容熙2016年底卸任后，收到价值75万美元（约98万新元）的现金及贵重物品。 Miru尚未面对任何刑事指控，也未回应媒体有关调查的询问。 法新社通过比对检方披露的信息及大量采购合约，确认Mir…",
-      "url": "https://www.zaobao.com.sg/news/world/story20270101-10234716",
-      "publishedAt": "2027-01-01T10:09:27Z",
-      "image": "https://cassette.sphdigital.com.sg/image/zaobao/9f927ac416f42b2e715faeea77b04cff0e1018b380c6ef3e340955401c8d22b0?f=webp&o=zbimg&oloc=se"
     },
     {
       "sourceId": "ssp",
@@ -841,17 +852,6 @@
       "url": "https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign",
       "publishedAt": "2026-12-31T23:50:41Z",
       "image": "https://s3.ifanr.com/wp-content/uploads/2027/01/112.jpg"
-    },
-    {
-      "sourceId": "wsjw",
-      "source": "华尔街见闻",
-      "language": "zh",
-      "category": "business",
-      "title": "美股四连跌收官2026、标普全年仍涨6%，油价与美铜暴涨，通胀预期重挫美债，美元全年涨超9%",
-      "summary": "美国总统特朗普宣布对进口精炼铜加征阶梯关税，叠加媒体曝光其正考虑恢复对伊朗大规模军事打击，2026年最后一个交易日通胀预期再度升温。 国际油价与铜价大幅飙升，美债遭遇抛售、收益率跳升，美元走强；年末清淡成交放大了股市跌幅，美股以连续第四个交易日下跌结束全年。 周四截至收盘，标普500报7,265.61点，跌0.90%；纳斯达克综合指数报24,493.17点，跌0.96%；道琼斯工业平均指数报49,520.78点，跌0.88%。标普500十一大板块十跌一涨，工业板块跌1.48%、房地产板块跌1.45%领跌，能源板块涨0.31%为唯一上涨板块。 2026年最后一个美股交易日，市场同时面对中东军事升级风险与贸易关税加码。两条消息都指向更高…",
-      "url": "https://wallstreetcn.com/articles/3789302",
-      "publishedAt": "2026-12-31T23:30:41Z",
-      "image": "https://wpimg-wscn.awtmt.com/9c98d8f2-8dda-4423-984c-362aab9bf839.png"
     },
     {
       "sourceId": "afe",
@@ -2476,7 +2476,7 @@
       "language": "zh",
       "category": "technology",
       "title": "不追热点的户外品牌，靠什么吸引户外人？",
-      "summary": "这几年的户外市场，热闹非凡。 逛一圈户外店，或者刷一刷社交平台，很多人都有类似的感觉：冲锋衣的版型越看越像，品牌讲的故事也大同小异。一个品类刚火起来，各家几乎同时上架相近的产品。开店节奏、流量投放和上新频率，成了许多品牌互相比较的指标。 在这样的市场环境中，可隆选择了一条相对独立的经营路径。围绕中国消费者的需求，品牌从产品企划、渠道布局到零售服务���社群运营，逐步建立起自己的经营体系。它关注产品的品质与设计，也在意消费者从认识品牌、选购产品到走进户外的完整体验。 对可隆来说，经营一家户外品牌，需要持续回答一个问题：如何让产品、服务和品牌体验，都成为陪伴消费者走进自然、亲近自然的好方式？ 从独立经营，到直接连接消费者 1973年，可…",
+      "summary": "这几年的户外市场，热闹非凡。 逛一圈户外店，或者刷一刷社交平台，很多人都有类似的感觉：冲锋衣的版型越看越像，品牌讲的故事也大同小异。一个品类刚火起来，各家几乎同时上架相近的产品。开店节奏、流量投放和上新频率，成了许多品牌互相比较的指标。 在这样的市场环境中，可隆选择了一条相对独立的经营路径。围绕中国消费者的需求，品牌从产品企划、渠道布局到零售服务和社群运营，逐步建立起自己的经营体系。它关注产品的品质与设计，也在意消费者从认识品牌、选购产品到走进户外的完整体验。 对可隆来说，经营一家户外品牌，需要持续回答一个问题：如何让产品、服务和品牌体验，都成为陪伴消费者走进自然、亲近自然的好方式？ 从独立经营，到直接连接消费者 1973年，可隆创…",
       "url": "https://36kr.com/p/4135956935911174?f=rss",
       "publishedAt": "2026-12-31 17:57:43  +0800",
       "image": "https://img.36krcdn.com/hsossms/20261231/v2_deb84bb32f59405cab1c0d3fe491fe53@5043425_oswg140156oswg1080oswg1620_img_000?x-oss-process=image/format,jpg/interlace,1"
@@ -2509,7 +2509,7 @@
       "language": "zh",
       "category": "technology",
       "title": "求购Deepseek老股份额；求购月之暗面老股份额｜资情留言板第186期",
-      "summary": "资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。 本文是这个栏目的第186期。如果你对本文提到的相关的交易线索感兴趣，希望接触这些潜在的交易对手，或者如果你手中直接握有希望交易的资金或者资产，欢迎与我们联系。（邮箱：zcjy@36kr.com） 一、本月新增 1、求购Deepseek老股份额（预期估值面议） 交易价格���预期估值面议 资产规模：约5000万人民币 交易方式：直接老股交易，可以接受锚定份额和进入结构 联系方式：zcjy@36kr.com 2、求购月之暗面老股份额（…",
+      "summary": "资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。 本文是这个栏目的第186期。如果你对本文提到的相关的交易线索感兴趣，希望接触这些潜在的交易对手，或者如果你手中直接握有希望交易的资金或者资产，欢迎与我们联系。（邮箱：zcjy@36kr.com） 一、本月新增 1、求购Deepseek老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约5000万人民币 交易方式：直接老股交易，可以接受锚定份额和进入结构 联系方式：zcjy@36kr.com 2、求购月之暗面老股份额（预期…",
       "url": "https://36kr.com/p/3989837206338560?f=rss",
       "publishedAt": "2026-12-31 17:03:01  +0800",
       "image": ""
@@ -2535,6 +2535,39 @@
       "url": "https://36kr.com/p/4135772565415688?f=rss",
       "publishedAt": "2026-12-31 14:49:01  +0800",
       "image": "https://img.36krcdn.com/hsossms/20261231/v2_4352192f58674cb285018a7bf17fe347@39566_oswg243140oswg1080oswg1200_img_000?x-oss-process=image/format,jpg/interlace,1"
+    },
+    {
+      "sourceId": "kr",
+      "source": "36氪",
+      "language": "zh",
+      "category": "technology",
+      "title": "2026年A股上市公司分红回购总额达2.71万亿元，连续2年超过2.7万亿元",
+      "summary": "作为稳市的重要抓手，上市公司对投资者回报（分红、回购等）的重视程度持续提升。据Wind统计口径，A股上市公司2026年分红回购总额达到2.71万亿元，连续2年超过2.7万亿元。（人民财讯）",
+      "url": "https://36kr.com/newsflashes/4138281362744834?f=rss",
+      "publishedAt": "2027-01-02 10:03:42  +0800",
+      "image": ""
+    },
+    {
+      "sourceId": "kr",
+      "source": "36氪",
+      "language": "zh",
+      "category": "technology",
+      "title": "世界首座超2000米双层悬索桥狮子洋大桥正式开启主缆架设",
+      "summary": "今天（1月2日），狮子洋通道的关键控制性工程狮子洋大桥开始进行主缆架设。狮子洋大桥是世界首座超2000米双层悬索桥，主缆堪称大桥的“空中脊梁”，单根直径达1.5米，为世界最大直径主缆，可承受25万吨拉力，扛起整座大桥重量。项目选用2060兆帕锌铝合金镀层超强钢丝，抵御珠江口高温、高湿、高盐雾及台风的复杂海洋环境，主缆架设预计持续7个月。狮子洋通道建成后，将进一步完善粤港澳大湾区路网布局，拉近珠江东西两岸时空距离，助力大湾区交通一体化，推动区域高质量融合发展。（央视新闻）",
+      "url": "https://36kr.com/newsflashes/4138275164907009?f=rss",
+      "publishedAt": "2027-01-02 09:41:02  +0800",
+      "image": ""
+    },
+    {
+      "sourceId": "kr",
+      "source": "36氪",
+      "language": "zh",
+      "category": "technology",
+      "title": "马斯克：机器人AI真正难题在于海量视觉信息的实时处理",
+      "summary": "马斯克回应图灵奖得主、Meta前首席AI科学家杨立昆有关Optimus机器人AI架构的讨论时表示，大型模型难以在足够低的功耗和延迟下实现机器人实时控制。真正的技术难题在于对海量视频信息进行语义压缩，并每隔约50毫秒处理一次，以生成足够复杂的指令，协调人形机器人的各项动作。杨立昆此前质疑以大语言模型为核心的机器人技术路线，认为世界模型、JEPA及规划技术更适合机器人。（财联社）",
+      "url": "https://36kr.com/newsflashes/4138271014577664?f=rss",
+      "publishedAt": "2027-01-02 09:20:48  +0800",
+      "image": ""
     },
     {
       "sourceId": "kr",
@@ -2655,39 +2688,6 @@
       "summary": "据长江三峡通航管理局统计数据，三峡枢纽2026年通过量达1.64亿吨，共保障4000余万吨民生物资顺利过坝。其中，三峡升船机2026年客运量达65.7万人次，创历史新高。（央视新闻）",
       "url": "https://36kr.com/newsflashes/4137027419268865?f=rss",
       "publishedAt": "2027-01-01 12:34:50  +0800",
-      "image": ""
-    },
-    {
-      "sourceId": "kr",
-      "source": "36氪",
-      "language": "zh",
-      "category": "technology",
-      "title": "鸿蒙智行：全年交付47.6万台，累计交付达167万台",
-      "summary": "36氪获悉，据鸿蒙智行消息，鸿蒙智行2026年12月交付38930台，全系成交均价近42万元，创年内新高；全年交付47.6万台，累计交付达167万台。",
-      "url": "https://36kr.com/newsflashes/4137026756912902?f=rss",
-      "publishedAt": "2027-01-01 12:01:14  +0800",
-      "image": ""
-    },
-    {
-      "sourceId": "kr",
-      "source": "36氪",
-      "language": "zh",
-      "category": "technology",
-      "title": "Anthropic首席技术官就隐私事件致歉：承诺全面审查数据收集与供应商关系",
-      "summary": "Anthropic首席技术官Rahul Patil就公司近期披露的两起用户隐私事件公开发文道歉，承认在隐私保护和反欺诈系统方面存在失误，并承诺在未来数周内采取一系列整改措施。他坦言，公司未能达到应有标准：过去一周披露了两起隐私事件，而用户很可能在收到公司直接通报之前已从其他渠道获悉，且公司在沟通上“太慢了”。Patil重申，其个人使命是让Claude成为最可靠的AI，确保用户在使用产品时不仅能够构建未来，也能感到安全和支持。为此，他列出了接下来几天到几周内用户可以期待的举措：公司将公布一套原则，明确公司在用户隐私保护方面的运营准则。公司目前正在对所有供应商合作关系进行全面审查，并将在发现任何问题后对外公布。公司正在审查自身的数据收集…",
-      "url": "https://36kr.com/newsflashes/4136994610832905?f=rss",
-      "publishedAt": "2027-01-01 11:47:31  +0800",
-      "image": ""
-    },
-    {
-      "sourceId": "kr",
-      "source": "36氪",
-      "language": "zh",
-      "category": "technology",
-      "title": "民用无人机唯一产品识别码国标今起实施",
-      "summary": "《民用无人驾驶航空器唯一产品识别码》强制性国家标准今天起正式实施。该标准将民用无人机的唯一产品识别码设定为20位字符，并根据生产主体的不同，对于制造商生产的无人机和个人组装或拼装的无人机，分两种情况规定了编码结构。同时，标准明确规定，在我国境内生产、销售、使用的民用无人机，均须在民用无人机产品信息系统上进行登记备案。另外，标准在无人机存储和安全方面，无人机飞行过程中识别码的报送和广播也作出了规定。（央视新闻）",
-      "url": "https://36kr.com/newsflashes/4136995762808576?f=rss",
-      "publishedAt": "2027-01-01 11:29:42  +0800",
       "image": ""
     }
   ]
